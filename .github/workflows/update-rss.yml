@@ -1,0 +1,225 @@
+name: Paivita RSS
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 * * * *"
+
+permissions:
+  contents: write
+
+jobs:
+  update-rss:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Hae repository
+        uses: actions/checkout@v4
+
+      - name: Hae julkaisut ja muodosta RSS
+        shell: pwsh
+        run: |
+          $u = "https://api.stat.fi/content/calendar?endDate=*&startDate=*&statistic=all&topic=all&pubType=all&published=false&start=0&rows=100&lang=fi&showTotal=true"
+
+          $d = Invoke-RestMethod -Uri $u -Method Get
+
+          $x = New-Object System.Xml.XmlDocument
+
+          $rss = $x.CreateElement("rss")
+          $rss.SetAttribute("version", "2.0")
+          [void]$x.AppendChild($rss)
+
+          $channel = $x.CreateElement("channel")
+          [void]$rss.AppendChild($channel)
+
+          function Add-TextElement {
+              param(
+                  [System.Xml.XmlNode]$Parent,
+                  [string]$Name,
+                  [string]$Value
+              )
+
+              $element = $x.CreateElement($Name)
+              $element.InnerText = $Value
+              [void]$Parent.AppendChild($element)
+          }
+
+          Add-TextElement $channel "title" "Tilastokeskus - tulevat julkaisut"
+          Add-TextElement $channel "link" "https://stat.fi/fi/tilastot/tulevat-julkaisut"
+          Add-TextElement $channel "description" "Tilastokeskuksen tulevat tilastojulkaisut"
+          Add-TextElement $channel "language" "fi"
+
+          $publications = @(
+              $d.calendarPublications |
+              Sort-Object plannedReleaseDate
+          )
+
+          foreach ($p in $publications) {
+
+              $item = $x.CreateElement("item")
+              [void]$channel.AppendChild($item)
+
+              # Otsikko
+              $title = [string]$p.workingTitle
+
+              if ([string]::IsNullOrWhiteSpace($title)) {
+                  if (@($p.statisticalPrograms).Count -gt 0) {
+                      $title = [string]$p.statisticalPrograms[0].statisticalProgramName
+                  }
+              }
+
+              if ([string]::IsNullOrWhiteSpace($title)) {
+                  $title = "Tuleva julkaisu"
+              }
+
+              Add-TextElement $item "title" $title.Trim()
+
+              # Tilastokohtainen linkki
+              $slug = ""
+
+              if (@($p.statisticalPrograms).Count -gt 0) {
+                  $slug = [string]$p.statisticalPrograms[0].statisticalProgramSlug
+              }
+
+              if ([string]::IsNullOrWhiteSpace($slug)) {
+                  $link = "https://stat.fi/fi/tilastot/tulevat-julkaisut"
+              }
+              else {
+                  $link = "https://stat.fi/fi/tilasto/$slug"
+              }
+
+              Add-TextElement $item "link" $link
+
+              # GUID
+              $guid = $x.CreateElement("guid")
+              $guid.SetAttribute("isPermaLink", "false")
+              $guid.InnerText = [string]$p.id
+              [void]$item.AppendChild($guid)
+
+              # Julkaisuaika
+              $date = ""
+
+              if ($p.plannedReleaseDate) {
+                  $dt = [DateTimeOffset]::Parse(
+                      [string]$p.plannedReleaseDate
+                  )
+
+                  $tz = [TimeZoneInfo]::FindSystemTimeZoneById(
+                      "Europe/Helsinki"
+                  )
+
+                  $dt = [TimeZoneInfo]::ConvertTime($dt, $tz)
+
+                  $date = $dt.ToString(
+                      "d.M.yyyy 'klo' HH.mm",
+                      [System.Globalization.CultureInfo]::GetCultureInfo("fi-FI")
+                  )
+              }
+
+              # Tilastot
+              $stat = @(
+                  $p.statisticalPrograms |
+                  ForEach-Object {
+                      $_.statisticalProgramName
+                  } |
+                  Where-Object {
+                      -not [string]::IsNullOrWhiteSpace($_)
+                  }
+              ) -join ", "
+
+              # Aiheet
+              $topic = @(
+                  $p.topics |
+                  ForEach-Object {
+                      $_.topicName
+                  } |
+                  Where-Object {
+                      -not [string]::IsNullOrWhiteSpace($_)
+                  }
+              ) -join ", "
+
+              $lines = New-Object System.Collections.Generic.List[string]
+
+              if ($date) {
+                  $lines.Add("Julkaisuajankohta: $date")
+              }
+
+              if ($stat) {
+                  $lines.Add("Tilasto: $stat")
+              }
+
+              if ($topic) {
+                  $lines.Add("Aihe: $topic")
+              }
+
+              if ($p.pubType) {
+                  $lines.Add("Julkaisutyyppi: $($p.pubType)")
+              }
+
+              # Muuttunut julkaisuajankohta
+              if ($p.plannedReleaseDateChanged -eq $true) {
+
+                  $lines.Add("Julkaisuajankohtaa on muutettu.")
+
+                  if ($p.originalPlannedReleaseDate) {
+
+                      $old = [DateTimeOffset]::Parse(
+                          [string]$p.originalPlannedReleaseDate
+                      )
+
+                      $tz = [TimeZoneInfo]::FindSystemTimeZoneById(
+                          "Europe/Helsinki"
+                      )
+
+                      $old = [TimeZoneInfo]::ConvertTime($old, $tz)
+
+                      $oldDate = $old.ToString(
+                          "d.M.yyyy 'klo' HH.mm",
+                          [System.Globalization.CultureInfo]::GetCultureInfo("fi-FI")
+                      )
+
+                      $lines.Add("Alkuperäinen ajankohta: $oldDate")
+                  }
+              }
+
+              if ($p.cancelledPublication -eq $true) {
+                  $lines.Add("JULKAISU ON PERUTTU.")
+              }
+
+              Add-TextElement $item "description" ($lines -join "`n")
+          }
+
+          $settings = New-Object System.Xml.XmlWriterSettings
+          $settings.Indent = $true
+          $settings.Encoding = New-Object System.Text.UTF8Encoding($false)
+          $settings.OmitXmlDeclaration = $false
+
+          $writer = [System.Xml.XmlWriter]::Create(
+              "tulevat-julkaisut.xml",
+              $settings
+          )
+
+          try {
+              $x.Save($writer)
+          }
+          finally {
+              $writer.Close()
+          }
+
+          Write-Host "RSS luotu."
+          Write-Host "Julkaisuja: $($publications.Count)"
+
+      - name: Tallenna muuttunut RSS GitHubiin
+        shell: bash
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add tulevat-julkaisut.xml
+
+          if git diff --cached --quiet; then
+            echo "RSS ei ole muuttunut."
+          else
+            git commit -m "Paivita tulevien julkaisujen RSS"
+            git push
+          fi
