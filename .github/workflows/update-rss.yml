@@ -1,4 +1,4 @@
-name: Paivita RSS
+name: Paivita RSS-syotteet
 
 on:
   workflow_dispatch:
@@ -16,210 +16,115 @@ jobs:
       - name: Hae repository
         uses: actions/checkout@v4
 
-      - name: Hae julkaisut ja muodosta RSS
+      - name: Muodosta RSS-syotteet
         shell: pwsh
         run: |
-          $u = "https://api.stat.fi/content/calendar?endDate=*&startDate=*&statistic=all&topic=all&pubType=all&published=false&start=0&rows=100&lang=fi&showTotal=true"
+          $ErrorActionPreference = "Stop"
 
-          $d = Invoke-RestMethod -Uri $u -Method Get
+          $FutureApiUrl = "https://api.stat.fi/content/calendar?endDate=*&startDate=*&statistic=all&topic=all&pubType=all&published=false&start=0&rows=100&lang=fi&showTotal=true"
 
-          $x = New-Object System.Xml.XmlDocument
+          $PublishedApiUrl = "https://api.stat.fi/content/publications?endDate=*&startDate=*&statistic=all&topic=all&pubType=all&published=true&start=0&rows=100&lang=fi&sort=desc&showTotal=true"
 
-          $rss = $x.CreateElement("rss")
-          $rss.SetAttribute("version", "2.0")
-          [void]$x.AppendChild($rss)
+          $CalendarUrl = "https://stat.fi/fi/tilastot/tulevat-julkaisut"
 
-          $channel = $x.CreateElement("channel")
-          [void]$rss.AppendChild($channel)
+          $HelsinkiTimeZone = [System.TimeZoneInfo]::FindSystemTimeZoneById(
+              "Europe/Helsinki"
+          )
 
           function Add-TextElement {
               param(
+                  [System.Xml.XmlDocument]$Document,
                   [System.Xml.XmlNode]$Parent,
                   [string]$Name,
                   [string]$Value
               )
 
-              $element = $x.CreateElement($Name)
-              $element.InnerText = $Value
-              [void]$Parent.AppendChild($element)
+              $Element = $Document.CreateElement($Name)
+              $Element.InnerText = $Value
+              [void]$Parent.AppendChild($Element)
           }
 
-          Add-TextElement $channel "title" "Tilastokeskus - tulevat julkaisut"
-          Add-TextElement $channel "link" "https://stat.fi/fi/tilastot/tulevat-julkaisut"
-          Add-TextElement $channel "description" "Tilastokeskuksen tulevat tilastojulkaisut"
-          Add-TextElement $channel "language" "fi"
+          function New-RssDocument {
+              param(
+                  [string]$Title,
+                  [string]$Link,
+                  [string]$Description
+              )
 
-          $publications = @(
-              $d.calendarPublications |
-              Sort-Object plannedReleaseDate
-          )
+              $Document = New-Object System.Xml.XmlDocument
 
-          foreach ($p in $publications) {
+              $Rss = $Document.CreateElement("rss")
+              $Rss.SetAttribute("version", "2.0")
+              [void]$Document.AppendChild($Rss)
 
-              $item = $x.CreateElement("item")
-              [void]$channel.AppendChild($item)
+              $Channel = $Document.CreateElement("channel")
+              [void]$Rss.AppendChild($Channel)
 
-              # Otsikko
-              $title = [string]$p.workingTitle
+              Add-TextElement $Document $Channel "title" $Title
+              Add-TextElement $Document $Channel "link" $Link
+              Add-TextElement $Document $Channel "description" $Description
+              Add-TextElement $Document $Channel "language" "fi"
 
-              if ([string]::IsNullOrWhiteSpace($title)) {
-                  if (@($p.statisticalPrograms).Count -gt 0) {
-                      $title = [string]$p.statisticalPrograms[0].statisticalProgramName
-                  }
+              return @{
+                  Document = $Document
+                  Channel  = $Channel
               }
-
-              if ([string]::IsNullOrWhiteSpace($title)) {
-                  $title = "Tuleva julkaisu"
-              }
-
-              Add-TextElement $item "title" $title.Trim()
-
-              # Tilastokohtainen linkki
-              $slug = ""
-
-              if (@($p.statisticalPrograms).Count -gt 0) {
-                  $slug = [string]$p.statisticalPrograms[0].statisticalProgramSlug
-              }
-
-              if ([string]::IsNullOrWhiteSpace($slug)) {
-                  $link = "https://stat.fi/fi/tilastot/tulevat-julkaisut"
-              }
-              else {
-                  $link = "https://stat.fi/fi/tilasto/$slug"
-              }
-
-              Add-TextElement $item "link" $link
-
-              # GUID
-              $guid = $x.CreateElement("guid")
-              $guid.SetAttribute("isPermaLink", "false")
-              $guid.InnerText = [string]$p.id
-              [void]$item.AppendChild($guid)
-
-              # Julkaisuaika
-              $date = ""
-
-              if ($p.plannedReleaseDate) {
-                  $dt = [DateTimeOffset]::Parse(
-                      [string]$p.plannedReleaseDate
-                  )
-
-                  $tz = [TimeZoneInfo]::FindSystemTimeZoneById(
-                      "Europe/Helsinki"
-                  )
-
-                  $dt = [TimeZoneInfo]::ConvertTime($dt, $tz)
-
-                  $date = $dt.ToString(
-                      "d.M.yyyy 'klo' HH.mm",
-                      [System.Globalization.CultureInfo]::GetCultureInfo("fi-FI")
-                  )
-              }
-
-              # Tilastot
-              $stat = @(
-                  $p.statisticalPrograms |
-                  ForEach-Object {
-                      $_.statisticalProgramName
-                  } |
-                  Where-Object {
-                      -not [string]::IsNullOrWhiteSpace($_)
-                  }
-              ) -join ", "
-
-              # Aiheet
-              $topic = @(
-                  $p.topics |
-                  ForEach-Object {
-                      $_.topicName
-                  } |
-                  Where-Object {
-                      -not [string]::IsNullOrWhiteSpace($_)
-                  }
-              ) -join ", "
-
-              $lines = New-Object System.Collections.Generic.List[string]
-
-              if ($date) {
-                  $lines.Add("Julkaisuajankohta: $date")
-              }
-
-              if ($stat) {
-                  $lines.Add("Tilasto: $stat")
-              }
-
-              if ($topic) {
-                  $lines.Add("Aihe: $topic")
-              }
-
-              if ($p.pubType) {
-                  $lines.Add("Julkaisutyyppi: $($p.pubType)")
-              }
-
-              # Muuttunut julkaisuajankohta
-              if ($p.plannedReleaseDateChanged -eq $true) {
-
-                  $lines.Add("Julkaisuajankohtaa on muutettu.")
-
-                  if ($p.originalPlannedReleaseDate) {
-
-                      $old = [DateTimeOffset]::Parse(
-                          [string]$p.originalPlannedReleaseDate
-                      )
-
-                      $tz = [TimeZoneInfo]::FindSystemTimeZoneById(
-                          "Europe/Helsinki"
-                      )
-
-                      $old = [TimeZoneInfo]::ConvertTime($old, $tz)
-
-                      $oldDate = $old.ToString(
-                          "d.M.yyyy 'klo' HH.mm",
-                          [System.Globalization.CultureInfo]::GetCultureInfo("fi-FI")
-                      )
-
-                      $lines.Add("Alkuperäinen ajankohta: $oldDate")
-                  }
-              }
-
-              if ($p.cancelledPublication -eq $true) {
-                  $lines.Add("JULKAISU ON PERUTTU.")
-              }
-
-              Add-TextElement $item "description" ($lines -join "`n")
           }
 
-          $settings = New-Object System.Xml.XmlWriterSettings
-          $settings.Indent = $true
-          $settings.Encoding = New-Object System.Text.UTF8Encoding($false)
-          $settings.OmitXmlDeclaration = $false
+          function Save-RssDocument {
+              param(
+                  [System.Xml.XmlDocument]$Document,
+                  [string]$Path
+              )
 
-          $writer = [System.Xml.XmlWriter]::Create(
-              "tulevat-julkaisut.xml",
-              $settings
-          )
+              $Settings = New-Object System.Xml.XmlWriterSettings
+              $Settings.Indent = $true
+              $Settings.Encoding = New-Object System.Text.UTF8Encoding($false)
+              $Settings.OmitXmlDeclaration = $false
 
-          try {
-              $x.Save($writer)
+              $Writer = [System.Xml.XmlWriter]::Create(
+                  $Path,
+                  $Settings
+              )
+
+              try {
+                  $Document.Save($Writer)
+              }
+              finally {
+                  $Writer.Close()
+              }
           }
-          finally {
-              $writer.Close()
+
+          function Format-HelsinkiDate {
+              param(
+                  [string]$Value
+              )
+
+              if ([string]::IsNullOrWhiteSpace($Value)) {
+                  return ""
+              }
+
+              $DateTime = [System.DateTimeOffset]::Parse($Value)
+
+              $LocalDateTime = [System.TimeZoneInfo]::ConvertTime(
+                  $DateTime,
+                  $HelsinkiTimeZone
+              )
+
+              return $LocalDateTime.ToString(
+                  "d.M.yyyy 'klo' HH.mm",
+                  [System.Globalization.CultureInfo]::GetCultureInfo("fi-FI")
+              )
           }
 
-          Write-Host "RSS luotu."
-          Write-Host "Julkaisuja: $($publications.Count)"
+          # --------------------------------------------------
+          # 1. Tulevat julkaisut
+          # --------------------------------------------------
 
-      - name: Tallenna muuttunut RSS GitHubiin
-        shell: bash
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          Write-Host "Haetaan tulevat julkaisut..."
 
-          git add tulevat-julkaisut.xml
+          $FutureData = Invoke-RestMethod `
+              -Uri $FutureApiUrl `
+              -Method Get
 
-          if git diff --cached --quiet; then
-            echo "RSS ei ole muuttunut."
-          else
-            git commit -m "Paivita tulevien julkaisujen RSS"
-            git push
-          fi
+          
