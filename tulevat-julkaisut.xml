@@ -6,15 +6,6 @@
     <description>Tilastokeskuksen tulevat tilastojulkaisut</description>
     <language>fi</language>
     <item>
-      <title>Yhdenmukaistettu kuluttajahintaindeksi 2026, marraskuu, ennakko</title>
-      <link>https://stat.fi/fi/tilasto/khi</link>
-      <guid isPermaLink="false">cmfb0ptoj32h207us5s1gn7lu</guid>
-      <description>Julkaisuajankohta: 1.12.2026 klo 08.00
-Tilasto: Kuluttajahintaindeksi
-Aihe: Hinnat ja kulutus, Energia
-Julkaisutyyppi: tiedote</description>
-    </item>
-    <item>
       <title>Syntyneet 2025, syntyperä ja koulutus</title>
       <link>https://stat.fi/fi/tilasto/synt</link>
       <guid isPermaLink="false">cmfkus1xgjn6d07ulfff6g0kd</guid>
@@ -40,8 +31,7 @@ Julkaisutyyppi: tiedote</description>
 Tilasto: Tutkimus- ja kehittämistoiminta
 Aihe: Koulutus ja tutkimus, Yritykset, Kansantalous
 Julkaisutyyppi: tiedote
-Julkaisuajankohtaa on muutettu.
-Alkuperäinen ajankohta: 22.10.2026 klo 08.00</description>
+Julkaisuajankohtaa on muutettu.</description>
     </item>
     <item>
       <title>Teollisuustuotanto 2025</title>
@@ -114,8 +104,7 @@ Julkaisutyyppi: tiedote</description>
 Tilasto: Sähkön ja lämmön tuotanto
 Aihe: Energia
 Julkaisutyyppi: tiedote
-Julkaisuajankohtaa on muutettu.
-Alkuperäinen ajankohta: 27.11.2026 klo 08.00</description>
+Julkaisuajankohtaa on muutettu.</description>
     </item>
     <item>
       <title>Korjausrakentamisen suhdannekuvaaja 2026, 3. vuosineljännes</title>
@@ -730,8 +719,7 @@ Julkaisutyyppi: tiedote</description>
 Tilasto: Teollisuuden energiankäyttö
 Aihe: Energia
 Julkaisutyyppi: tiedote
-Julkaisuajankohtaa on muutettu.
-Alkuperäinen ajankohta: 26.11.2025 klo 08.00</description>
+Julkaisuajankohtaa on muutettu.</description>
     </item>
     <item>
       <title>Asumisen energiankulutus 2025</title>
@@ -741,8 +729,7 @@ Alkuperäinen ajankohta: 26.11.2025 klo 08.00</description>
 Tilasto: Asumisen energiankulutus
 Aihe: Energia, Asuminen ja rakentaminen
 Julkaisutyyppi: tiedote
-Julkaisuajankohtaa on muutettu.
-Alkuperäinen ajankohta: 24.11.2026 klo 08.00</description>
+Julkaisuajankohtaa on muutettu.</description>
     </item>
   </channel>
 </rss>
