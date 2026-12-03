@@ -6,43 +6,6 @@
     <description>Tilastokeskuksen tulevat tilastojulkaisut</description>
     <language>fi</language>
     <item>
-      <title>Syntyneet 2025, syntyperä ja koulutus</title>
-      <link>https://stat.fi/fi/tilasto/synt</link>
-      <guid isPermaLink="false">cmfkus1xgjn6d07ulfff6g0kd</guid>
-      <description>Julkaisuajankohta: 3.12.2026 klo 08.00
-Tilasto: Syntyneet
-Aihe: Väestö ja yhteiskunta
-Julkaisutyyppi: tiedote</description>
-    </item>
-    <item>
-      <title>Kulttuuri 2024, kulttuuri alueittain</title>
-      <link>https://stat.fi/fi/tilasto/klt</link>
-      <guid isPermaLink="false">cmfpew9id1e6008vx91bziw2v</guid>
-      <description>Julkaisuajankohta: 3.12.2026 klo 08.00
-Tilasto: Kulttuuri
-Aihe: Kulttuuri, media ja ajankäyttö
-Julkaisutyyppi: tiedote</description>
-    </item>
-    <item>
-      <title>Tutkimus- ja kehittämistoiminta 2025</title>
-      <link>https://stat.fi/fi/tilasto/tkke</link>
-      <guid isPermaLink="false">cmfqnmgkr0wls07uot0e7v4q4</guid>
-      <description>Julkaisuajankohta: 3.12.2026 klo 08.00
-Tilasto: Tutkimus- ja kehittämistoiminta
-Aihe: Koulutus ja tutkimus, Yritykset, Kansantalous
-Julkaisutyyppi: tiedote
-Julkaisuajankohtaa on muutettu.</description>
-    </item>
-    <item>
-      <title>Teollisuustuotanto 2025</title>
-      <link>https://stat.fi/fi/tilasto/tti</link>
-      <guid isPermaLink="false">cmfxoyqicb2ro07w32kktns7s</guid>
-      <description>Julkaisuajankohta: 3.12.2026 klo 08.00
-Tilasto: Teollisuustuotanto
-Aihe: Yritykset
-Julkaisutyyppi: tiedote</description>
-    </item>
-    <item>
       <title>Moottoriajoneuvojen ensirekisteröinnit 2026, marraskuu</title>
       <link>https://stat.fi/fi/tilasto/merek</link>
       <guid isPermaLink="false">cmfm9q61uwxmn07ul3255lls3</guid>
@@ -151,16 +114,6 @@ Aihe: Yritykset
 Julkaisutyyppi: tiedote</description>
     </item>
     <item>
-      <title>Maatalouden taloustilit (EAA), maatalouden alueelliset taloustilit (REAA) 2021–2024, katsaus</title>
-      <link>https://stat.fi/fi/tilasto/eaa</link>
-      <guid isPermaLink="false">cmtb72h0hev9n06w6s8qrwrsw</guid>
-      <description>Julkaisuajankohta: 11.12.2026 klo 08.00
-Tilasto: Maatalouden taloustilit (EAA)
-Aihe: Maa-, metsä- ja kalatalous, Kansantalous
-Julkaisutyyppi: katsaus
-Julkaisuajankohtaa on muutettu.</description>
-    </item>
-    <item>
       <title>Kasvihuonekaasut 2025, ennakko, katsaus</title>
       <link>https://stat.fi/fi/tilasto/khki</link>
       <guid isPermaLink="false">cmg0dxlpx5vqg07t7iwv149mo</guid>
@@ -178,6 +131,16 @@ JULKAISU ON PERUTTU.</description>
 Tilasto: Kasvihuonekaasut
 Aihe: Ympäristö ja luonto
 Julkaisutyyppi: tiedote</description>
+    </item>
+    <item>
+      <title>Maatalouden taloustilit (EAA), maatalouden alueelliset taloustilit (REAA) 2021–2024, katsaus</title>
+      <link>https://stat.fi/fi/tilasto/eaa</link>
+      <guid isPermaLink="false">cmtb72h0hev9n06w6s8qrwrsw</guid>
+      <description>Julkaisuajankohta: 11.12.2026 klo 08.00
+Tilasto: Maatalouden taloustilit (EAA)
+Aihe: Maa-, metsä- ja kalatalous, Kansantalous
+Julkaisutyyppi: katsaus
+Julkaisuajankohtaa on muutettu.</description>
     </item>
     <item>
       <title>Kiinteistön ylläpidon kustannusindeksi 2026, 3. vuosineljännes</title>
@@ -234,12 +197,12 @@ Aihe: Liikenne ja matkailu
 Julkaisutyyppi: tiedote</description>
     </item>
     <item>
-      <title>Rakennuskustannusindeksi 2026, marraskuu</title>
-      <link>https://stat.fi/fi/tilasto/rki</link>
-      <guid isPermaLink="false">cmfdq4fbw1yin07w6dyrfb81q</guid>
+      <title>Maatalouden tuotantovälineiden ostohintaindeksi 2026, lokakuu</title>
+      <link>https://stat.fi/fi/tilasto/ttohi</link>
+      <guid isPermaLink="false">cmq50v9bzezyx06vsni83k54r</guid>
       <description>Julkaisuajankohta: 15.12.2026 klo 08.00
-Tilasto: Rakennuskustannusindeksi
-Aihe: Asuminen ja rakentaminen, Hinnat ja kulutus
+Tilasto: Maatalouden tuotantovälineiden ostohintaindeksi
+Aihe: Maa-, metsä- ja kalatalous, Hinnat ja kulutus
 Julkaisutyyppi: tiedote</description>
     </item>
     <item>
@@ -279,6 +242,15 @@ Aihe: Liikenne ja matkailu, Kulttuuri, media ja ajankäyttö
 Julkaisutyyppi: tiedote</description>
     </item>
     <item>
+      <title>Rakennuskustannusindeksi 2026, marraskuu</title>
+      <link>https://stat.fi/fi/tilasto/rki</link>
+      <guid isPermaLink="false">cmfdq4fbw1yin07w6dyrfb81q</guid>
+      <description>Julkaisuajankohta: 15.12.2026 klo 08.00
+Tilasto: Rakennuskustannusindeksi
+Aihe: Asuminen ja rakentaminen, Hinnat ja kulutus
+Julkaisutyyppi: tiedote</description>
+    </item>
+    <item>
       <title>Tulonjakotilasto 2025, pienituloisuus, katsaus</title>
       <link>https://stat.fi/fi/tilasto/tjt</link>
       <guid isPermaLink="false">cmf3zfrwzamvx07uoqypdvb8b</guid>
@@ -286,15 +258,6 @@ Julkaisutyyppi: tiedote</description>
 Tilasto: Tulonjakotilasto
 Aihe: Työ, palkat ja toimeentulo, Väestö ja yhteiskunta
 Julkaisutyyppi: katsaus</description>
-    </item>
-    <item>
-      <title>Maatalouden tuotantovälineiden ostohintaindeksi 2026, lokakuu</title>
-      <link>https://stat.fi/fi/tilasto/ttohi</link>
-      <guid isPermaLink="false">cmq50v9bzezyx06vsni83k54r</guid>
-      <description>Julkaisuajankohta: 15.12.2026 klo 08.00
-Tilasto: Maatalouden tuotantovälineiden ostohintaindeksi
-Aihe: Maa-, metsä- ja kalatalous, Hinnat ja kulutus
-Julkaisutyyppi: tiedote</description>
     </item>
     <item>
       <title>Tulonjakotilasto 2025, tuloerojen kehitys Suomessa 1966–2025, katsaus</title>
@@ -324,18 +287,9 @@ Aihe: Koulutus ja tutkimus
 Julkaisutyyppi: tiedote</description>
     </item>
     <item>
-      <title>Energian hankinta ja kulutus 2025, sähkön hankinta ja kulutus</title>
+      <title>Energian hankinta ja kulutus 2025, kaukolämmön kulutus sektoreittain</title>
       <link>https://stat.fi/fi/tilasto/ehk</link>
-      <guid isPermaLink="false">cmg4x9ag7kycf07w7mnpv3gxy</guid>
-      <description>Julkaisuajankohta: 16.12.2026 klo 08.00
-Tilasto: Energian hankinta ja kulutus
-Aihe: Energia, Ympäristö ja luonto, Liikenne ja matkailu
-Julkaisutyyppi: tietokantajulkistus</description>
-    </item>
-    <item>
-      <title>Energian hankinta ja kulutus 2025, 1.–4. vuosineljännes</title>
-      <link>https://stat.fi/fi/tilasto/ehk</link>
-      <guid isPermaLink="false">cmg4x8c10kxgd07w7ewpq4rbc</guid>
+      <guid isPermaLink="false">cmg4x6zwwkw7j07w7pmswqw64</guid>
       <description>Julkaisuajankohta: 16.12.2026 klo 08.00
 Tilasto: Energian hankinta ja kulutus
 Aihe: Energia, Ympäristö ja luonto, Liikenne ja matkailu
@@ -351,9 +305,9 @@ Aihe: Oikeus ja vaalit, Työ, palkat ja toimeentulo, Väestö ja yhteiskunta
 Julkaisutyyppi: tiedote</description>
     </item>
     <item>
-      <title>Energian hankinta ja kulutus 2025, kaukolämmön kulutus sektoreittain</title>
+      <title>Energian hankinta ja kulutus 2025, sähkön hankinta ja kulutus</title>
       <link>https://stat.fi/fi/tilasto/ehk</link>
-      <guid isPermaLink="false">cmg4x6zwwkw7j07w7pmswqw64</guid>
+      <guid isPermaLink="false">cmg4x9ag7kycf07w7mnpv3gxy</guid>
       <description>Julkaisuajankohta: 16.12.2026 klo 08.00
 Tilasto: Energian hankinta ja kulutus
 Aihe: Energia, Ympäristö ja luonto, Liikenne ja matkailu
@@ -369,13 +323,13 @@ Aihe: Energia, Ympäristö ja luonto, Liikenne ja matkailu
 Julkaisutyyppi: tietokantajulkistus</description>
     </item>
     <item>
-      <title>Energian hankinta ja kulutus 2025, katsaus</title>
+      <title>Energian hankinta ja kulutus 2025, 1.–4. vuosineljännes</title>
       <link>https://stat.fi/fi/tilasto/ehk</link>
-      <guid isPermaLink="false">cmg4x4resklnr07w06sesve3n</guid>
+      <guid isPermaLink="false">cmg4x8c10kxgd07w7ewpq4rbc</guid>
       <description>Julkaisuajankohta: 16.12.2026 klo 08.00
 Tilasto: Energian hankinta ja kulutus
 Aihe: Energia, Ympäristö ja luonto, Liikenne ja matkailu
-Julkaisutyyppi: katsaus</description>
+Julkaisutyyppi: tietokantajulkistus</description>
     </item>
     <item>
       <title>Energian hankinta ja kulutus 2025, liikenteen energiankulutus</title>
@@ -403,6 +357,15 @@ Julkaisutyyppi: tietokantajulkistus</description>
 Tilasto: Jätetilasto
 Aihe: Ympäristö ja luonto
 Julkaisutyyppi: tiedote</description>
+    </item>
+    <item>
+      <title>Energian hankinta ja kulutus 2025, katsaus</title>
+      <link>https://stat.fi/fi/tilasto/ehk</link>
+      <guid isPermaLink="false">cmg4x4resklnr07w06sesve3n</guid>
+      <description>Julkaisuajankohta: 16.12.2026 klo 08.00
+Tilasto: Energian hankinta ja kulutus
+Aihe: Energia, Ympäristö ja luonto, Liikenne ja matkailu
+Julkaisutyyppi: katsaus</description>
     </item>
     <item>
       <title>Ilmaliikenne 2026, marraskuu</title>
@@ -703,21 +666,21 @@ Aihe: Yritykset, Hinnat ja kulutus
 Julkaisutyyppi: tiedote</description>
     </item>
     <item>
-      <title>Teollisuuden energiankäyttö 2025</title>
-      <link>https://stat.fi/fi/tilasto/tene</link>
-      <guid isPermaLink="false">cmfo3dr7e0le20hw6gjnmr3bh</guid>
-      <description>Julkaisuajankohta: 27.1.2027 klo 08.00
-Tilasto: Teollisuuden energiankäyttö
+      <title>Sähkön ja lämmön tuotanto 2025</title>
+      <link>https://stat.fi/fi/tilasto/salatuo</link>
+      <guid isPermaLink="false">cmfmgs5cn0ndm07w0rfe1f81b</guid>
+      <description>Julkaisuajankohta: 26.1.2027 klo 08.00
+Tilasto: Sähkön ja lämmön tuotanto
 Aihe: Energia
 Julkaisutyyppi: tiedote
 Julkaisuajankohtaa on muutettu.</description>
     </item>
     <item>
-      <title>Sähkön ja lämmön tuotanto 2025</title>
-      <link>https://stat.fi/fi/tilasto/salatuo</link>
-      <guid isPermaLink="false">cmfmgs5cn0ndm07w0rfe1f81b</guid>
+      <title>Teollisuuden energiankäyttö 2025</title>
+      <link>https://stat.fi/fi/tilasto/tene</link>
+      <guid isPermaLink="false">cmfo3dr7e0le20hw6gjnmr3bh</guid>
       <description>Julkaisuajankohta: 27.1.2027 klo 08.00
-Tilasto: Sähkön ja lämmön tuotanto
+Tilasto: Teollisuuden energiankäyttö
 Aihe: Energia
 Julkaisutyyppi: tiedote
 Julkaisuajankohtaa on muutettu.</description>
