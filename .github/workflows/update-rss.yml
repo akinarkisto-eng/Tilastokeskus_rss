@@ -2,8 +2,6 @@ name: Paivita RSS-syotteet
 
 on:
   workflow_dispatch:
-  schedule:
-    - cron: "*/5 * * * *"
 
 permissions:
   contents: write
@@ -38,6 +36,7 @@ jobs:
             $settings = [System.Xml.XmlWriterSettings]::new()
             $settings.Indent = $true
             $settings.Encoding = [System.Text.UTF8Encoding]::new($false)
+            $settings.OmitXmlDeclaration = $false
 
             $xml = [System.Xml.XmlWriter]::Create($Path, $settings)
 
@@ -65,24 +64,57 @@ jobs:
             }
           }
 
+          function Get-NonNullArray {
+            param($Value)
+
+            return @(
+              $Value |
+                Where-Object {
+                  $null -ne $_
+                }
+            )
+          }
+
           $calendarUrl = "https://stat.fi/fi/tilastot/tulevat-julkaisut"
 
           $futureApi = "https://api.stat.fi/content/calendar?endDate=*&startDate=*&statistic=all&topic=all&pubType=all&published=false&start=0&rows=100&lang=fi&showTotal=true"
 
           $publishedApi = "https://api.stat.fi/content/publications?endDate=*&startDate=*&statistic=all&topic=all&pubType=all&published=true&start=0&rows=100&lang=fi&sort=desc&showTotal=true"
 
-          Write-Host "Haetaan tulevat julkaisut..."
-          $futureData = Invoke-RestMethod -Uri $futureApi -Method Get
+          $helsinkiTimeZone = [System.TimeZoneInfo]::FindSystemTimeZoneById(
+            "Europe/Helsinki"
+          )
 
-          $now = [System.DateTimeOffset]::UtcNow
+          # --------------------------------------------------
+          # Tulevat julkaisut
+          # --------------------------------------------------
+
+          Write-Host "Haetaan tulevat julkaisut..."
+
+          $futureData = Invoke-RestMethod `
+            -Uri $futureApi `
+            -Method Get
+
+          $nowUtc = [System.DateTimeOffset]::UtcNow
 
           $futureItems = @(
             $futureData.calendarPublications |
               Where-Object {
-                $_.plannedReleaseDate -and
-                [System.DateTimeOffset]::Parse(
-                  [string]$_.plannedReleaseDate
-                ) -gt $now
+                if (-not $_.plannedReleaseDate) {
+                  return $false
+                }
+
+                try {
+                  $releaseDate = [System.DateTimeOffset]::Parse(
+                    [string]$_.plannedReleaseDate
+                  )
+
+                  return $releaseDate -gt $nowUtc
+                }
+                catch {
+                  Write-Warning "Virheellinen julkaisuaika: $($_.plannedReleaseDate)"
+                  return $false
+                }
               } |
               Sort-Object plannedReleaseDate
           )
@@ -96,93 +128,202 @@ jobs:
             -WriteItem {
               param($xml, $publication)
 
+              $programs = Get-NonNullArray `
+                -Value $publication.statisticalPrograms
+
+              $topics = Get-NonNullArray `
+                -Value $publication.topics
+
+              # Otsikko
+
               $title = [string]$publication.workingTitle
 
-              if (-not $title -and @($publication.statisticalPrograms).Count -gt 0) {
-                $title = [string]$publication.statisticalPrograms[0].statisticalProgramName
+              if (:IsNullOrWhiteSpace($title)) {
+                if ($programs.Count -gt 0) {
+                  $title = [string]$programs[0].statisticalProgramName
+                }
               }
 
-              if (-not $title) {
+              if (:IsNullOrWhiteSpace($title)) {
                 $title = "Tuleva julkaisu"
               }
 
+              # Linkki
+
               $slug = ""
 
-              if (@($publication.statisticalPrograms).Count -gt 0) {
-                $slug = [string]$publication.statisticalPrograms[0].statisticalProgramSlug
+              if ($programs.Count -gt 0) {
+                $slug = [string]$programs[0].statisticalProgramSlug
               }
 
-              if ($slug) {
-                $link = "https://stat.fi/fi/tilasto/$slug"
+              if (:IsNullOrWhiteSpace($slug)) {
+                $itemLink = $calendarUrl
               }
               else {
-                $link = $calendarUrl
+                $itemLink = "https://stat.fi/fi/tilasto/$slug"
               }
 
-              $helsinki = [System.TimeZoneInfo]::FindSystemTimeZoneById(
-                "Europe/Helsinki"
+              # Julkaisuaika
+
+              $releaseTime = [System.DateTimeOffset]::Parse(
+                [string]$publication.plannedReleaseDate
               )
 
-              $releaseTime = [System.TimeZoneInfo]::ConvertTime(
-                [System.DateTimeOffset]::Parse(
-                  [string]$publication.plannedReleaseDate
-                ),
-                $helsinki
+              $helsinkiTime = [System.TimeZoneInfo]::ConvertTime(
+                $releaseTime,
+                $helsinkiTimeZone
               )
 
-              $date = $releaseTime.ToString(
+              $formattedDate = $helsinkiTime.ToString(
                 "d.M.yyyy 'klo' HH.mm",
                 [System.Globalization.CultureInfo]::GetCultureInfo("fi-FI")
               )
 
+              # Tilastojen nimet
+
               $statistics = @(
-                $publication.statisticalPrograms |
-                  ForEach-Object { $_.statisticalProgramName }
+                $programs |
+                  ForEach-Object {
+                    [string]$_.statisticalProgramName
+                  } |
+                  Where-Object {
+                    -not :IsNullOrWhiteSpace($_)
+                  }
               ) -join ", "
 
-              $topics = @(
-                $publication.topics |
-                  ForEach-Object { $_.topicName }
+              # Aiheiden nimet
+
+              $topicNames = @(
+                $topics |
+                  ForEach-Object {
+                    [string]$_.topicName
+                  } |
+                  Where-Object {
+                    -not :IsNullOrWhiteSpace($_)
+                  }
               ) -join ", "
 
-              $description = @(
-                "Julkaisuajankohta: $date"
-                if ($statistics) { "Tilasto: $statistics" }
-                if ($topics) { "Aihe: $topics" }
-                if ($publication.pubType) {
+              # Kuvaus
+
+              $descriptionLines = [System.Collections.Generic.List[string]]::new()
+
+              $descriptionLines.Add(
+                "Julkaisuajankohta: $formattedDate"
+              )
+
+              if (-not :IsNullOrWhiteSpace($statistics)) {
+                $descriptionLines.Add(
+                  "Tilasto: $statistics"
+                )
+              }
+
+              if (-not :IsNullOrWhiteSpace($topicNames)) {
+                $descriptionLines.Add(
+                  "Aihe: $topicNames"
+                )
+              }
+
+              if (-not :IsNullOrWhiteSpace(
+                [string]$publication.pubType
+              )) {
+                $descriptionLines.Add(
                   "Julkaisutyyppi: $($publication.pubType)"
-                }
-                if ($publication.plannedReleaseDateChanged) {
+                )
+              }
+
+              if ($publication.plannedReleaseDateChanged -eq $true) {
+                $descriptionLines.Add(
                   "Julkaisuajankohtaa on muutettu."
+                )
+
+                if ($publication.originalPlannedReleaseDate) {
+                  try {
+                    $originalTime = [System.DateTimeOffset]::Parse(
+                      [string]$publication.originalPlannedReleaseDate
+                    )
+
+                    $originalHelsinkiTime = [System.TimeZoneInfo]::ConvertTime(
+                      $originalTime,
+                      $helsinkiTimeZone
+                    )
+
+                    $formattedOriginalDate = $originalHelsinkiTime.ToString(
+                      "d.M.yyyy 'klo' HH.mm",
+                      [System.Globalization.CultureInfo]::GetCultureInfo(
+                        "fi-FI"
+                      )
+                    )
+
+                    $descriptionLines.Add(
+                      "Alkuperäinen ajankohta: $formattedOriginalDate"
+                    )
+                  }
+                  catch {
+                    Write-Warning "Alkuperäistä julkaisuaikaa ei voitu käsitellä."
+                  }
                 }
-                if ($publication.cancelledPublication) {
+              }
+
+              if ($publication.cancelledPublication -eq $true) {
+                $descriptionLines.Add(
                   "JULKAISU ON PERUTTU."
-                }
-              ) -join "`n"
+                )
+              }
+
+              # RSS-merkintä
 
               $xml.WriteStartElement("item")
-              $xml.WriteElementString("title", $title.Trim())
-              $xml.WriteElementString("link", $link)
+              $xml.WriteElementString(
+                "title",
+                $title.Trim()
+              )
+              $xml.WriteElementString(
+                "link",
+                $itemLink
+              )
+
               $xml.WriteStartElement("guid")
-              $xml.WriteAttributeString("isPermaLink", "false")
-              $xml.WriteString([string]$publication.id)
+              $xml.WriteAttributeString(
+                "isPermaLink",
+                "false"
+              )
+              $xml.WriteString(
+                [string]$publication.id
+              )
               $xml.WriteEndElement()
-              $xml.WriteElementString("description", $description)
+
+              $xml.WriteElementString(
+                "description",
+                ($descriptionLines -join "`n")
+              )
+
               $xml.WriteEndElement()
             }
 
+          Write-Host "Tulevien julkaisujen RSS muodostettu."
           Write-Host "Tulevia julkaisuja: $($futureItems.Count)"
 
+          # --------------------------------------------------
+          # Julkaistut tiedotteet
+          # --------------------------------------------------
+
           Write-Host "Haetaan julkaistut tiedotteet..."
-          $publishedData = Invoke-RestMethod -Uri $publishedApi -Method Get
+
+          $publishedData = Invoke-RestMethod `
+            -Uri $publishedApi `
+            -Method Get
 
           $releaseItems = @(
             $publishedData.publications |
               Where-Object {
                 $_.published -eq $true -and
                 $_.pubType -eq "tiedote" -and
-                $_.title -and
-                $_.id
+                -not :IsNullOrWhiteSpace(
+                  [string]$_.title
+                ) -and
+                -not :IsNullOrWhiteSpace(
+                  [string]$_.id
+                )
               } |
               Sort-Object plannedReleaseDate -Descending
           )
@@ -196,23 +337,35 @@ jobs:
             -WriteItem {
               param($xml, $publication)
 
-              $link = "https://stat.fi/fi/julkaisu/$($publication.id)"
+              $itemLink = "https://stat.fi/fi/julkaisu/$($publication.id)"
+              $title = ([string]$publication.title).Trim()
 
               $xml.WriteStartElement("item")
               $xml.WriteElementString(
                 "title",
-                ([string]$publication.title).Trim()
+                $title
               )
-              $xml.WriteElementString("link", $link)
+              $xml.WriteElementString(
+                "link",
+                $itemLink
+              )
+
               $xml.WriteStartElement("guid")
-              $xml.WriteAttributeString("isPermaLink", "true")
-              $xml.WriteString($link)
+              $xml.WriteAttributeString(
+                "isPermaLink",
+                "true"
+              )
+              $xml.WriteString(
+                $itemLink
+              )
               $xml.WriteEndElement()
+
               $xml.WriteEndElement()
             }
 
+          Write-Host "Tiedotteiden RSS muodostettu."
           Write-Host "Julkaistuja tiedotteita: $($releaseItems.Count)"
-          Write-Host "Molemmat RSS-tiedostot muodostettu."
+          Write-Host "Molemmat RSS-tiedostot muodostettu onnistuneesti."
 
       - name: Tallenna muuttuneet RSS-syotteet
         shell: bash
