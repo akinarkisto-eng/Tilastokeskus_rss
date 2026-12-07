@@ -107,6 +107,15 @@ Aihe: Ympäristö ja luonto
 Julkaisutyyppi: tiedote</description>
     </item>
     <item>
+      <title>Maatalouden taloustilit (EAA) 2026, ennakko</title>
+      <link>https://stat.fi/fi/tilasto/eaa</link>
+      <guid isPermaLink="false">cmfozd35e5leq07vyt5ifcpvx</guid>
+      <description>Julkaisuajankohta: 11.12.2026 klo 08.00
+Tilasto: Maatalouden taloustilit (EAA)
+Aihe: Kansantalous, Maa-, metsä- ja kalatalous
+Julkaisutyyppi: tiedote</description>
+    </item>
+    <item>
       <title>Kiinteistön ylläpidon kustannusindeksi 2026, 3. vuosineljännes</title>
       <link>https://stat.fi/fi/tilasto/kyki</link>
       <guid isPermaLink="false">cmfmi18v718rm07w0hk1o3gj6</guid>
@@ -122,15 +131,6 @@ Julkaisutyyppi: tiedote</description>
       <description>Julkaisuajankohta: 11.12.2026 klo 08.00
 Tilasto: Koulutukseen hakeutuminen
 Aihe: Koulutus ja tutkimus
-Julkaisutyyppi: tiedote</description>
-    </item>
-    <item>
-      <title>Maatalouden taloustilit (EAA) 2026, ennakko</title>
-      <link>https://stat.fi/fi/tilasto/eaa</link>
-      <guid isPermaLink="false">cmfozd35e5leq07vyt5ifcpvx</guid>
-      <description>Julkaisuajankohta: 11.12.2026 klo 08.00
-Tilasto: Maatalouden taloustilit (EAA)
-Aihe: Kansantalous, Maa-, metsä- ja kalatalous
 Julkaisutyyppi: tiedote</description>
     </item>
     <item>
@@ -161,22 +161,6 @@ Aihe: Liikenne ja matkailu
 Julkaisutyyppi: tiedote</description>
     </item>
     <item>
-      <title>Tutkimus- ja kehittäminen 2025</title>
-      <link>https://stat.fi/fi/tilastot/tulevat-julkaisut</link>
-      <guid isPermaLink="false">cmx38swzx35o406vzz9vgsbkx</guid>
-      <description>Julkaisuajankohta: 15.12.2026 klo 00.00
-Julkaisutyyppi: tietokantajulkistus</description>
-    </item>
-    <item>
-      <title>Kulttuuri 2025, taiteen perusopetus</title>
-      <link>https://stat.fi/fi/tilasto/klt</link>
-      <guid isPermaLink="false">cmfwjq29vinp207w15r1zcb2z</guid>
-      <description>Julkaisuajankohta: 15.12.2026 klo 08.00
-Tilasto: Kulttuuri
-Aihe: Kulttuuri, media ja ajankäyttö
-Julkaisutyyppi: tiedote</description>
-    </item>
-    <item>
       <title>Maatalouden tuotantovälineiden ostohintaindeksi 2026, lokakuu</title>
       <link>https://stat.fi/fi/tilasto/ttohi</link>
       <guid isPermaLink="false">cmq50v9bzezyx06vsni83k54r</guid>
@@ -201,6 +185,15 @@ Julkaisutyyppi: tiedote</description>
       <description>Julkaisuajankohta: 15.12.2026 klo 08.00
 Tilasto: Rakennuskanta ja uudistuotanto
 Aihe: Asuminen ja rakentaminen, Kansantalous
+Julkaisutyyppi: tiedote</description>
+    </item>
+    <item>
+      <title>Kulttuuri 2025, taiteen perusopetus</title>
+      <link>https://stat.fi/fi/tilasto/klt</link>
+      <guid isPermaLink="false">cmfwjq29vinp207w15r1zcb2z</guid>
+      <description>Julkaisuajankohta: 15.12.2026 klo 08.00
+Tilasto: Kulttuuri
+Aihe: Kulttuuri, media ja ajankäyttö
 Julkaisutyyppi: tiedote</description>
     </item>
     <item>
