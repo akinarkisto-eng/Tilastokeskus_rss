@@ -38,7 +38,10 @@ jobs:
             $settings.Encoding = [System.Text.UTF8Encoding]::new($false)
             $settings.OmitXmlDeclaration = $false
 
-            $xml = [System.Xml.XmlWriter]::Create($Path, $settings)
+            $xml = [System.Xml.XmlWriter]::Create(
+              $Path,
+              $settings
+            )
 
             try {
               $xml.WriteStartDocument()
@@ -60,19 +63,8 @@ jobs:
               $xml.WriteEndDocument()
             }
             finally {
-              $xml.Close()
+              $xml.Dispose()
             }
-          }
-
-          function Get-NonNullArray {
-            param($Value)
-
-            return @(
-              $Value |
-                Where-Object {
-                  $null -ne $_
-                }
-            )
           }
 
           $calendarUrl = "https://stat.fi/fi/tilastot/tulevat-julkaisut"
@@ -85,9 +77,9 @@ jobs:
             "Europe/Helsinki"
           )
 
-          # --------------------------------------------------
-          # Tulevat julkaisut
-          # --------------------------------------------------
+          # ==================================================
+          # TULEVAT JULKAISUT
+          # ==================================================
 
           Write-Host "Haetaan tulevat julkaisut..."
 
@@ -112,7 +104,7 @@ jobs:
                   return $releaseDate -gt $nowUtc
                 }
                 catch {
-                  Write-Warning "Virheellinen julkaisuaika: $($_.plannedReleaseDate)"
+                  Write-Warning "Julkaisu ohitettiin virheellisen julkaisuajan vuoksi."
                   return $false
                 }
               } |
@@ -128,27 +120,33 @@ jobs:
             -WriteItem {
               param($xml, $publication)
 
-              $programs = Get-NonNullArray `
-                -Value $publication.statisticalPrograms
+              $programs = @(
+                $publication.statisticalPrograms |
+                  Where-Object {
+                    $null -ne $_
+                  }
+              )
 
-              $topics = Get-NonNullArray `
-                -Value $publication.topics
+              $topics = @(
+                $publication.topics |
+                  Where-Object {
+                    $null -ne $_
+                  }
+              )
 
               # Otsikko
 
               $title = [string]$publication.workingTitle
 
-              if (:IsNullOrWhiteSpace($title)) {
-                if ($programs.Count -gt 0) {
-                  $title = [string]$programs[0].statisticalProgramName
-                }
+              if (-not $title -and $programs.Count -gt 0) {
+                $title = [string]$programs[0].statisticalProgramName
               }
 
-              if (:IsNullOrWhiteSpace($title)) {
+              if (-not $title) {
                 $title = "Tuleva julkaisu"
               }
 
-              # Linkki
+              # Tilastokohtainen linkki
 
               $slug = ""
 
@@ -156,14 +154,14 @@ jobs:
                 $slug = [string]$programs[0].statisticalProgramSlug
               }
 
-              if (:IsNullOrWhiteSpace($slug)) {
-                $itemLink = $calendarUrl
-              }
-              else {
+              if ($slug) {
                 $itemLink = "https://stat.fi/fi/tilasto/$slug"
               }
+              else {
+                $itemLink = $calendarUrl
+              }
 
-              # Julkaisuaika
+              # Julkaisuaika Suomen ajassa
 
               $releaseTime = [System.DateTimeOffset]::Parse(
                 [string]$publication.plannedReleaseDate
@@ -176,7 +174,9 @@ jobs:
 
               $formattedDate = $helsinkiTime.ToString(
                 "d.M.yyyy 'klo' HH.mm",
-                [System.Globalization.CultureInfo]::GetCultureInfo("fi-FI")
+                [System.Globalization.CultureInfo]::GetCultureInfo(
+                  "fi-FI"
+                )
               )
 
               # Tilastojen nimet
@@ -187,7 +187,7 @@ jobs:
                     [string]$_.statisticalProgramName
                   } |
                   Where-Object {
-                    -not :IsNullOrWhiteSpace($_)
+                    $_
                   }
               ) -join ", "
 
@@ -199,42 +199,30 @@ jobs:
                     [string]$_.topicName
                   } |
                   Where-Object {
-                    -not :IsNullOrWhiteSpace($_)
+                    $_
                   }
               ) -join ", "
 
               # Kuvaus
 
-              $descriptionLines = [System.Collections.Generic.List[string]]::new()
-
-              $descriptionLines.Add(
+              $descriptionLines = @(
                 "Julkaisuajankohta: $formattedDate"
               )
 
-              if (-not :IsNullOrWhiteSpace($statistics)) {
-                $descriptionLines.Add(
-                  "Tilasto: $statistics"
-                )
+              if ($statistics) {
+                $descriptionLines += "Tilasto: $statistics"
               }
 
-              if (-not :IsNullOrWhiteSpace($topicNames)) {
-                $descriptionLines.Add(
-                  "Aihe: $topicNames"
-                )
+              if ($topicNames) {
+                $descriptionLines += "Aihe: $topicNames"
               }
 
-              if (-not :IsNullOrWhiteSpace(
-                [string]$publication.pubType
-              )) {
-                $descriptionLines.Add(
-                  "Julkaisutyyppi: $($publication.pubType)"
-                )
+              if ($publication.pubType) {
+                $descriptionLines += "Julkaisutyyppi: $($publication.pubType)"
               }
 
               if ($publication.plannedReleaseDateChanged -eq $true) {
-                $descriptionLines.Add(
-                  "Julkaisuajankohtaa on muutettu."
-                )
+                $descriptionLines += "Julkaisuajankohtaa on muutettu."
 
                 if ($publication.originalPlannedReleaseDate) {
                   try {
@@ -254,9 +242,7 @@ jobs:
                       )
                     )
 
-                    $descriptionLines.Add(
-                      "Alkuperäinen ajankohta: $formattedOriginalDate"
-                    )
+                    $descriptionLines += "Alkuperäinen ajankohta: $formattedOriginalDate"
                   }
                   catch {
                     Write-Warning "Alkuperäistä julkaisuaikaa ei voitu käsitellä."
@@ -265,9 +251,7 @@ jobs:
               }
 
               if ($publication.cancelledPublication -eq $true) {
-                $descriptionLines.Add(
-                  "JULKAISU ON PERUTTU."
-                )
+                $descriptionLines += "JULKAISU ON PERUTTU."
               }
 
               # RSS-merkintä
@@ -303,9 +287,9 @@ jobs:
           Write-Host "Tulevien julkaisujen RSS muodostettu."
           Write-Host "Tulevia julkaisuja: $($futureItems.Count)"
 
-          # --------------------------------------------------
-          # Julkaistut tiedotteet
-          # --------------------------------------------------
+          # ==================================================
+          # JULKAISTUT TIEDOTTEET
+          # ==================================================
 
           Write-Host "Haetaan julkaistut tiedotteet..."
 
@@ -318,12 +302,8 @@ jobs:
               Where-Object {
                 $_.published -eq $true -and
                 $_.pubType -eq "tiedote" -and
-                -not :IsNullOrWhiteSpace(
-                  [string]$_.title
-                ) -and
-                -not :IsNullOrWhiteSpace(
-                  [string]$_.id
-                )
+                $_.title -and
+                $_.id
               } |
               Sort-Object plannedReleaseDate -Descending
           )
