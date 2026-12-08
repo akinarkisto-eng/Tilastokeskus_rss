@@ -1,0 +1,26 @@
+name: X publishing guard test
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Hae repository
+        uses: actions/checkout@v4
+
+      - name: Asenna Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Asenna testin riippuvuus
+        run: python -m pip install 'cryptography>=43,<47'
+
+      - name: Testaa kaksoisjulkaisun esto
+        run: python test_publishing_guard.py
