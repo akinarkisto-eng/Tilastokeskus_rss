@@ -108,6 +108,13 @@ def main():
         print(f'Baseline initialized: {len(state["seen"])} items; no posts made.')
         return
     history_key = 'test_seen' if TEST_MODE else 'seen'
+    pending_key = 'test_pending' if TEST_MODE else 'pending'
+    pending = state.get(pending_key)
+    if pending:
+        raise RuntimeError(
+            'UNRESOLVED PUBLISHING: item ' + str(pending.get('id')) +
+            '. Check X and reconcile state manually before retrying.'
+        )
     already = set(state.get(history_key, []))
     new = [item for item in reversed(items) if item['id'] not in already]
     print(f'New RSS items: {len(new)}; mode={MODE}; test={TEST_MODE}')
@@ -130,15 +137,24 @@ def main():
     if username != EXPECTED_USER:
         raise RuntimeError(f'Wrong account @{username}; expected @{EXPECTED_USER}')
     for item in new:
+        # Persist a fail-closed marker BEFORE making the irreversible API call.
+        # If X succeeds but the next git push fails, subsequent runs stop rather
+        # than posting the same item again. Manual reconciliation is required.
+        state[pending_key] = {'id': item['id'], 'status': 'publishing'}
+        save_state(cipher, state, 'Mark X item as publishing')
         body = json.dumps({'text': format_post(item)}, ensure_ascii=False).encode('utf-8')
         result = request('https://api.x.com/2/tweets', method='POST', data=body,
                          headers={'Authorization': 'Bearer ' + access,
                                   'Content-Type': 'application/json'})
-        if not result.get('data', {}).get('id'):
-            raise RuntimeError('X did not confirm publication')
+        post_id = result.get('data', {}).get('id')
+        if not post_id:
+            raise RuntimeError('X did not confirm publication; publishing marker retained')
         state.setdefault(history_key, []).append(item['id'])
+        state.pop(pending_key, None)
+        # A failed commit here is not safe to retry automatically: the remote
+        # state retains the pre-publish marker, blocking another post.
         save_state(cipher, state, 'Record published X item')
-        print('Published item:', item['id'])
+        print('Published item:', item['id'], 'X post ID:', post_id)
 
 
 if __name__ == '__main__':
