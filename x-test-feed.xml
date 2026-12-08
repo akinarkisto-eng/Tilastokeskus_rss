@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>X-julkaisijan testi</title>
+    <link>https://stat.fi/fi</link>
+    <description>Automaattisen julkaisemisen testi</description>
+
+    <item>
+      <title>RSS-automaation testi: Tilastokeskuksen tiedote</title>
+      <link>https://stat.fi/fi/julkaisu/cmfdx4qq44pn307w6g4sg4cqt</link>
+      <guid isPermaLink="false">x-test-2026-001</guid>
+    </item>
+
+  </channel>
+</rss>
