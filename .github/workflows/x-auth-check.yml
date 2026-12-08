@@ -1,0 +1,70 @@
+name: X OAuth refresh test
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  auth-test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Hae repository
+        uses: actions/checkout@v4
+
+      - name: Asenna Python-kirjasto
+        run: pip install cryptography
+
+      - name: Testaa OAuth-tunnuksen uusiminen
+        env:
+          X_CLIENT_ID: ${{ secrets.X_CLIENT_ID }}
+          X_STATE_KEY: ${{ secrets.X_STATE_KEY }}
+          X_EXPECTED_USERNAME: ${{ vars.X_EXPECTED_USERNAME }}
+        run: |
+          python - <<'PY'
+          import os
+          import subprocess
+          from cryptography.fernet import Fernet
+          import x_publisher as xp
+
+          cipher = Fernet(os.environ["X_STATE_KEY"].encode())
+          state = xp.load_state(cipher)
+
+          print("Uusitaan OAuth-tunnus...")
+          access_token = xp.refresh_token(state)
+
+          print("Tarkistetaan X-käyttäjätili...")
+          user = xp.request(
+              "https://api.x.com/2/users/me",
+              headers={"Authorization": "Bearer " + access_token}
+          )
+
+          actual = user["data"]["username"].lower()
+          expected = os.environ["X_EXPECTED_USERNAME"].lstrip("@").lower()
+
+          if actual != expected:
+              raise RuntimeError("Väärä X-käyttäjätili")
+
+          print("Valtuutettu tili: @" + actual)
+
+          subprocess.run(
+              ["git", "config", "user.name", "github-actions[bot]"],
+              check=True
+          )
+          subprocess.run(
+              ["git", "config", "user.email",
+               "41898282+github-actions[bot]@users.noreply.github.com"],
+              check=True
+          )
+
+          xp.save_state(
+              cipher,
+              state,
+              "Update X OAuth refresh token"
+          )
+
+          print("OAuth-uusiminen onnistui.")
+          print("Yhtään X-postausta ei julkaistu.")
+          PY
