@@ -1,0 +1,46 @@
+name: X isolated live test
+
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "Preview or publish one test entry"
+        required: true
+        default: dry_run
+        type: choice
+        options:
+          - dry_run
+          - live
+
+permissions:
+  contents: write
+
+concurrency:
+  group: x-rss-publisher
+  cancel-in-progress: false
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install dependency
+        run: python -m pip install 'cryptography>=43,<47'
+      - name: Configure git
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+      - name: Run isolated test
+        env:
+          MODE: ${{ inputs.mode }}
+          TEST_MODE: 'true'
+          RSS_URL: x-test-feed.xml
+          X_CLIENT_ID: ${{ secrets.X_CLIENT_ID }}
+          X_STATE_KEY: ${{ secrets.X_STATE_KEY }}
+          X_INITIAL_REFRESH_TOKEN: ${{ secrets.X_INITIAL_REFRESH_TOKEN }}
+          X_EXPECTED_USERNAME: ${{ vars.X_EXPECTED_USERNAME }}
+          MAX_POSTS: '1'
+        run: python x_publisher.py
