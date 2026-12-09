@@ -1,4 +1,5 @@
 name: X RSS publisher test
+
 on:
   workflow_dispatch:
     inputs:
@@ -7,12 +8,17 @@ on:
         required: true
         default: dry_run
         type: choice
-        options: [dry_run, live]
+        options:
+          - dry_run
+          - live
+
 permissions:
   contents: write
+
 concurrency:
   group: x-rss-publisher
   cancel-in-progress: false
+
 jobs:
   publish:
     runs-on: ubuntu-latest
@@ -37,5 +43,5 @@ jobs:
           X_STATE_KEY: ${{ secrets.X_STATE_KEY }}
           X_INITIAL_REFRESH_TOKEN: ${{ secrets.X_INITIAL_REFRESH_TOKEN }}
           X_EXPECTED_USERNAME: ${{ vars.X_EXPECTED_USERNAME }}
-          MAX_POSTS: '10'
+          MAX_POSTS: '15'
         run: python x_publisher.py
