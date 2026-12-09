@@ -15,7 +15,7 @@ STATE = Path('.github/x-publisher-state.enc')
 FEED = os.environ.get('RSS_URL', 'https://akinarkisto-eng.github.io/Tilastokeskus_rss/tiedotteet.xml')
 TEST_MODE = os.environ.get('TEST_MODE', 'false').lower() == 'true'
 MODE = os.environ.get('MODE', 'dry_run')
-MAX_POSTS = min(int(os.environ.get('MAX_POSTS', '2')), 5)
+MAX_POSTS = min(int(os.environ.get('MAX_POSTS', '10')), 10)
 EXPECTED_USER = os.environ.get('X_EXPECTED_USERNAME', '').lstrip('@').lower()
 CLIENT_ID = os.environ.get('X_CLIENT_ID', '')
 
