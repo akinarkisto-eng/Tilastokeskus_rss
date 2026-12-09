@@ -37,5 +37,5 @@ jobs:
           X_STATE_KEY: ${{ secrets.X_STATE_KEY }}
           X_INITIAL_REFRESH_TOKEN: ${{ secrets.X_INITIAL_REFRESH_TOKEN }}
           X_EXPECTED_USERNAME: ${{ vars.X_EXPECTED_USERNAME }}
-          MAX_POSTS: '2'
+          MAX_POSTS: '10'
         run: python x_publisher.py
