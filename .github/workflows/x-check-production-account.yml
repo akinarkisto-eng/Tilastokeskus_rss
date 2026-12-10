@@ -1,0 +1,36 @@
+name: Check production X account
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Check authorized X account
+        env:
+          X_TOKEN: ${{ secrets.X_PRODUCTION_ACCESS_TOKEN }}
+        run: |
+          python - <<'PY'
+          import os
+          import json
+          import urllib.request
+
+          token = os.environ["X_TOKEN"]
+
+          request = urllib.request.Request(
+              "https://api.x.com/2/users/me",
+              headers={"Authorization": f"Bearer {token}"}
+          )
+
+          with urllib.request.urlopen(request) as response:
+              data = json.load(response)["data"]
+
+          print("Authorized X account:")
+          print("Username:", data["username"])
+          print("User ID:", data["id"])
+          PY
