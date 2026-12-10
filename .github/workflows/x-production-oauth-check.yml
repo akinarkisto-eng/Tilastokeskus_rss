@@ -1,0 +1,33 @@
+name: X production OAuth check
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: x-production-publisher
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: true
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install 'cryptography>=43,<47'
+      - name: Configure Git identity
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+      - name: Refresh token and verify official account without posting
+        env:
+          X_CLIENT_ID: ${{ secrets.X_CLIENT_ID }}
+          X_STATE_KEY: ${{ secrets.X_PRODUCTION_STATE_KEY }}
+        run: python x_production_oauth_check.py
