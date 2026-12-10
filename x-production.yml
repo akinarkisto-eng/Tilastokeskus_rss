@@ -1,0 +1,44 @@
+name: X production publisher
+
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "dry_run first; live publishes to @Tilastokeskus"
+        required: true
+        default: dry_run
+        type: choice
+        options:
+          - dry_run
+          - live
+
+permissions:
+  contents: write
+
+concurrency:
+  group: x-production-publisher
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: true
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install 'cryptography>=43,<47'
+      - name: Configure Git identity
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+      - name: Run isolated production publisher
+        env:
+          MODE: ${{ inputs.mode }}
+          X_CLIENT_ID: ${{ secrets.X_CLIENT_ID }}
+          X_STATE_KEY: ${{ secrets.X_PRODUCTION_STATE_KEY }}
+          X_INITIAL_REFRESH_TOKEN: ${{ secrets.X_PRODUCTION_REFRESH_TOKEN }}
+        run: python x_production_publisher.py
