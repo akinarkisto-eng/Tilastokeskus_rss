@@ -1,0 +1,42 @@
+name: Bluesky production publisher
+
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "dry_run first; live publishes to Bluesky"
+        required: true
+        default: dry_run
+        type: choice
+        options:
+          - dry_run
+          - live
+
+permissions:
+  contents: write
+
+concurrency:
+  group: bluesky-production-publisher
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: true
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Configure Git
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+      - name: Run Bluesky publisher
+        env:
+          MODE: ${{ inputs.mode }}
+          BLUESKY_HANDLE: ${{ secrets.BLUESKY_HANDLE }}
+          BLUESKY_APP_PASSWORD: ${{ secrets.BLUESKY_APP_PASSWORD }}
+        run: python bluesky_publisher.py
