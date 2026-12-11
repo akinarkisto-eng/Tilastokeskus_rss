@@ -36,16 +36,16 @@ Julkaisutyyppi: tiedote</description>
       <title>Tutkimus- ja kehittäminen 2025, täydennysjulkistus</title>
       <link>https://stat.fi/fi/tilasto/tkke</link>
       <guid isPermaLink="false">cmx38swzx35o406vzz9vgsbkx</guid>
-      <description>Julkaisuajankohta: 15.12.2026 klo 00.00
+      <description>Julkaisuajankohta: 15.12.2026 klo 08.00
 Tilasto: Tutkimus- ja kehittämistoiminta
 Julkaisutyyppi: tietokantajulkistus</description>
     </item>
     <item>
-      <title>Maatalouden tuotantovälineiden ostohintaindeksi 2026, lokakuu</title>
-      <link>https://stat.fi/fi/tilasto/ttohi</link>
-      <guid isPermaLink="false">cmq50v9bzezyx06vsni83k54r</guid>
+      <title>Maatalouden tuottajahintaindeksi 2026, lokakuu, ennakko</title>
+      <link>https://stat.fi/fi/tilasto/mthi</link>
+      <guid isPermaLink="false">cmq4xifivcbvm07vxusuys7m5</guid>
       <description>Julkaisuajankohta: 15.12.2026 klo 08.00
-Tilasto: Maatalouden tuotantovälineiden ostohintaindeksi
+Tilasto: Maatalouden tuottajahintaindeksi
 Aihe: Maa-, metsä- ja kalatalous, Hinnat ja kulutus
 Julkaisutyyppi: tiedote</description>
     </item>
@@ -77,11 +77,11 @@ Aihe: Liikenne ja matkailu, Kulttuuri, media ja ajankäyttö
 Julkaisutyyppi: tiedote</description>
     </item>
     <item>
-      <title>Maatalouden tuottajahintaindeksi 2026, lokakuu, ennakko</title>
-      <link>https://stat.fi/fi/tilasto/mthi</link>
-      <guid isPermaLink="false">cmq4xifivcbvm07vxusuys7m5</guid>
+      <title>Maatalouden tuotantovälineiden ostohintaindeksi 2026, lokakuu</title>
+      <link>https://stat.fi/fi/tilasto/ttohi</link>
+      <guid isPermaLink="false">cmq50v9bzezyx06vsni83k54r</guid>
       <description>Julkaisuajankohta: 15.12.2026 klo 08.00
-Tilasto: Maatalouden tuottajahintaindeksi
+Tilasto: Maatalouden tuotantovälineiden ostohintaindeksi
 Aihe: Maa-, metsä- ja kalatalous, Hinnat ja kulutus
 Julkaisutyyppi: tiedote</description>
     </item>
@@ -867,9 +867,9 @@ Aihe: Liikenne ja matkailu
 Julkaisutyyppi: katsaus</description>
     </item>
     <item>
-      <title>Osakeasuntojen hinnat 2026, joulukuu</title>
+      <title>Osakeasuntojen hinnat 2026, 4. vuosineljännes</title>
       <link>https://stat.fi/fi/tilasto/ashi</link>
-      <guid isPermaLink="false">cmtibmjszbeuv06w5vmzded9x</guid>
+      <guid isPermaLink="false">cmtibof2vbg0u06w5y5s1lov8</guid>
       <description>Julkaisuajankohta: 28.1.2027 klo 08.00
 Tilasto: Osakeasuntojen hinnat
 Aihe: Asuminen ja rakentaminen, Hinnat ja kulutus
@@ -894,9 +894,18 @@ Aihe: Työ, palkat ja toimeentulo
 Julkaisutyyppi: tietokantajulkistus</description>
     </item>
     <item>
-      <title>Osakeasuntojen hinnat 2026, 4. vuosineljännes</title>
+      <title>Osakeasuntojen hinnat 2026, joulukuu</title>
       <link>https://stat.fi/fi/tilasto/ashi</link>
-      <guid isPermaLink="false">cmtibof2vbg0u06w5y5s1lov8</guid>
+      <guid isPermaLink="false">cmtibmjszbeuv06w5vmzded9x</guid>
+      <description>Julkaisuajankohta: 28.1.2027 klo 08.00
+Tilasto: Osakeasuntojen hinnat
+Aihe: Asuminen ja rakentaminen, Hinnat ja kulutus
+Julkaisutyyppi: tiedote</description>
+    </item>
+    <item>
+      <title>Osakeasuntojen hinnat 2026, ennakko</title>
+      <link>https://stat.fi/fi/tilasto/ashi</link>
+      <guid isPermaLink="false">cmtibpv97bh1506w5anmqqqy2</guid>
       <description>Julkaisuajankohta: 28.1.2027 klo 08.00
 Tilasto: Osakeasuntojen hinnat
 Aihe: Asuminen ja rakentaminen, Hinnat ja kulutus
