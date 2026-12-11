@@ -1,0 +1,47 @@
+name: Bluesky single post test
+
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "Preview first; live publishes ONE clearly labeled test to @stat.fi"
+        type: choice
+        required: true
+        default: dry_run
+        options:
+          - dry_run
+          - live
+      confirmation:
+        description: "For live only, type JULKAISE TESTI"
+        required: false
+        default: ''
+
+permissions:
+  contents: write
+
+concurrency:
+  group: bluesky-production-publisher
+  cancel-in-progress: false
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: true
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Configure git identity
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+      - name: Preview or publish one test
+        env:
+          MODE: ${{ inputs.mode }}
+          CONFIRM: ${{ inputs.confirmation }}
+          BLUESKY_HANDLE: ${{ secrets.BLUESKY_HANDLE }}
+          BLUESKY_APP_PASSWORD: ${{ secrets.BLUESKY_APP_PASSWORD }}
+        run: python bluesky_single_test.py
