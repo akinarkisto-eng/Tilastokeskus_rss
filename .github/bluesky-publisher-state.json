@@ -88,14 +88,10 @@
     "https://stat.fi/fi/julkaisu/cmfxlb8z094ck07w33f2j03gr",
     "https://stat.fi/fi/julkaisu/cmfpal7lkaquc07vyulzqf7js",
     "https://stat.fi/fi/julkaisu/cmg679hlkyip707w022qj7v4z",
-    "https://stat.fi/fi/julkaisu/cmfp99vvraagp08urorj45p22"
+    "https://stat.fi/fi/julkaisu/cmfp99vvraagp08urorj45p22",
+    "https://stat.fi/fi/julkaisu/cmfb0t4sr33r007ussmr2iax1"
   ],
   "queue": [
-    {
-      "id": "https://stat.fi/fi/julkaisu/cmfb0t4sr33r007ussmr2iax1",
-      "title": "Inflaatio 3,2 % marraskuussa 2026",
-      "link": "https://stat.fi/fi/julkaisu/cmfb0t4sr33r007ussmr2iax1"
-    },
     {
       "id": "https://stat.fi/fi/julkaisu/cmfnryz1fct7j07w0ofp8cwyt",
       "title": "Vaihtotase oli alijäämäinen vuoden 2026 lokakuussa",
@@ -107,7 +103,5 @@
       "link": "https://stat.fi/fi/julkaisu/cmg0v0eqm0e4d07w0p3sohr11"
     }
   ],
-  "pending": {
-    "id": "https://stat.fi/fi/julkaisu/cmfb0t4sr33r007ussmr2iax1"
-  }
+  "pending": null
 }
