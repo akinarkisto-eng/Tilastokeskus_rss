@@ -6,6 +6,21 @@
     <description>Tilastokeskuksen uusimmat julkaistut tiedotteet</description>
     <language>fi</language>
     <item>
+      <title>Merikuljetusten määrä väheni 10 % vuoden takaisesta lokakuussa 2026</title>
+      <link>https://stat.fi/fi/julkaisu/cmg0v0eqm0e4d07w0p3sohr11</link>
+      <guid isPermaLink="true">https://stat.fi/fi/julkaisu/cmg0v0eqm0e4d07w0p3sohr11</guid>
+    </item>
+    <item>
+      <title>Vaihtotase oli alijäämäinen vuoden 2026 lokakuussa</title>
+      <link>https://stat.fi/fi/julkaisu/cmfnryz1fct7j07w0ofp8cwyt</link>
+      <guid isPermaLink="true">https://stat.fi/fi/julkaisu/cmfnryz1fct7j07w0ofp8cwyt</guid>
+    </item>
+    <item>
+      <title>Inflaatio 3,2 % marraskuussa 2026</title>
+      <link>https://stat.fi/fi/julkaisu/cmfb0t4sr33r007ussmr2iax1</link>
+      <guid isPermaLink="true">https://stat.fi/fi/julkaisu/cmfb0t4sr33r007ussmr2iax1</guid>
+    </item>
+    <item>
       <title>Kasvihuonekaasupäästöt vähenivät energiasektorin 11 % laskun ansiosta vuonna 2025</title>
       <link>https://stat.fi/fi/julkaisu/cmg0dvhx85uvh07t75d6w345i</link>
       <guid isPermaLink="true">https://stat.fi/fi/julkaisu/cmg0dvhx85uvh07t75d6w345i</guid>
@@ -26,19 +41,9 @@
       <guid isPermaLink="true">https://stat.fi/fi/julkaisu/cmf53sbiei84f06w2v5qni7sv</guid>
     </item>
     <item>
-      <title>Teollisuuden uudet tilaukset kasvoivat vuoden 2026 lokakuussa 12,1 % vuodentakaisesta</title>
-      <link>https://stat.fi/fi/julkaisu/cmg4sr8rjicd607w0f4n9kymt</link>
-      <guid isPermaLink="true">https://stat.fi/fi/julkaisu/cmg4sr8rjicd607w0f4n9kymt</guid>
-    </item>
-    <item>
-      <title>Lämmitysenergian hinnat jatkoivat nousua vuoden 2026 syyskuussa vuoden takaiseen verrattuna</title>
-      <link>https://stat.fi/fi/julkaisu/cmg4sitc7ifgj07w737bl47lx</link>
-      <guid isPermaLink="true">https://stat.fi/fi/julkaisu/cmg4sitc7ifgj07w737bl47lx</guid>
-    </item>
-    <item>
-      <title>Rakentamisen liikevaihto kasvoi vuoden 2026 lokakuussa 15,5 % vuodentakaisesta</title>
-      <link>https://stat.fi/fi/julkaisu/cmg0qow6gazbo07updrne661w</link>
-      <guid isPermaLink="true">https://stat.fi/fi/julkaisu/cmg0qow6gazbo07updrne661w</guid>
+      <title>Teollisuustuotanto väheni lokakuussa 2026 edellisestä kuukaudesta mutta kasvoi vuodentakaisesta</title>
+      <link>https://stat.fi/fi/julkaisu/cmfwg00d5h15308vzk034y0y9</link>
+      <guid isPermaLink="true">https://stat.fi/fi/julkaisu/cmfwg00d5h15308vzk034y0y9</guid>
     </item>
     <item>
       <title>Teollisuuden liikevaihto kasvoi 7,7 % vuoden 2026 lokakuussa</title>
@@ -46,19 +51,29 @@
       <guid isPermaLink="true">https://stat.fi/fi/julkaisu/cmg0gy78675xq07t7da1mezk7</guid>
     </item>
     <item>
-      <title>Teollisuustuotanto väheni lokakuussa 2026 edellisestä kuukaudesta mutta kasvoi vuodentakaisesta</title>
-      <link>https://stat.fi/fi/julkaisu/cmfwg00d5h15308vzk034y0y9</link>
-      <guid isPermaLink="true">https://stat.fi/fi/julkaisu/cmfwg00d5h15308vzk034y0y9</guid>
+      <title>Rakentamisen liikevaihto kasvoi vuoden 2026 lokakuussa 15,5 % vuodentakaisesta</title>
+      <link>https://stat.fi/fi/julkaisu/cmg0qow6gazbo07updrne661w</link>
+      <guid isPermaLink="true">https://stat.fi/fi/julkaisu/cmg0qow6gazbo07updrne661w</guid>
     </item>
     <item>
-      <title>Korjausrakentamisen arvo nousi vuoden 2026 kolmannella neljänneksellä</title>
-      <link>https://stat.fi/fi/julkaisu/cmfqfgpw1746s07w32f6gri8x</link>
-      <guid isPermaLink="true">https://stat.fi/fi/julkaisu/cmfqfgpw1746s07w32f6gri8x</guid>
+      <title>Lämmitysenergian hinnat jatkoivat nousua vuoden 2026 syyskuussa vuoden takaiseen verrattuna</title>
+      <link>https://stat.fi/fi/julkaisu/cmg4sitc7ifgj07w737bl47lx</link>
+      <guid isPermaLink="true">https://stat.fi/fi/julkaisu/cmg4sitc7ifgj07w737bl47lx</guid>
+    </item>
+    <item>
+      <title>Teollisuuden uudet tilaukset kasvoivat vuoden 2026 lokakuussa 12,1 % vuodentakaisesta</title>
+      <link>https://stat.fi/fi/julkaisu/cmg4sr8rjicd607w0f4n9kymt</link>
+      <guid isPermaLink="true">https://stat.fi/fi/julkaisu/cmg4sr8rjicd607w0f4n9kymt</guid>
     </item>
     <item>
       <title>Toisen asteen koulutuksessa opiskeltiin kielistä eniten englantia vuonna 2025</title>
       <link>https://stat.fi/fi/julkaisu/cmg4p82grgf6v07w0rh3gp7e2</link>
       <guid isPermaLink="true">https://stat.fi/fi/julkaisu/cmg4p82grgf6v07w0rh3gp7e2</guid>
+    </item>
+    <item>
+      <title>Korjausrakentamisen arvo nousi vuoden 2026 kolmannella neljänneksellä</title>
+      <link>https://stat.fi/fi/julkaisu/cmfqfgpw1746s07w32f6gri8x</link>
+      <guid isPermaLink="true">https://stat.fi/fi/julkaisu/cmfqfgpw1746s07w32f6gri8x</guid>
     </item>
     <item>
       <title>Rakennusyritysten tekemien korjausurakoiden arvo oli 8,9 miljardia euroa vuonna 2025</title>
@@ -86,16 +101,6 @@
       <guid isPermaLink="true">https://stat.fi/fi/julkaisu/cmfm9q61uwxmn07ul3255lls3</guid>
     </item>
     <item>
-      <title>Teollisuuden myydyn tuotannon arvo vuonna 2025 oli 91,7 miljardia euroa</title>
-      <link>https://stat.fi/fi/julkaisu/cmfxoyqicb2ro07w32kktns7s</link>
-      <guid isPermaLink="true">https://stat.fi/fi/julkaisu/cmfxoyqicb2ro07w32kktns7s</guid>
-    </item>
-    <item>
-      <title>Tutkimus- ja kehittämistoiminnan osuus bruttokansantuotteesta 3,3 % vuonna 2025</title>
-      <link>https://stat.fi/fi/julkaisu/cmfqnmgkr0wls07uot0e7v4q4</link>
-      <guid isPermaLink="true">https://stat.fi/fi/julkaisu/cmfqnmgkr0wls07uot0e7v4q4</guid>
-    </item>
-    <item>
       <title>Kulttuurialan yritysten toimipaikoista lähes puolet sijaitsi Uudellamaalla vuonna 2024</title>
       <link>https://stat.fi/fi/julkaisu/cmfpew9id1e6008vx91bziw2v</link>
       <guid isPermaLink="true">https://stat.fi/fi/julkaisu/cmfpew9id1e6008vx91bziw2v</guid>
@@ -104,6 +109,16 @@
       <title>Syntyvyydessä pientä nousua korkeasti koulutetuilla vuonna 2025</title>
       <link>https://stat.fi/fi/julkaisu/cmfkus1xgjn6d07ulfff6g0kd</link>
       <guid isPermaLink="true">https://stat.fi/fi/julkaisu/cmfkus1xgjn6d07ulfff6g0kd</guid>
+    </item>
+    <item>
+      <title>Teollisuuden myydyn tuotannon arvo vuonna 2025 oli 91,7 miljardia euroa</title>
+      <link>https://stat.fi/fi/julkaisu/cmfxoyqicb2ro07w32kktns7s</link>
+      <guid isPermaLink="true">https://stat.fi/fi/julkaisu/cmfxoyqicb2ro07w32kktns7s</guid>
+    </item>
+    <item>
+      <title>Tutkimus- ja kehittämistoiminnan osuus bruttokansantuotteesta 3,3 % vuonna 2025</title>
+      <link>https://stat.fi/fi/julkaisu/cmfqnmgkr0wls07uot0e7v4q4</link>
+      <guid isPermaLink="true">https://stat.fi/fi/julkaisu/cmfqnmgkr0wls07uot0e7v4q4</guid>
     </item>
     <item>
       <title>Ennakollisen yhdenmukaistetun kuluttajahintaindeksin vuosimuutos 3,1 % marraskuussa 2026</title>
@@ -146,14 +161,14 @@
       <guid isPermaLink="true">https://stat.fi/fi/julkaisu/cmf5hk1e83swx07urzv1hsuvs</guid>
     </item>
     <item>
-      <title>Tekoälyteknologioita käytti 55 % yrityksistä vuonna 2026</title>
-      <link>https://stat.fi/fi/julkaisu/cmg3lr6bibv5t07w01yzsme6p</link>
-      <guid isPermaLink="true">https://stat.fi/fi/julkaisu/cmg3lr6bibv5t07w01yzsme6p</guid>
-    </item>
-    <item>
       <title>Maakuntien talouskehitys vaihtelevaa vuonna 2025</title>
       <link>https://stat.fi/fi/julkaisu/cmfp3267l7oft07vyk0uy6ykm</link>
       <guid isPermaLink="true">https://stat.fi/fi/julkaisu/cmfp3267l7oft07vyk0uy6ykm</guid>
+    </item>
+    <item>
+      <title>Tekoälyteknologioita käytti 55 % yrityksistä vuonna 2026</title>
+      <link>https://stat.fi/fi/julkaisu/cmg3lr6bibv5t07w01yzsme6p</link>
+      <guid isPermaLink="true">https://stat.fi/fi/julkaisu/cmg3lr6bibv5t07w01yzsme6p</guid>
     </item>
     <item>
       <title>Yöpymisten määrä majoitusliikkeissä kasvoi 3 % edellisvuodesta lokakuussa 2026</title>
@@ -196,19 +211,14 @@
       <guid isPermaLink="true">https://stat.fi/fi/julkaisu/cmfy04zjagu8f07ut939phtid</guid>
     </item>
     <item>
-      <title>Tieliikenteessä kuoli 14 ihmistä lokakuussa 2026</title>
-      <link>https://stat.fi/fi/julkaisu/cmf6mrc6e0sv707urcmrvc422</link>
-      <guid isPermaLink="true">https://stat.fi/fi/julkaisu/cmf6mrc6e0sv707urcmrvc422</guid>
-    </item>
-    <item>
       <title>Kotimaan vapaa-ajanmatkailu kasvoi hieman syyskuussa 2026</title>
       <link>https://stat.fi/fi/julkaisu/cmfv01yvx2ef407w1c5wq0a6i</link>
       <guid isPermaLink="true">https://stat.fi/fi/julkaisu/cmfv01yvx2ef407w1c5wq0a6i</guid>
     </item>
     <item>
-      <title>Vanhojen omakotitalojen hinnat laskivat 1,6 % vuoden takaisesta heinä-syyskuussa 2026</title>
-      <link>https://stat.fi/fi/julkaisu/cmfdxue6351xn07w6es5sxql5</link>
-      <guid isPermaLink="true">https://stat.fi/fi/julkaisu/cmfdxue6351xn07w6es5sxql5</guid>
+      <title>Tieliikenteessä kuoli 14 ihmistä lokakuussa 2026</title>
+      <link>https://stat.fi/fi/julkaisu/cmf6mrc6e0sv707urcmrvc422</link>
+      <guid isPermaLink="true">https://stat.fi/fi/julkaisu/cmf6mrc6e0sv707urcmrvc422</guid>
     </item>
     <item>
       <title>Suomen lentokenttien kautta lensi 1,9 miljoonaa matkustajaa lokakuussa 2026</title>
@@ -216,14 +226,19 @@
       <guid isPermaLink="true">https://stat.fi/fi/julkaisu/cmfduqfgd3phs07uo0h5otqyo</guid>
     </item>
     <item>
-      <title>Lokakuussa 2026 pantiin vireille 364 konkurssia</title>
-      <link>https://stat.fi/fi/julkaisu/cmg67f13vz66207w770svo4jx</link>
-      <guid isPermaLink="true">https://stat.fi/fi/julkaisu/cmg67f13vz66207w770svo4jx</guid>
+      <title>Vanhojen omakotitalojen hinnat laskivat 1,6 % vuoden takaisesta heinä-syyskuussa 2026</title>
+      <link>https://stat.fi/fi/julkaisu/cmfdxue6351xn07w6es5sxql5</link>
+      <guid isPermaLink="true">https://stat.fi/fi/julkaisu/cmfdxue6351xn07w6es5sxql5</guid>
     </item>
     <item>
       <title>Rekisteröityjä uusia yrityksiä oli 14 904 heinä-syyskuussa 2026</title>
       <link>https://stat.fi/fi/julkaisu/cmg64178cxfj007w7jraxejur</link>
       <guid isPermaLink="true">https://stat.fi/fi/julkaisu/cmg64178cxfj007w7jraxejur</guid>
+    </item>
+    <item>
+      <title>Lokakuussa 2026 pantiin vireille 364 konkurssia</title>
+      <link>https://stat.fi/fi/julkaisu/cmg67f13vz66207w770svo4jx</link>
+      <guid isPermaLink="true">https://stat.fi/fi/julkaisu/cmg67f13vz66207w770svo4jx</guid>
     </item>
     <item>
       <title>Myönnettyjen rakentamislupien kuutiomäärä kasvoi 27 % vuoden takaisesta syyskuussa 2026</title>
@@ -371,14 +386,14 @@
       <guid isPermaLink="true">https://stat.fi/fi/julkaisu/cmetmj9sykvou07ue7xmpevy4</guid>
     </item>
     <item>
-      <title>Palvelujen tuottajahinnat nousivat 3,6 % vuoden takaisesta heinä-syyskuussa 2026</title>
-      <link>https://stat.fi/fi/julkaisu/cmfxyhcrffsmb07w3qtnh121n</link>
-      <guid isPermaLink="true">https://stat.fi/fi/julkaisu/cmfxyhcrffsmb07w3qtnh121n</guid>
-    </item>
-    <item>
       <title>Vanhojen osakeasuntojen hinnat laskivat 3,2 % heinä-syyskuussa 2026</title>
       <link>https://stat.fi/fi/julkaisu/cmetn8j1wl32v07ue3io808i3</link>
       <guid isPermaLink="true">https://stat.fi/fi/julkaisu/cmetn8j1wl32v07ue3io808i3</guid>
+    </item>
+    <item>
+      <title>Palvelujen tuottajahinnat nousivat 3,6 % vuoden takaisesta heinä-syyskuussa 2026</title>
+      <link>https://stat.fi/fi/julkaisu/cmfxyhcrffsmb07w3qtnh121n</link>
+      <guid isPermaLink="true">https://stat.fi/fi/julkaisu/cmfxyhcrffsmb07w3qtnh121n</guid>
     </item>
     <item>
       <title>Kuluttajien luottamuksen vajoaminen jatkui lokakuussa 2026 – työttömyys ja inflaatio murheina</title>
@@ -426,24 +441,14 @@
       <guid isPermaLink="true">https://stat.fi/fi/julkaisu/cmfdunno83og107uosrfhdepv</guid>
     </item>
     <item>
-      <title>Myönnettyjen rakentamislupien kuutiomäärä kasvoi 19 % vuoden takaisesta elokuussa 2026</title>
-      <link>https://stat.fi/fi/julkaisu/cmfxlb8z094ck07w33f2j03gr</link>
-      <guid isPermaLink="true">https://stat.fi/fi/julkaisu/cmfxlb8z094ck07w33f2j03gr</guid>
-    </item>
-    <item>
-      <title>Työttömien määrä kasvoi vuoden 2026 kolmannella vuosineljänneksellä vuoden takaiseen verrattuna</title>
-      <link>https://stat.fi/fi/julkaisu/cmfpal7lkaquc07vyulzqf7js</link>
-      <guid isPermaLink="true">https://stat.fi/fi/julkaisu/cmfpal7lkaquc07vyulzqf7js</guid>
-    </item>
-    <item>
       <title>Syyskuussa 2026 pantiin vireille 344 konkurssia</title>
       <link>https://stat.fi/fi/julkaisu/cmg679hlkyip707w022qj7v4z</link>
       <guid isPermaLink="true">https://stat.fi/fi/julkaisu/cmg679hlkyip707w022qj7v4z</guid>
     </item>
     <item>
-      <title>Työllisiä vähemmän ja työttömiä enemmän syyskuussa 2026 verrattuna vuoden takaiseen</title>
-      <link>https://stat.fi/fi/julkaisu/cmfp99vvraagp08urorj45p22</link>
-      <guid isPermaLink="true">https://stat.fi/fi/julkaisu/cmfp99vvraagp08urorj45p22</guid>
+      <title>Myönnettyjen rakentamislupien kuutiomäärä kasvoi 19 % vuoden takaisesta elokuussa 2026</title>
+      <link>https://stat.fi/fi/julkaisu/cmfxlb8z094ck07w33f2j03gr</link>
+      <guid isPermaLink="true">https://stat.fi/fi/julkaisu/cmfxlb8z094ck07w33f2j03gr</guid>
     </item>
   </channel>
 </rss>
