@@ -89,21 +89,15 @@
     "https://stat.fi/fi/julkaisu/cmfpal7lkaquc07vyulzqf7js",
     "https://stat.fi/fi/julkaisu/cmg679hlkyip707w022qj7v4z",
     "https://stat.fi/fi/julkaisu/cmfp99vvraagp08urorj45p22",
-    "https://stat.fi/fi/julkaisu/cmfb0t4sr33r007ussmr2iax1"
+    "https://stat.fi/fi/julkaisu/cmfb0t4sr33r007ussmr2iax1",
+    "https://stat.fi/fi/julkaisu/cmfnryz1fct7j07w0ofp8cwyt"
   ],
   "queue": [
-    {
-      "id": "https://stat.fi/fi/julkaisu/cmfnryz1fct7j07w0ofp8cwyt",
-      "title": "Vaihtotase oli alijäämäinen vuoden 2026 lokakuussa",
-      "link": "https://stat.fi/fi/julkaisu/cmfnryz1fct7j07w0ofp8cwyt"
-    },
     {
       "id": "https://stat.fi/fi/julkaisu/cmg0v0eqm0e4d07w0p3sohr11",
       "title": "Merikuljetusten määrä väheni 10 % vuoden takaisesta lokakuussa 2026",
       "link": "https://stat.fi/fi/julkaisu/cmg0v0eqm0e4d07w0p3sohr11"
     }
   ],
-  "pending": {
-    "id": "https://stat.fi/fi/julkaisu/cmfnryz1fct7j07w0ofp8cwyt"
-  }
+  "pending": null
 }
