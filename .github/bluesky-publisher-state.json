@@ -94,14 +94,10 @@
     "https://stat.fi/fi/julkaisu/cmg0v0eqm0e4d07w0p3sohr11",
     "https://stat.fi/fi/julkaisu/cmf3z8f6lajmk07uoj060spv7",
     "https://stat.fi/fi/julkaisu/cmfdq4fbw1yin07w6dyrfb81q",
-    "https://stat.fi/fi/julkaisu/cmfqjnk5389nh08w4lptyt5t8"
+    "https://stat.fi/fi/julkaisu/cmfqjnk5389nh08w4lptyt5t8",
+    "https://stat.fi/fi/julkaisu/cmfv03z342f5807w1l2edct3c"
   ],
   "queue": [
-    {
-      "id": "https://stat.fi/fi/julkaisu/cmfv03z342f5807w1l2edct3c",
-      "title": "Kotimaan vapaa-ajanmatkailu lähes edellisvuoden tasolla lokakuussa 2026",
-      "link": "https://stat.fi/fi/julkaisu/cmfv03z342f5807w1l2edct3c"
-    },
     {
       "id": "https://stat.fi/fi/julkaisu/cmfwjq29vinp207w15r1zcb2z",
       "title": "Taiteen perusopetuksen oppilaita 121 000 vuonna 2025",
@@ -123,7 +119,5 @@
       "link": "https://stat.fi/fi/julkaisu/cmq50v9bzezyx06vsni83k54r"
     }
   ],
-  "pending": {
-    "id": "https://stat.fi/fi/julkaisu/cmfv03z342f5807w1l2edct3c"
-  }
+  "pending": null
 }
