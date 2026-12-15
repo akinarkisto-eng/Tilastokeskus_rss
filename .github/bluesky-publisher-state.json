@@ -92,14 +92,10 @@
     "https://stat.fi/fi/julkaisu/cmfb0t4sr33r007ussmr2iax1",
     "https://stat.fi/fi/julkaisu/cmfnryz1fct7j07w0ofp8cwyt",
     "https://stat.fi/fi/julkaisu/cmg0v0eqm0e4d07w0p3sohr11",
-    "https://stat.fi/fi/julkaisu/cmf3z8f6lajmk07uoj060spv7"
+    "https://stat.fi/fi/julkaisu/cmf3z8f6lajmk07uoj060spv7",
+    "https://stat.fi/fi/julkaisu/cmfdq4fbw1yin07w6dyrfb81q"
   ],
   "queue": [
-    {
-      "id": "https://stat.fi/fi/julkaisu/cmfdq4fbw1yin07w6dyrfb81q",
-      "title": "Rakennuskustannukset nousivat 3,8 % marraskuussa 2026 vuoden takaisesta",
-      "link": "https://stat.fi/fi/julkaisu/cmfdq4fbw1yin07w6dyrfb81q"
-    },
     {
       "id": "https://stat.fi/fi/julkaisu/cmfqjnk5389nh08w4lptyt5t8",
       "title": "Vapaan sivistystyön koulutuksissa 1 843 000 opiskelijaa vuonna 2025",
@@ -131,7 +127,5 @@
       "link": "https://stat.fi/fi/julkaisu/cmq50v9bzezyx06vsni83k54r"
     }
   ],
-  "pending": {
-    "id": "https://stat.fi/fi/julkaisu/cmfdq4fbw1yin07w6dyrfb81q"
-  }
+  "pending": null
 }
