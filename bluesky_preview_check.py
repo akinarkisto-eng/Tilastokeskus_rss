@@ -1,72 +1,86 @@
 #!/usr/bin/env python3
-"""Read-only preview-image diagnostics. Does not authenticate or post to Bluesky."""
-import html.parser
-import urllib.parse
-import urllib.request
-import urllib.error
+"""Read-only Open Graph image check for a Statistics Finland release."""
+from html.parser import HTMLParser
+from urllib.parse import urljoin, urlparse
+from urllib.request import Request, urlopen
+from urllib.error import HTTPError, URLError
 
 PUBLICATION = 'https://stat.fi/fi/julkaisu/cmq50v9bzezyx06vsni83k54r'
-ALLOWED = {'stat.fi', 'www.stat.fi'}
+ALLOWED_IMAGE_HOSTS = {'stat.fi', 'www.stat.fi', 'tkcdn.azureedge.net'}
+MAX_IMAGE_BYTES = 950_000
 
-class Metadata(html.parser.HTMLParser):
+
+class OpenGraphParser(HTMLParser):
     def __init__(self):
         super().__init__()
         self.tags = {}
+
     def handle_starttag(self, tag, attrs):
         if tag != 'meta':
             return
-        fields = dict(attrs)
-        name = (fields.get('property') or fields.get('name') or '').lower()
-        if name in ('og:image', 'twitter:image', 'og:title', 'og:description'):
-            self.tags.setdefault(name, fields.get('content', ''))
+        attributes = dict(attrs)
+        name = (attributes.get('property') or attributes.get('name') or '').lower()
+        if name in ('og:title', 'og:description', 'og:image', 'twitter:image'):
+            self.tags.setdefault(name, attributes.get('content', '').strip())
 
-def describe(url):
-    parsed = urllib.parse.urlparse(url)
-    print('Image host:', parsed.hostname)
-    print('Image path:', parsed.path[:180])
-    print('Image scheme:', parsed.scheme)
-    print('Accepted by OLD host rule:', parsed.hostname in ALLOWED)
-    print('Accepted by NEW stat.fi-subdomain rule:', parsed.hostname == 'stat.fi' or (parsed.hostname or '').endswith('.stat.fi'))
-    if parsed.scheme != 'https':
-        print('Image fetch skipped: not HTTPS')
-        return
-    # Metadata may refer to external CDNs. Diagnose only; never download arbitrary hosts.
-    if not (parsed.hostname == 'stat.fi' or (parsed.hostname or '').endswith('.stat.fi')):
-        print('Image fetch skipped: external image host requires explicit allowlisting')
-        return
-    try:
-        req = urllib.request.Request(url, headers={'User-Agent': 'StatisticsFinland-PreviewCheck/1.0'})
-        with urllib.request.urlopen(req, timeout=20) as response:
-            print('Final image host:', urllib.parse.urlparse(response.geturl()).hostname)
-            print('MIME type:', response.headers.get_content_type())
-            data = response.read(950001)
-            print('Image bytes read:', len(data))
-            print('Under 950 KB:', len(data) <= 950000)
-    except (urllib.error.URLError, ValueError) as error:
-        print('Image fetch error:', type(error).__name__, str(error))
+
+def allowed_image_host(host):
+    return host in ALLOWED_IMAGE_HOSTS or bool(host and host.endswith('.stat.fi'))
+
+
+def get(url, max_bytes):
+    request = Request(url, headers={'User-Agent': 'StatisticsFinland-PreviewCheck/1.1'})
+    with urlopen(request, timeout=20) as response:
+        data = response.read(max_bytes + 1)
+        return response.status, response.geturl(), response.headers.get_content_type(), data
+
 
 def main():
     print('Testing publication:', PUBLICATION)
-    try:
-        req = urllib.request.Request(PUBLICATION, headers={'User-Agent': 'StatisticsFinland-PreviewCheck/1.0'})
-        with urllib.request.urlopen(req, timeout=20) as response:
-            page = response.read(1000001)
-            print('Publication HTTP status:', response.status)
-            print('Publication final host:', urllib.parse.urlparse(response.geturl()).hostname)
-        if len(page) > 1000000:
-            raise ValueError('HTML exceeded 1 MB')
-        parser = Metadata()
-        parser.feed(page.decode('utf-8', errors='replace'))
-        print('og:title present:', bool(parser.tags.get('og:title')))
-        print('og:description present:', bool(parser.tags.get('og:description')))
-        image = parser.tags.get('og:image') or parser.tags.get('twitter:image')
-        print('og:image or twitter:image present:', bool(image))
-        if image:
-            describe(urllib.parse.urljoin(PUBLICATION, image))
-    except (urllib.error.URLError, ValueError) as error:
-        print('ERROR:', type(error).__name__, str(error))
-        raise
+    status, final_url, _, html = get(PUBLICATION, 1_000_000)
+    print('Publication HTTP status:', status)
+    print('Publication final host:', urlparse(final_url).hostname)
+    if urlparse(final_url).hostname != 'stat.fi':
+        raise RuntimeError('Unexpected publication redirect')
+    if len(html) > 1_000_000:
+        raise RuntimeError('Publication HTML exceeds 1 MB')
+
+    parser = OpenGraphParser()
+    parser.feed(html.decode('utf-8', errors='replace'))
+    print('og:title present:', bool(parser.tags.get('og:title')))
+    print('og:description present:', bool(parser.tags.get('og:description')))
+    image = parser.tags.get('og:image') or parser.tags.get('twitter:image')
+    print('og:image or twitter:image present:', bool(image))
+    if not image:
+        print('No preview image was declared.')
+        return
+
+    image_url = urljoin(PUBLICATION, image)
+    parsed = urlparse(image_url)
+    print('Image host:', parsed.hostname)
+    print('Image path:', parsed.path)
+    print('Image scheme:', parsed.scheme)
+    print('Accepted by current publisher rule:', allowed_image_host(parsed.hostname))
+    if parsed.scheme != 'https' or not allowed_image_host(parsed.hostname):
+        print('Image fetch skipped: untrusted URL')
+        return
+
+    image_status, image_final_url, mime, image_bytes = get(image_url, MAX_IMAGE_BYTES)
+    final_host = urlparse(image_final_url).hostname
+    print('Image HTTP status:', image_status)
+    print('Final image host:', final_host)
+    if not allowed_image_host(final_host):
+        raise RuntimeError('Unexpected image redirect')
+    print('MIME type:', mime)
+    print('Image bytes read:', len(image_bytes))
+    print('Under 950 KB:', 0 < len(image_bytes) <= MAX_IMAGE_BYTES)
+    print('Supported image format:', mime in ('image/png', 'image/jpeg', 'image/webp'))
     print('No Bluesky post or blob upload was attempted.')
 
+
 if __name__ == '__main__':
-    main()
+    try:
+        main()
+    except (HTTPError, URLError, RuntimeError) as exc:
+        print('Image diagnostic failed:', type(exc).__name__, str(exc))
+        raise
