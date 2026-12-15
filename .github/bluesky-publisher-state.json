@@ -98,16 +98,9 @@
     "https://stat.fi/fi/julkaisu/cmfv03z342f5807w1l2edct3c",
     "https://stat.fi/fi/julkaisu/cmfwjq29vinp207w15r1zcb2z",
     "https://stat.fi/fi/julkaisu/cmfxlrttt9g5q07utk8b6g5cg",
-    "https://stat.fi/fi/julkaisu/cmq4xifivcbvm07vxusuys7m5"
+    "https://stat.fi/fi/julkaisu/cmq4xifivcbvm07vxusuys7m5",
+    "https://stat.fi/fi/julkaisu/cmq50v9bzezyx06vsni83k54r"
   ],
-  "queue": [
-    {
-      "id": "https://stat.fi/fi/julkaisu/cmq50v9bzezyx06vsni83k54r",
-      "title": "Maatalouden tuotantovälineiden ostohinnat nousivat 9,9 % vuoden 2026 lokakuussa vuoden takaisesta",
-      "link": "https://stat.fi/fi/julkaisu/cmq50v9bzezyx06vsni83k54r"
-    }
-  ],
-  "pending": {
-    "id": "https://stat.fi/fi/julkaisu/cmq50v9bzezyx06vsni83k54r"
-  }
+  "queue": [],
+  "pending": null
 }
