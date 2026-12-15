@@ -104,7 +104,7 @@ class MetaParser(HTMLParser):
 
 
 def trusted_host(host):
-    return host == 'stat.fi' or (host or '').endswith('.stat.fi')
+    return host == 'stat.fi' or (host or '').endswith('.stat.fi') or host == 'tkcdn.azureedge.net'
 
 
 def fetch_metadata(link):
