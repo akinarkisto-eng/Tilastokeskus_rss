@@ -95,14 +95,10 @@
     "https://stat.fi/fi/julkaisu/cmf3z8f6lajmk07uoj060spv7",
     "https://stat.fi/fi/julkaisu/cmfdq4fbw1yin07w6dyrfb81q",
     "https://stat.fi/fi/julkaisu/cmfqjnk5389nh08w4lptyt5t8",
-    "https://stat.fi/fi/julkaisu/cmfv03z342f5807w1l2edct3c"
+    "https://stat.fi/fi/julkaisu/cmfv03z342f5807w1l2edct3c",
+    "https://stat.fi/fi/julkaisu/cmfwjq29vinp207w15r1zcb2z"
   ],
   "queue": [
-    {
-      "id": "https://stat.fi/fi/julkaisu/cmfwjq29vinp207w15r1zcb2z",
-      "title": "Taiteen perusopetuksen oppilaita 121 000 vuonna 2025",
-      "link": "https://stat.fi/fi/julkaisu/cmfwjq29vinp207w15r1zcb2z"
-    },
     {
       "id": "https://stat.fi/fi/julkaisu/cmfxlrttt9g5q07utk8b6g5cg",
       "title": "Myönnettyjen rakentamislupien kuutiomäärä kasvoi 21 % vuoden takaisesta lokakuussa 2026",
@@ -119,7 +115,5 @@
       "link": "https://stat.fi/fi/julkaisu/cmq50v9bzezyx06vsni83k54r"
     }
   ],
-  "pending": {
-    "id": "https://stat.fi/fi/julkaisu/cmfwjq29vinp207w15r1zcb2z"
-  }
+  "pending": null
 }
