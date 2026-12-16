@@ -99,16 +99,9 @@
     "https://stat.fi/fi/julkaisu/cmfwjq29vinp207w15r1zcb2z",
     "https://stat.fi/fi/julkaisu/cmfxlrttt9g5q07utk8b6g5cg",
     "https://stat.fi/fi/julkaisu/cmq4xifivcbvm07vxusuys7m5",
-    "https://stat.fi/fi/julkaisu/cmq50v9bzezyx06vsni83k54r"
+    "https://stat.fi/fi/julkaisu/cmq50v9bzezyx06vsni83k54r",
+    "https://stat.fi/fi/julkaisu/cmvgp80gc8g5l06w0u2d17yvv"
   ],
-  "queue": [
-    {
-      "id": "https://stat.fi/fi/julkaisu/cmvgp80gc8g5l06w0u2d17yvv",
-      "title": "Velallisten asuntokuntien velkaantumisaste oli 160 % vuonna 2025",
-      "link": "https://stat.fi/fi/julkaisu/cmvgp80gc8g5l06w0u2d17yvv"
-    }
-  ],
-  "pending": {
-    "id": "https://stat.fi/fi/julkaisu/cmvgp80gc8g5l06w0u2d17yvv"
-  }
+  "queue": [],
+  "pending": null
 }
