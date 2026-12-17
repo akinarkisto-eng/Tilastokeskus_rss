@@ -101,14 +101,10 @@
     "https://stat.fi/fi/julkaisu/cmq4xifivcbvm07vxusuys7m5",
     "https://stat.fi/fi/julkaisu/cmq50v9bzezyx06vsni83k54r",
     "https://stat.fi/fi/julkaisu/cmvgp80gc8g5l06w0u2d17yvv",
-    "https://stat.fi/fi/julkaisu/cmfkx7zbokzcl07uld97sjf5m"
+    "https://stat.fi/fi/julkaisu/cmfkx7zbokzcl07uld97sjf5m",
+    "https://stat.fi/fi/julkaisu/cmfm6q9s9vh4907ulob8mnpf0"
   ],
   "queue": [
-    {
-      "id": "https://stat.fi/fi/julkaisu/cmfm6q9s9vh4907ulob8mnpf0",
-      "title": "Taloudellinen huoltosuhde oli 134 vuonna 2025",
-      "link": "https://stat.fi/fi/julkaisu/cmfm6q9s9vh4907ulob8mnpf0"
-    },
     {
       "id": "https://stat.fi/fi/julkaisu/cmg54thvfpbdy07w0sz76xbhn",
       "title": "Kotitalouksia palvelevia voittoa tavoittelemattomia yhteisöjä 13 715 vuonna 2025",
@@ -125,7 +121,5 @@
       "link": "https://stat.fi/fi/julkaisu/cmwc52sti1vps06w15b28dw23"
     }
   ],
-  "pending": {
-    "id": "https://stat.fi/fi/julkaisu/cmfm6q9s9vh4907ulob8mnpf0"
-  }
+  "pending": null
 }
