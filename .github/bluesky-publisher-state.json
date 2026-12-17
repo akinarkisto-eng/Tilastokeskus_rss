@@ -104,16 +104,9 @@
     "https://stat.fi/fi/julkaisu/cmfkx7zbokzcl07uld97sjf5m",
     "https://stat.fi/fi/julkaisu/cmfm6q9s9vh4907ulob8mnpf0",
     "https://stat.fi/fi/julkaisu/cmg54thvfpbdy07w0sz76xbhn",
-    "https://stat.fi/fi/julkaisu/cmg6473g0xjpn07w7be8rimbs"
+    "https://stat.fi/fi/julkaisu/cmg6473g0xjpn07w7be8rimbs",
+    "https://stat.fi/fi/julkaisu/cmwc52sti1vps06w15b28dw23"
   ],
-  "queue": [
-    {
-      "id": "https://stat.fi/fi/julkaisu/cmwc52sti1vps06w15b28dw23",
-      "title": "Julkisyhteisöjen toimipaikkoja 21 031 vuonna 2025",
-      "link": "https://stat.fi/fi/julkaisu/cmwc52sti1vps06w15b28dw23"
-    }
-  ],
-  "pending": {
-    "id": "https://stat.fi/fi/julkaisu/cmwc52sti1vps06w15b28dw23"
-  }
+  "queue": [],
+  "pending": null
 }
