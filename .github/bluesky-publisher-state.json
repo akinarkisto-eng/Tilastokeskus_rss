@@ -102,6 +102,32 @@
     "https://stat.fi/fi/julkaisu/cmq50v9bzezyx06vsni83k54r",
     "https://stat.fi/fi/julkaisu/cmvgp80gc8g5l06w0u2d17yvv"
   ],
-  "queue": [],
+  "queue": [
+    {
+      "id": "https://stat.fi/fi/julkaisu/cmfkx7zbokzcl07uld97sjf5m",
+      "title": "Suomen kansalaisten nettomaahanmuutto tappiollista useimmissa koulutusryhmissä vuonna 2025",
+      "link": "https://stat.fi/fi/julkaisu/cmfkx7zbokzcl07uld97sjf5m"
+    },
+    {
+      "id": "https://stat.fi/fi/julkaisu/cmfm6q9s9vh4907ulob8mnpf0",
+      "title": "Taloudellinen huoltosuhde oli 134 vuonna 2025",
+      "link": "https://stat.fi/fi/julkaisu/cmfm6q9s9vh4907ulob8mnpf0"
+    },
+    {
+      "id": "https://stat.fi/fi/julkaisu/cmg54thvfpbdy07w0sz76xbhn",
+      "title": "Kotitalouksia palvelevia voittoa tavoittelemattomia yhteisöjä 13 715 vuonna 2025",
+      "link": "https://stat.fi/fi/julkaisu/cmg54thvfpbdy07w0sz76xbhn"
+    },
+    {
+      "id": "https://stat.fi/fi/julkaisu/cmg6473g0xjpn07w7be8rimbs",
+      "title": "Kasvuyritysten määrä väheni 19 % vuonna 2025",
+      "link": "https://stat.fi/fi/julkaisu/cmg6473g0xjpn07w7be8rimbs"
+    },
+    {
+      "id": "https://stat.fi/fi/julkaisu/cmwc52sti1vps06w15b28dw23",
+      "title": "Julkisyhteisöjen toimipaikkoja 21 031 vuonna 2025",
+      "link": "https://stat.fi/fi/julkaisu/cmwc52sti1vps06w15b28dw23"
+    }
+  ],
   "pending": null
 }
