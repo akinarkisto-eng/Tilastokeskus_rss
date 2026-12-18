@@ -107,6 +107,57 @@
     "https://stat.fi/fi/julkaisu/cmg6473g0xjpn07w7be8rimbs",
     "https://stat.fi/fi/julkaisu/cmwc52sti1vps06w15b28dw23"
   ],
-  "queue": [],
+  "queue": [
+    {
+      "id": "https://stat.fi/fi/julkaisu/cmfp9trttajzx08ury3iq3asf",
+      "title": "Sosiaaliturvamenojen kasvu pysähtyi vuonna 2025",
+      "link": "https://stat.fi/fi/julkaisu/cmfp9trttajzx08ury3iq3asf"
+    },
+    {
+      "id": "https://stat.fi/fi/julkaisu/cmfqk9nkj8dx408w43zklk22r",
+      "title": "Kotitalouksien säästämisaste laski 2026 kolmannella neljänneksellä",
+      "link": "https://stat.fi/fi/julkaisu/cmfqk9nkj8dx408w43zklk22r"
+    },
+    {
+      "id": "https://stat.fi/fi/julkaisu/cmfpd7oy80ddq08vxd54hywlm",
+      "title": "Kotitalouksien nettorahoitusvarat kasvoivat vuoden 2026 kolmannella neljänneksellä",
+      "link": "https://stat.fi/fi/julkaisu/cmfpd7oy80ddq08vxd54hywlm"
+    },
+    {
+      "id": "https://stat.fi/fi/julkaisu/cmfpc5i4pb9s907vyk6hxf56w",
+      "title": "Julkisyhteisöjen velka kasvoi 3,4 miljardia euroa vuoden 2026 kolmannella neljänneksellä",
+      "link": "https://stat.fi/fi/julkaisu/cmfpc5i4pb9s907vyk6hxf56w"
+    },
+    {
+      "id": "https://stat.fi/fi/julkaisu/cmfdrhxh72k8k07w6arqi618l",
+      "title": "Rautateillä kuljetetun rahdin määrä väheni 5 % vuoden 2026 kolmannella neljänneksellä",
+      "link": "https://stat.fi/fi/julkaisu/cmfdrhxh72k8k07w6arqi618l"
+    },
+    {
+      "id": "https://stat.fi/fi/julkaisu/cmfp9avp4ab4r08urc78dv0sy",
+      "title": "Julkisyhteisöjen alijäämä kasvoi 0,8 miljardia euroa vuoden takaisesta heinä-syyskuussa 2026",
+      "link": "https://stat.fi/fi/julkaisu/cmfp9avp4ab4r08urc78dv0sy"
+    },
+    {
+      "id": "https://stat.fi/fi/julkaisu/cmfp34aap7sf908urmb2lui28",
+      "title": "Painamisessa ja tallenteiden jäljentämisessä teollisuuden suurimmat kokonaisvaikutukset työllisten määrään vuonna 2024",
+      "link": "https://stat.fi/fi/julkaisu/cmfp34aap7sf908urmb2lui28"
+    },
+    {
+      "id": "https://stat.fi/fi/julkaisu/cmfns4dxqcc3107ul3twyr6qn",
+      "title": "Vaihtotase oli alijäämäinen vuoden 2026 kolmannella neljänneksellä",
+      "link": "https://stat.fi/fi/julkaisu/cmfns4dxqcc3107ul3twyr6qn"
+    },
+    {
+      "id": "https://stat.fi/fi/julkaisu/cmfdt821w37cy07uoxzkl4n9f",
+      "title": "Kuorma-autoilla kuljetettu tavaramäärä väheni 11 % vuoden 2026 kolmannella neljänneksellä",
+      "link": "https://stat.fi/fi/julkaisu/cmfdt821w37cy07uoxzkl4n9f"
+    },
+    {
+      "id": "https://stat.fi/fi/julkaisu/cmwj0g4d6w4e206vwb8rvagt1",
+      "title": "Paikallishallinnon sosiaali- ja terveyspalveluiden ja pelastustoimen järjestäjät ylijäämäisiksi vuonna 2025",
+      "link": "https://stat.fi/fi/julkaisu/cmwj0g4d6w4e206vwb8rvagt1"
+    }
+  ],
   "pending": null
 }
