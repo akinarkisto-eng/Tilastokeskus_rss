@@ -106,14 +106,10 @@
     "https://stat.fi/fi/julkaisu/cmg54thvfpbdy07w0sz76xbhn",
     "https://stat.fi/fi/julkaisu/cmg6473g0xjpn07w7be8rimbs",
     "https://stat.fi/fi/julkaisu/cmwc52sti1vps06w15b28dw23",
-    "https://stat.fi/fi/julkaisu/cmfp9trttajzx08ury3iq3asf"
+    "https://stat.fi/fi/julkaisu/cmfp9trttajzx08ury3iq3asf",
+    "https://stat.fi/fi/julkaisu/cmfqk9nkj8dx408w43zklk22r"
   ],
   "queue": [
-    {
-      "id": "https://stat.fi/fi/julkaisu/cmfqk9nkj8dx408w43zklk22r",
-      "title": "Kotitalouksien säästämisaste laski 2026 kolmannella neljänneksellä",
-      "link": "https://stat.fi/fi/julkaisu/cmfqk9nkj8dx408w43zklk22r"
-    },
     {
       "id": "https://stat.fi/fi/julkaisu/cmfpd7oy80ddq08vxd54hywlm",
       "title": "Kotitalouksien nettorahoitusvarat kasvoivat vuoden 2026 kolmannella neljänneksellä",
@@ -155,7 +151,5 @@
       "link": "https://stat.fi/fi/julkaisu/cmwj0g4d6w4e206vwb8rvagt1"
     }
   ],
-  "pending": {
-    "id": "https://stat.fi/fi/julkaisu/cmfqk9nkj8dx408w43zklk22r"
-  }
+  "pending": null
 }
