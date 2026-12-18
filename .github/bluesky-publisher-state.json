@@ -108,14 +108,10 @@
     "https://stat.fi/fi/julkaisu/cmwc52sti1vps06w15b28dw23",
     "https://stat.fi/fi/julkaisu/cmfp9trttajzx08ury3iq3asf",
     "https://stat.fi/fi/julkaisu/cmfqk9nkj8dx408w43zklk22r",
-    "https://stat.fi/fi/julkaisu/cmfpd7oy80ddq08vxd54hywlm"
+    "https://stat.fi/fi/julkaisu/cmfpd7oy80ddq08vxd54hywlm",
+    "https://stat.fi/fi/julkaisu/cmfpc5i4pb9s907vyk6hxf56w"
   ],
   "queue": [
-    {
-      "id": "https://stat.fi/fi/julkaisu/cmfpc5i4pb9s907vyk6hxf56w",
-      "title": "Julkisyhteisöjen velka kasvoi 3,4 miljardia euroa vuoden 2026 kolmannella neljänneksellä",
-      "link": "https://stat.fi/fi/julkaisu/cmfpc5i4pb9s907vyk6hxf56w"
-    },
     {
       "id": "https://stat.fi/fi/julkaisu/cmfdrhxh72k8k07w6arqi618l",
       "title": "Rautateillä kuljetetun rahdin määrä väheni 5 % vuoden 2026 kolmannella neljänneksellä",
@@ -147,7 +143,5 @@
       "link": "https://stat.fi/fi/julkaisu/cmwj0g4d6w4e206vwb8rvagt1"
     }
   ],
-  "pending": {
-    "id": "https://stat.fi/fi/julkaisu/cmfpc5i4pb9s907vyk6hxf56w"
-  }
+  "pending": null
 }
