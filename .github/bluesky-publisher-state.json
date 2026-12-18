@@ -113,21 +113,15 @@
     "https://stat.fi/fi/julkaisu/cmfdrhxh72k8k07w6arqi618l",
     "https://stat.fi/fi/julkaisu/cmfp9avp4ab4r08urc78dv0sy",
     "https://stat.fi/fi/julkaisu/cmfp34aap7sf908urmb2lui28",
-    "https://stat.fi/fi/julkaisu/cmfns4dxqcc3107ul3twyr6qn"
+    "https://stat.fi/fi/julkaisu/cmfns4dxqcc3107ul3twyr6qn",
+    "https://stat.fi/fi/julkaisu/cmfdt821w37cy07uoxzkl4n9f"
   ],
   "queue": [
-    {
-      "id": "https://stat.fi/fi/julkaisu/cmfdt821w37cy07uoxzkl4n9f",
-      "title": "Kuorma-autoilla kuljetettu tavaramäärä väheni 11 % vuoden 2026 kolmannella neljänneksellä",
-      "link": "https://stat.fi/fi/julkaisu/cmfdt821w37cy07uoxzkl4n9f"
-    },
     {
       "id": "https://stat.fi/fi/julkaisu/cmwj0g4d6w4e206vwb8rvagt1",
       "title": "Paikallishallinnon sosiaali- ja terveyspalveluiden ja pelastustoimen järjestäjät ylijäämäisiksi vuonna 2025",
       "link": "https://stat.fi/fi/julkaisu/cmwj0g4d6w4e206vwb8rvagt1"
     }
   ],
-  "pending": {
-    "id": "https://stat.fi/fi/julkaisu/cmfdt821w37cy07uoxzkl4n9f"
-  }
+  "pending": null
 }
