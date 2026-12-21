@@ -115,21 +115,15 @@
     "https://stat.fi/fi/julkaisu/cmfp34aap7sf908urmb2lui28",
     "https://stat.fi/fi/julkaisu/cmfns4dxqcc3107ul3twyr6qn",
     "https://stat.fi/fi/julkaisu/cmfdt821w37cy07uoxzkl4n9f",
-    "https://stat.fi/fi/julkaisu/cmwj0g4d6w4e206vwb8rvagt1"
+    "https://stat.fi/fi/julkaisu/cmwj0g4d6w4e206vwb8rvagt1",
+    "https://stat.fi/fi/julkaisu/cmg63ki60x42r07w733bz0eea"
   ],
   "queue": [
-    {
-      "id": "https://stat.fi/fi/julkaisu/cmg63ki60x42r07w733bz0eea",
-      "title": "Vuoden 2026 kolmannella vuosineljänneksellä toiminnan aloitti 11 900 yritystä",
-      "link": "https://stat.fi/fi/julkaisu/cmg63ki60x42r07w733bz0eea"
-    },
     {
       "id": "https://stat.fi/fi/julkaisu/cmg686od0ywn007w0vu7zlb8y",
       "title": "Marraskuussa 2026 pantiin vireille 414 konkurssia",
       "link": "https://stat.fi/fi/julkaisu/cmg686od0ywn007w0vu7zlb8y"
     }
   ],
-  "pending": {
-    "id": "https://stat.fi/fi/julkaisu/cmg63ki60x42r07w733bz0eea"
-  }
+  "pending": null
 }
