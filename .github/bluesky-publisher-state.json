@@ -120,16 +120,9 @@
     "https://stat.fi/fi/julkaisu/cmg686od0ywn007w0vu7zlb8y",
     "https://stat.fi/fi/julkaisu/cmf2jt4364mwm08ukcl6ezlyn",
     "https://stat.fi/fi/julkaisu/cmf6msv4t0tg508vwsq6lrerq",
-    "https://stat.fi/fi/julkaisu/cmfgjovcy8aun07vxq3d46kpa"
+    "https://stat.fi/fi/julkaisu/cmfgjovcy8aun07vxq3d46kpa",
+    "https://stat.fi/fi/julkaisu/cmfp9h1qaadpx08urnvyp1yg8"
   ],
-  "queue": [
-    {
-      "id": "https://stat.fi/fi/julkaisu/cmfp9h1qaadpx08urnvyp1yg8",
-      "title": "Työllisiä enemmän ja työttömiä lähes saman verran marraskuussa 2026 verrattuna vuoden takaiseen",
-      "link": "https://stat.fi/fi/julkaisu/cmfp9h1qaadpx08urnvyp1yg8"
-    }
-  ],
-  "pending": {
-    "id": "https://stat.fi/fi/julkaisu/cmfp9h1qaadpx08urnvyp1yg8"
-  }
+  "queue": [],
+  "pending": null
 }
