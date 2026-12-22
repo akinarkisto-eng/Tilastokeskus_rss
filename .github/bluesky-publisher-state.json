@@ -119,6 +119,27 @@
     "https://stat.fi/fi/julkaisu/cmg63ki60x42r07w733bz0eea",
     "https://stat.fi/fi/julkaisu/cmg686od0ywn007w0vu7zlb8y"
   ],
-  "queue": [],
+  "queue": [
+    {
+      "id": "https://stat.fi/fi/julkaisu/cmf2jt4364mwm08ukcl6ezlyn",
+      "title": "Suomen ennakkoväkiluku oli 5 664 457 marraskuun 2026 lopussa",
+      "link": "https://stat.fi/fi/julkaisu/cmf2jt4364mwm08ukcl6ezlyn"
+    },
+    {
+      "id": "https://stat.fi/fi/julkaisu/cmf6msv4t0tg508vwsq6lrerq",
+      "title": "Tieliikenteessä kuoli 9 ihmistä marraskuussa 2026",
+      "link": "https://stat.fi/fi/julkaisu/cmf6msv4t0tg508vwsq6lrerq"
+    },
+    {
+      "id": "https://stat.fi/fi/julkaisu/cmfgjovcy8aun07vxq3d46kpa",
+      "title": "Teollisuuden tuottajahinnat nousivat vuoden 2026 marraskuussa 9,7 % vuoden takaisesta",
+      "link": "https://stat.fi/fi/julkaisu/cmfgjovcy8aun07vxq3d46kpa"
+    },
+    {
+      "id": "https://stat.fi/fi/julkaisu/cmfp9h1qaadpx08urnvyp1yg8",
+      "title": "Työllisiä enemmän ja työttömiä lähes saman verran marraskuussa 2026 verrattuna vuoden takaiseen",
+      "link": "https://stat.fi/fi/julkaisu/cmfp9h1qaadpx08urnvyp1yg8"
+    }
+  ],
   "pending": null
 }
