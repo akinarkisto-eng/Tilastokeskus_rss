@@ -118,14 +118,10 @@
     "https://stat.fi/fi/julkaisu/cmwj0g4d6w4e206vwb8rvagt1",
     "https://stat.fi/fi/julkaisu/cmg63ki60x42r07w733bz0eea",
     "https://stat.fi/fi/julkaisu/cmg686od0ywn007w0vu7zlb8y",
-    "https://stat.fi/fi/julkaisu/cmf2jt4364mwm08ukcl6ezlyn"
+    "https://stat.fi/fi/julkaisu/cmf2jt4364mwm08ukcl6ezlyn",
+    "https://stat.fi/fi/julkaisu/cmf6msv4t0tg508vwsq6lrerq"
   ],
   "queue": [
-    {
-      "id": "https://stat.fi/fi/julkaisu/cmf6msv4t0tg508vwsq6lrerq",
-      "title": "Tieliikenteessä kuoli 9 ihmistä marraskuussa 2026",
-      "link": "https://stat.fi/fi/julkaisu/cmf6msv4t0tg508vwsq6lrerq"
-    },
     {
       "id": "https://stat.fi/fi/julkaisu/cmfgjovcy8aun07vxq3d46kpa",
       "title": "Teollisuuden tuottajahinnat nousivat vuoden 2026 marraskuussa 9,7 % vuoden takaisesta",
@@ -137,7 +133,5 @@
       "link": "https://stat.fi/fi/julkaisu/cmfp9h1qaadpx08urnvyp1yg8"
     }
   ],
-  "pending": {
-    "id": "https://stat.fi/fi/julkaisu/cmf6msv4t0tg508vwsq6lrerq"
-  }
+  "pending": null
 }
