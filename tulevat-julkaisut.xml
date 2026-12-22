@@ -740,47 +740,11 @@ Aihe: Kansantalous
 Julkaisutyyppi: tiedote</description>
     </item>
     <item>
-      <title>Rakennuskustannusindeksi 2027, tammikuu</title>
-      <link>https://stat.fi/fi/tilasto/rki</link>
-      <guid isPermaLink="false">cmth2rkgzlvuk07utht7glq6y</guid>
-      <description>Julkaisuajankohta: 15.2.2027 klo 08.00
-Tilasto: Rakennuskustannusindeksi
-Aihe: Asuminen ja rakentaminen, Hinnat ja kulutus
-Julkaisutyyppi: tiedote</description>
-    </item>
-    <item>
-      <title>Maatalouden tuottajahintaindeksi 2026, 4. vuosineljännes, ennakko</title>
+      <title>Maatalouden tuottajahintaindeksi 2026, joulukuu, ennakko</title>
       <link>https://stat.fi/fi/tilasto/mthi</link>
-      <guid isPermaLink="false">cmt9sq0gu4c0q07w562d5r7ax</guid>
+      <guid isPermaLink="false">cmt9ow3u01bkm07w5kj98fdcb</guid>
       <description>Julkaisuajankohta: 15.2.2027 klo 08.00
 Tilasto: Maatalouden tuottajahintaindeksi
-Aihe: Maa-, metsä- ja kalatalous, Hinnat ja kulutus
-Julkaisutyyppi: tiedote</description>
-    </item>
-    <item>
-      <title>Maatalouden tuottajahintaindeksi 2026, ennakko</title>
-      <link>https://stat.fi/fi/tilasto/mthi</link>
-      <guid isPermaLink="false">cmt9sn2po47ky07w57e4ecgey</guid>
-      <description>Julkaisuajankohta: 15.2.2027 klo 08.00
-Tilasto: Maatalouden tuottajahintaindeksi
-Aihe: Maa-, metsä- ja kalatalous, Hinnat ja kulutus
-Julkaisutyyppi: tiedote</description>
-    </item>
-    <item>
-      <title>Julkisten menojen hintaindeksi 2026,  4. vuosineljännes</title>
-      <link>https://stat.fi/fi/tilasto/jmhi</link>
-      <guid isPermaLink="false">cmul3vvs419e907w29rpq9oop</guid>
-      <description>Julkaisuajankohta: 15.2.2027 klo 08.00
-Tilasto: Julkisten menojen hintaindeksi
-Aihe: Hinnat ja kulutus
-Julkaisutyyppi: tietokantajulkistus</description>
-    </item>
-    <item>
-      <title>Maatalouden tuotantovälineiden ostohintaindeksi 2026, 4. vuosineljännes</title>
-      <link>https://stat.fi/fi/tilasto/ttohi</link>
-      <guid isPermaLink="false">cmt9s2q683vd307w54pnzd0z1</guid>
-      <description>Julkaisuajankohta: 15.2.2027 klo 08.00
-Tilasto: Maatalouden tuotantovälineiden ostohintaindeksi
 Aihe: Maa-, metsä- ja kalatalous, Hinnat ja kulutus
 Julkaisutyyppi: tiedote</description>
     </item>
@@ -794,11 +758,11 @@ Aihe: Maa-, metsä- ja kalatalous, Hinnat ja kulutus
 Julkaisutyyppi: tiedote</description>
     </item>
     <item>
-      <title>Maatalouden tuottajahintaindeksi 2026, joulukuu, ennakko</title>
-      <link>https://stat.fi/fi/tilasto/mthi</link>
-      <guid isPermaLink="false">cmt9ow3u01bkm07w5kj98fdcb</guid>
+      <title>Maatalouden tuotantovälineiden ostohintaindeksi 2026, 4. vuosineljännes</title>
+      <link>https://stat.fi/fi/tilasto/ttohi</link>
+      <guid isPermaLink="false">cmt9s2q683vd307w54pnzd0z1</guid>
       <description>Julkaisuajankohta: 15.2.2027 klo 08.00
-Tilasto: Maatalouden tuottajahintaindeksi
+Tilasto: Maatalouden tuotantovälineiden ostohintaindeksi
 Aihe: Maa-, metsä- ja kalatalous, Hinnat ja kulutus
 Julkaisutyyppi: tiedote</description>
     </item>
@@ -810,6 +774,42 @@ Julkaisutyyppi: tiedote</description>
 Tilasto: Maatalouden tuotantovälineiden ostohintaindeksi
 Aihe: Maa-, metsä- ja kalatalous, Hinnat ja kulutus
 Julkaisutyyppi: tiedote</description>
+    </item>
+    <item>
+      <title>Maatalouden tuottajahintaindeksi 2026, ennakko</title>
+      <link>https://stat.fi/fi/tilasto/mthi</link>
+      <guid isPermaLink="false">cmt9sn2po47ky07w57e4ecgey</guid>
+      <description>Julkaisuajankohta: 15.2.2027 klo 08.00
+Tilasto: Maatalouden tuottajahintaindeksi
+Aihe: Maa-, metsä- ja kalatalous, Hinnat ja kulutus
+Julkaisutyyppi: tiedote</description>
+    </item>
+    <item>
+      <title>Maatalouden tuottajahintaindeksi 2026, 4. vuosineljännes, ennakko</title>
+      <link>https://stat.fi/fi/tilasto/mthi</link>
+      <guid isPermaLink="false">cmt9sq0gu4c0q07w562d5r7ax</guid>
+      <description>Julkaisuajankohta: 15.2.2027 klo 08.00
+Tilasto: Maatalouden tuottajahintaindeksi
+Aihe: Maa-, metsä- ja kalatalous, Hinnat ja kulutus
+Julkaisutyyppi: tiedote</description>
+    </item>
+    <item>
+      <title>Rakennuskustannusindeksi 2027, tammikuu</title>
+      <link>https://stat.fi/fi/tilasto/rki</link>
+      <guid isPermaLink="false">cmth2rkgzlvuk07utht7glq6y</guid>
+      <description>Julkaisuajankohta: 15.2.2027 klo 08.00
+Tilasto: Rakennuskustannusindeksi
+Aihe: Asuminen ja rakentaminen, Hinnat ja kulutus
+Julkaisutyyppi: tiedote</description>
+    </item>
+    <item>
+      <title>Julkisten menojen hintaindeksi 2026,  4. vuosineljännes</title>
+      <link>https://stat.fi/fi/tilasto/jmhi</link>
+      <guid isPermaLink="false">cmul3vvs419e907w29rpq9oop</guid>
+      <description>Julkaisuajankohta: 15.2.2027 klo 08.00
+Tilasto: Julkisten menojen hintaindeksi
+Aihe: Hinnat ja kulutus
+Julkaisutyyppi: tietokantajulkistus</description>
     </item>
     <item>
       <title>Rakennuskanta ja uudistuotanto 2026, joulukuu</title>
@@ -909,6 +909,15 @@ Julkaisutyyppi: tiedote</description>
 Tilasto: Tulonjakotilasto
 Aihe: Työ, palkat ja toimeentulo, Väestö ja yhteiskunta
 Julkaisutyyppi: tiedote</description>
+    </item>
+    <item>
+      <title>Työnvälitystilasto 2026, tammi-joulukuu</title>
+      <link>https://stat.fi/fi/tilasto/tyonv</link>
+      <guid isPermaLink="false">cmrswrhmzl3pb07urkwrr9qg5</guid>
+      <description>Julkaisuajankohta: 25.2.2027 klo 08.00
+Tilasto: Työnvälitystilasto
+Aihe: Työ, palkat ja toimeentulo
+Julkaisutyyppi: tietokantajulkistus</description>
     </item>
   </channel>
 </rss>
