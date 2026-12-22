@@ -6,51 +6,6 @@
     <description>Tilastokeskuksen tulevat tilastojulkaisut</description>
     <language>fi</language>
     <item>
-      <title>Väestön ennakkotilasto 2026, marraskuu</title>
-      <link>https://stat.fi/fi/tilasto/vamuu</link>
-      <guid isPermaLink="false">cmf2jt4364mwm08ukcl6ezlyn</guid>
-      <description>Julkaisuajankohta: 22.12.2026 klo 08.00
-Tilasto: Väestön ennakkotilasto
-Aihe: Väestö ja yhteiskunta
-Julkaisutyyppi: tiedote</description>
-    </item>
-    <item>
-      <title>Tieliikenneonnettomuustilasto 2026, marraskuu, ennakko</title>
-      <link>https://stat.fi/fi/tilasto/ton</link>
-      <guid isPermaLink="false">cmf6msv4t0tg508vwsq6lrerq</guid>
-      <description>Julkaisuajankohta: 22.12.2026 klo 08.00
-Tilasto: Tieliikenneonnettomuustilasto
-Aihe: Liikenne ja matkailu
-Julkaisutyyppi: tiedote</description>
-    </item>
-    <item>
-      <title>Tuottajahintaindeksit 2026, marraskuu</title>
-      <link>https://stat.fi/fi/tilasto/thi</link>
-      <guid isPermaLink="false">cmfgjovcy8aun07vxq3d46kpa</guid>
-      <description>Julkaisuajankohta: 22.12.2026 klo 08.00
-Tilasto: Tuottajahintaindeksit
-Aihe: Hinnat ja kulutus
-Julkaisutyyppi: tiedote</description>
-    </item>
-    <item>
-      <title>Työnvälitystilasto 2026, marraskuu</title>
-      <link>https://stat.fi/fi/tilasto/tyonv</link>
-      <guid isPermaLink="false">cmfnmbjylb3px07w0giupys9a</guid>
-      <description>Julkaisuajankohta: 22.12.2026 klo 08.00
-Tilasto: Työnvälitystilasto
-Aihe: Työ, palkat ja toimeentulo
-Julkaisutyyppi: tietokantajulkistus</description>
-    </item>
-    <item>
-      <title>Työvoimatutkimus 2026, marraskuu</title>
-      <link>https://stat.fi/fi/tilasto/tyti</link>
-      <guid isPermaLink="false">cmfp9h1qaadpx08urnvyp1yg8</guid>
-      <description>Julkaisuajankohta: 22.12.2026 klo 08.00
-Tilasto: Työvoimatutkimus
-Aihe: Työ, palkat ja toimeentulo, Väestö ja yhteiskunta
-Julkaisutyyppi: tiedote</description>
-    </item>
-    <item>
       <title>Osakeasuntojen hinnat 2026, marraskuu</title>
       <link>https://stat.fi/fi/tilasto/ashi</link>
       <guid isPermaLink="false">cmetmncplkwqw07uednfd0y6d</guid>
@@ -100,24 +55,6 @@ Aihe: Kansantalous
 Julkaisutyyppi: tiedote</description>
     </item>
     <item>
-      <title>Kaupan liikevaihtokuvaaja 2026, marraskuu</title>
-      <link>https://stat.fi/fi/tilasto/klv</link>
-      <guid isPermaLink="false">cmvyymo16nrq308w2btmqgguk</guid>
-      <description>Julkaisuajankohta: 31.12.2026 klo 08.00
-Tilasto: Kaupan liikevaihtokuvaaja
-Aihe: Yritykset, Hinnat ja kulutus
-Julkaisutyyppi: tiedote</description>
-    </item>
-    <item>
-      <title>Palvelualojen liikevaihtokuvaaja 2026, marraskuu</title>
-      <link>https://stat.fi/fi/tilasto/plv</link>
-      <guid isPermaLink="false">cmg0na05b9lzv07up6cqhn7sh</guid>
-      <description>Julkaisuajankohta: 31.12.2026 klo 08.00
-Tilasto: Palvelualojen liikevaihtokuvaaja
-Aihe: Yritykset
-Julkaisutyyppi: tiedote</description>
-    </item>
-    <item>
       <title>Kuluttajahintaindeksi 2026, joulukuu, polttonesteiden keskihintoja</title>
       <link>https://stat.fi/fi/tilasto/khi</link>
       <guid isPermaLink="false">cmfb0vty533o007w538n0zrsw</guid>
@@ -133,6 +70,24 @@ Julkaisutyyppi: tiedote</description>
       <description>Julkaisuajankohta: 31.12.2026 klo 08.00
 Tilasto: Kuluttajahintaindeksi
 Aihe: Energia, Hinnat ja kulutus
+Julkaisutyyppi: tiedote</description>
+    </item>
+    <item>
+      <title>Palvelualojen liikevaihtokuvaaja 2026, marraskuu</title>
+      <link>https://stat.fi/fi/tilasto/plv</link>
+      <guid isPermaLink="false">cmg0na05b9lzv07up6cqhn7sh</guid>
+      <description>Julkaisuajankohta: 31.12.2026 klo 08.00
+Tilasto: Palvelualojen liikevaihtokuvaaja
+Aihe: Yritykset
+Julkaisutyyppi: tiedote</description>
+    </item>
+    <item>
+      <title>Kaupan liikevaihtokuvaaja 2026, marraskuu</title>
+      <link>https://stat.fi/fi/tilasto/klv</link>
+      <guid isPermaLink="false">cmvyymo16nrq308w2btmqgguk</guid>
+      <description>Julkaisuajankohta: 31.12.2026 klo 08.00
+Tilasto: Kaupan liikevaihtokuvaaja
+Aihe: Yritykset, Hinnat ja kulutus
 Julkaisutyyppi: tiedote</description>
     </item>
     <item>
@@ -154,11 +109,20 @@ Aihe: Liikenne ja matkailu
 Julkaisutyyppi: tiedote</description>
     </item>
     <item>
-      <title>Teollisuuden uudet tilaukset 2026, marraskuu</title>
-      <link>https://stat.fi/fi/tilasto/teul</link>
-      <guid isPermaLink="false">cmucetbjv0l6906w3zrtohk4b</guid>
+      <title>Rakentamisen liikevaihtokuvaaja 2026, marraskuu</title>
+      <link>https://stat.fi/fi/tilasto/rlv</link>
+      <guid isPermaLink="false">cmvyx8s0imr3m06uihzqsyi1z</guid>
       <description>Julkaisuajankohta: 8.1.2027 klo 08.00
-Tilasto: Teollisuuden uudet tilaukset
+Tilasto: Rakentamisen liikevaihtokuvaaja
+Aihe: Asuminen ja rakentaminen, Yritykset
+Julkaisutyyppi: tiedote</description>
+    </item>
+    <item>
+      <title>Teollisuuden liikevaihtokuvaaja 2026, marraskuu</title>
+      <link>https://stat.fi/fi/tilasto/tlv</link>
+      <guid isPermaLink="false">cmvywc2rkm7v008w2fgv42xxl</guid>
+      <description>Julkaisuajankohta: 8.1.2027 klo 08.00
+Tilasto: Teollisuuden liikevaihtokuvaaja
 Aihe: Yritykset
 Julkaisutyyppi: tiedote</description>
     </item>
@@ -172,30 +136,21 @@ Aihe: Työ, palkat ja toimeentulo, Yritykset
 Julkaisutyyppi: tiedote</description>
     </item>
     <item>
+      <title>Teollisuuden uudet tilaukset 2026, marraskuu</title>
+      <link>https://stat.fi/fi/tilasto/teul</link>
+      <guid isPermaLink="false">cmucetbjv0l6906w3zrtohk4b</guid>
+      <description>Julkaisuajankohta: 8.1.2027 klo 08.00
+Tilasto: Teollisuuden uudet tilaukset
+Aihe: Yritykset
+Julkaisutyyppi: tiedote</description>
+    </item>
+    <item>
       <title>Teollisuustuotannon volyymi-indeksi 2026, marraskuu</title>
       <link>https://stat.fi/fi/tilasto/ttvi</link>
       <guid isPermaLink="false">cmvyvn9uvlxs408w27k99wx2u</guid>
       <description>Julkaisuajankohta: 8.1.2027 klo 08.00
 Tilasto: Teollisuustuotannon volyymi-indeksi
 Aihe: Yritykset
-Julkaisutyyppi: tiedote</description>
-    </item>
-    <item>
-      <title>Teollisuuden liikevaihtokuvaaja 2026, marraskuu</title>
-      <link>https://stat.fi/fi/tilasto/tlv</link>
-      <guid isPermaLink="false">cmvywc2rkm7v008w2fgv42xxl</guid>
-      <description>Julkaisuajankohta: 8.1.2027 klo 08.00
-Tilasto: Teollisuuden liikevaihtokuvaaja
-Aihe: Yritykset
-Julkaisutyyppi: tiedote</description>
-    </item>
-    <item>
-      <title>Rakentamisen liikevaihtokuvaaja 2026, marraskuu</title>
-      <link>https://stat.fi/fi/tilasto/rlv</link>
-      <guid isPermaLink="false">cmvyx8s0imr3m06uihzqsyi1z</guid>
-      <description>Julkaisuajankohta: 8.1.2027 klo 08.00
-Tilasto: Rakentamisen liikevaihtokuvaaja
-Aihe: Asuminen ja rakentaminen, Yritykset
 Julkaisutyyppi: tiedote</description>
     </item>
     <item>
@@ -235,15 +190,6 @@ Aihe: Asuminen ja rakentaminen, Hinnat ja kulutus
 Julkaisutyyppi: tiedote</description>
     </item>
     <item>
-      <title>Ulkomaan meriliikenne 2026, marraskuu</title>
-      <link>https://stat.fi/fi/tilasto/uvliik</link>
-      <guid isPermaLink="false">cmugvtrg0hhl406vwbxtdtayb</guid>
-      <description>Julkaisuajankohta: 14.1.2027 klo 08.00
-Tilasto: Ulkomaan meriliikenne
-Aihe: Liikenne ja matkailu
-Julkaisutyyppi: tiedote</description>
-    </item>
-    <item>
       <title>Kuluttajahintaindeksi 2026, joulukuu</title>
       <link>https://stat.fi/fi/tilasto/khi</link>
       <guid isPermaLink="false">cmfb1rsax3dpk07uszsisozd2</guid>
@@ -271,6 +217,33 @@ Aihe: Asuminen ja rakentaminen, Hinnat ja kulutus
 Julkaisutyyppi: tiedote</description>
     </item>
     <item>
+      <title>Ulkomaan meriliikenne 2026, marraskuu</title>
+      <link>https://stat.fi/fi/tilasto/uvliik</link>
+      <guid isPermaLink="false">cmugvtrg0hhl406vwbxtdtayb</guid>
+      <description>Julkaisuajankohta: 14.1.2027 klo 08.00
+Tilasto: Ulkomaan meriliikenne
+Aihe: Liikenne ja matkailu
+Julkaisutyyppi: tiedote</description>
+    </item>
+    <item>
+      <title>Rakennuskustannusindeksi 2026</title>
+      <link>https://stat.fi/fi/tilasto/rki</link>
+      <guid isPermaLink="false">cmth66ce10kss06w5tlhnz9ws</guid>
+      <description>Julkaisuajankohta: 15.1.2027 klo 08.00
+Tilasto: Rakennuskustannusindeksi
+Aihe: Asuminen ja rakentaminen, Hinnat ja kulutus
+Julkaisutyyppi: tiedote</description>
+    </item>
+    <item>
+      <title>Rakennuskustannusindeksi 2026, joulukuu</title>
+      <link>https://stat.fi/fi/tilasto/rki</link>
+      <guid isPermaLink="false">cmth228lxl48p07umd63plzdl</guid>
+      <description>Julkaisuajankohta: 15.1.2027 klo 08.00
+Tilasto: Rakennuskustannusindeksi
+Aihe: Asuminen ja rakentaminen, Hinnat ja kulutus
+Julkaisutyyppi: tiedote</description>
+    </item>
+    <item>
       <title>Maatalouden tuottajahintaindeksi 2026, marraskuu, ennakko</title>
       <link>https://stat.fi/fi/tilasto/mthi</link>
       <guid isPermaLink="false">cmt9p3c5m1hf306w2qix4sps4</guid>
@@ -286,24 +259,6 @@ Julkaisutyyppi: tiedote</description>
       <description>Julkaisuajankohta: 15.1.2027 klo 08.00
 Tilasto: Maatalouden tuotantovälineiden ostohintaindeksi
 Aihe: Maa-, metsä- ja kalatalous, Hinnat ja kulutus
-Julkaisutyyppi: tiedote</description>
-    </item>
-    <item>
-      <title>Rakennuskustannusindeksi 2026, joulukuu</title>
-      <link>https://stat.fi/fi/tilasto/rki</link>
-      <guid isPermaLink="false">cmth228lxl48p07umd63plzdl</guid>
-      <description>Julkaisuajankohta: 15.1.2027 klo 08.00
-Tilasto: Rakennuskustannusindeksi
-Aihe: Asuminen ja rakentaminen, Hinnat ja kulutus
-Julkaisutyyppi: tiedote</description>
-    </item>
-    <item>
-      <title>Rakennuskustannusindeksi 2026</title>
-      <link>https://stat.fi/fi/tilasto/rki</link>
-      <guid isPermaLink="false">cmth66ce10kss06w5tlhnz9ws</guid>
-      <description>Julkaisuajankohta: 15.1.2027 klo 08.00
-Tilasto: Rakennuskustannusindeksi
-Aihe: Asuminen ja rakentaminen, Hinnat ja kulutus
 Julkaisutyyppi: tiedote</description>
     </item>
     <item>
@@ -334,24 +289,6 @@ Aihe: Liikenne ja matkailu
 Julkaisutyyppi: tiedote</description>
     </item>
     <item>
-      <title>Rikos- ja pakkokeinotilasto 2026, 4. vuosineljännes</title>
-      <link>https://stat.fi/fi/tilasto/rpk</link>
-      <guid isPermaLink="false">cmumgwdb1b4d506w9ahuh3o0w</guid>
-      <description>Julkaisuajankohta: 21.1.2027 klo 08.00
-Tilasto: Rikos- ja pakkokeinotilasto
-Aihe: Oikeus ja vaalit
-Julkaisutyyppi: tiedote</description>
-    </item>
-    <item>
-      <title>Suomalaisten matkailu 2026, marraskuu</title>
-      <link>https://stat.fi/fi/tilasto/smat</link>
-      <guid isPermaLink="false">cmumbhvjs7a5r07uqqyz605tx</guid>
-      <description>Julkaisuajankohta: 21.1.2027 klo 08.00
-Tilasto: Suomalaisten matkailu
-Aihe: Liikenne ja matkailu, Kulttuuri, media ja ajankäyttö
-Julkaisutyyppi: tiedote</description>
-    </item>
-    <item>
       <title>Väestön ennakkotilasto 2026, joulukuu</title>
       <link>https://stat.fi/fi/tilasto/vamuu</link>
       <guid isPermaLink="false">cmtibkpgbb8do06w7kjs5q0n6</guid>
@@ -367,6 +304,33 @@ Julkaisutyyppi: tiedote</description>
       <description>Julkaisuajankohta: 21.1.2027 klo 08.00
 Tilasto: Väestön ennakkotilasto
 Aihe: Väestö ja yhteiskunta
+Julkaisutyyppi: tiedote</description>
+    </item>
+    <item>
+      <title>Suomalaisten matkailu 2026, marraskuu</title>
+      <link>https://stat.fi/fi/tilasto/smat</link>
+      <guid isPermaLink="false">cmumbhvjs7a5r07uqqyz605tx</guid>
+      <description>Julkaisuajankohta: 21.1.2027 klo 08.00
+Tilasto: Suomalaisten matkailu
+Aihe: Liikenne ja matkailu, Kulttuuri, media ja ajankäyttö
+Julkaisutyyppi: tiedote</description>
+    </item>
+    <item>
+      <title>Rikos- ja pakkokeinotilasto 2026, 4. vuosineljännes</title>
+      <link>https://stat.fi/fi/tilasto/rpk</link>
+      <guid isPermaLink="false">cmumgwdb1b4d506w9ahuh3o0w</guid>
+      <description>Julkaisuajankohta: 21.1.2027 klo 08.00
+Tilasto: Rikos- ja pakkokeinotilasto
+Aihe: Oikeus ja vaalit
+Julkaisutyyppi: tiedote</description>
+    </item>
+    <item>
+      <title>Maarakennuskustannusindeksi 2026</title>
+      <link>https://stat.fi/fi/tilasto/maku</link>
+      <guid isPermaLink="false">cmumj2lkkcr3p07uqp9ys9off</guid>
+      <description>Julkaisuajankohta: 25.1.2027 klo 08.00
+Tilasto: Maarakennuskustannusindeksi
+Aihe: Hinnat ja kulutus, Asuminen ja rakentaminen
 Julkaisutyyppi: tiedote</description>
     </item>
     <item>
@@ -388,21 +352,21 @@ Aihe: Hinnat ja kulutus
 Julkaisutyyppi: tiedote</description>
     </item>
     <item>
-      <title>Maarakennuskustannusindeksi 2026</title>
-      <link>https://stat.fi/fi/tilasto/maku</link>
-      <guid isPermaLink="false">cmumj2lkkcr3p07uqp9ys9off</guid>
-      <description>Julkaisuajankohta: 25.1.2027 klo 08.00
-Tilasto: Maarakennuskustannusindeksi
-Aihe: Hinnat ja kulutus, Asuminen ja rakentaminen
-Julkaisutyyppi: tiedote</description>
-    </item>
-    <item>
       <title>Maarakennuskustannusindeksi 2026, joulukuu</title>
       <link>https://stat.fi/fi/tilasto/maku</link>
       <guid isPermaLink="false">cmumj8ytvcv9407uq5dkc9m3m</guid>
       <description>Julkaisuajankohta: 25.1.2027 klo 08.00
 Tilasto: Maarakennuskustannusindeksi
 Aihe: Asuminen ja rakentaminen, Hinnat ja kulutus
+Julkaisutyyppi: tiedote</description>
+    </item>
+    <item>
+      <title>Energian hankinta ja kulutus 2026, 3. vuosineljännes, energian tuonti ja vienti</title>
+      <link>https://stat.fi/fi/tilasto/ehk</link>
+      <guid isPermaLink="false">cmu5d9ns9345y06uiodk8yptc</guid>
+      <description>Julkaisuajankohta: 26.1.2027 klo 08.00
+Tilasto: Energian hankinta ja kulutus
+Aihe: Energia, Ympäristö ja luonto, Liikenne ja matkailu
 Julkaisutyyppi: tiedote</description>
     </item>
     <item>
@@ -428,24 +392,6 @@ Julkaisuajankohtaa on muutettu.
 Alkuperäinen ajankohta: 16.12.2026 klo 08.00</description>
     </item>
     <item>
-      <title>Energian hankinta ja kulutus 2026, 3. vuosineljännes, energian tuonti ja vienti</title>
-      <link>https://stat.fi/fi/tilasto/ehk</link>
-      <guid isPermaLink="false">cmu5d9ns9345y06uiodk8yptc</guid>
-      <description>Julkaisuajankohta: 26.1.2027 klo 08.00
-Tilasto: Energian hankinta ja kulutus
-Aihe: Energia, Ympäristö ja luonto, Liikenne ja matkailu
-Julkaisutyyppi: tiedote</description>
-    </item>
-    <item>
-      <title>Tieliikenneonnettomuustilasto 2026, joulukuu, ennakko</title>
-      <link>https://stat.fi/fi/tilasto/ton</link>
-      <guid isPermaLink="false">cmudybq1153ei06t6fjtwzh0y</guid>
-      <description>Julkaisuajankohta: 27.1.2027 klo 08.00
-Tilasto: Tieliikenneonnettomuustilasto
-Aihe: Liikenne ja matkailu
-Julkaisutyyppi: tiedote</description>
-    </item>
-    <item>
       <title>Tieliikenneonnettomuustilasto 2025, katsaus</title>
       <link>https://stat.fi/fi/tilasto/ton</link>
       <guid isPermaLink="false">cmuxrdeo3km9h06uh4t48ecs3</guid>
@@ -455,12 +401,23 @@ Aihe: Liikenne ja matkailu
 Julkaisutyyppi: katsaus</description>
     </item>
     <item>
-      <title>Energian hankinta ja kulutus 2026, 3. vuosineljännes, ennakko</title>
-      <link>https://stat.fi/fi/tilasto/ehk</link>
-      <guid isPermaLink="false">cmtu9whxzccrc07w6r4t806qo</guid>
+      <title>Teollisuuden energiankäyttö 2025</title>
+      <link>https://stat.fi/fi/tilasto/tene</link>
+      <guid isPermaLink="false">cmfo3dr7e0le20hw6gjnmr3bh</guid>
       <description>Julkaisuajankohta: 27.1.2027 klo 08.00
-Tilasto: Energian hankinta ja kulutus
-Aihe: Energia, Ympäristö ja luonto, Liikenne ja matkailu
+Tilasto: Teollisuuden energiankäyttö
+Aihe: Energia
+Julkaisutyyppi: tiedote
+Julkaisuajankohtaa on muutettu.
+Alkuperäinen ajankohta: 26.11.2025 klo 08.00</description>
+    </item>
+    <item>
+      <title>Kuluttajien luottamus 2027, tammikuu</title>
+      <link>https://stat.fi/fi/tilasto/kbar</link>
+      <guid isPermaLink="false">cmth8148y1yba06w5wjybyyjv</guid>
+      <description>Julkaisuajankohta: 27.1.2027 klo 08.00
+Tilasto: Kuluttajien luottamus
+Aihe: Hinnat ja kulutus, Työ, palkat ja toimeentulo, Kansantalous
 Julkaisutyyppi: tiedote</description>
     </item>
     <item>
@@ -482,83 +439,36 @@ Aihe: Hinnat ja kulutus, Yritykset
 Julkaisutyyppi: tiedote</description>
     </item>
     <item>
-      <title>Kuluttajien luottamus 2027, tammikuu</title>
-      <link>https://stat.fi/fi/tilasto/kbar</link>
-      <guid isPermaLink="false">cmth8148y1yba06w5wjybyyjv</guid>
+      <title>Energian hankinta ja kulutus 2026, 3. vuosineljännes, ennakko</title>
+      <link>https://stat.fi/fi/tilasto/ehk</link>
+      <guid isPermaLink="false">cmtu9whxzccrc07w6r4t806qo</guid>
       <description>Julkaisuajankohta: 27.1.2027 klo 08.00
-Tilasto: Kuluttajien luottamus
-Aihe: Hinnat ja kulutus, Työ, palkat ja toimeentulo, Kansantalous
+Tilasto: Energian hankinta ja kulutus
+Aihe: Energia, Ympäristö ja luonto, Liikenne ja matkailu
 Julkaisutyyppi: tiedote</description>
     </item>
     <item>
-      <title>Teollisuuden energiankäyttö 2025</title>
-      <link>https://stat.fi/fi/tilasto/tene</link>
-      <guid isPermaLink="false">cmfo3dr7e0le20hw6gjnmr3bh</guid>
+      <title>Tieliikenneonnettomuustilasto 2026, joulukuu, ennakko</title>
+      <link>https://stat.fi/fi/tilasto/ton</link>
+      <guid isPermaLink="false">cmudybq1153ei06t6fjtwzh0y</guid>
       <description>Julkaisuajankohta: 27.1.2027 klo 08.00
-Tilasto: Teollisuuden energiankäyttö
-Aihe: Energia
-Julkaisutyyppi: tiedote
-Julkaisuajankohtaa on muutettu.
-Alkuperäinen ajankohta: 26.11.2025 klo 08.00</description>
-    </item>
-    <item>
-      <title>Työnvälitystilasto 2026, koko vuosi</title>
-      <link>https://stat.fi/fi/tilasto/tyonv</link>
-      <guid isPermaLink="false">cmrswkr13l1eh07urob6xfc3y</guid>
-      <description>Julkaisuajankohta: 28.1.2027 klo 08.00
-Tilasto: Työnvälitystilasto
-Aihe: Työ, palkat ja toimeentulo
-Julkaisutyyppi: tietokantajulkistus</description>
-    </item>
-    <item>
-      <title>Työnvälitystilasto 2026, joulukuu</title>
-      <link>https://stat.fi/fi/tilasto/tyonv</link>
-      <guid isPermaLink="false">cmrswo55fl2k307urdt9pkkj6</guid>
-      <description>Julkaisuajankohta: 28.1.2027 klo 08.00
-Tilasto: Työnvälitystilasto
-Aihe: Työ, palkat ja toimeentulo
-Julkaisutyyppi: tietokantajulkistus</description>
-    </item>
-    <item>
-      <title>Osakeasuntojen hinnat 2026, joulukuu</title>
-      <link>https://stat.fi/fi/tilasto/ashi</link>
-      <guid isPermaLink="false">cmtibmjszbeuv06w5vmzded9x</guid>
-      <description>Julkaisuajankohta: 28.1.2027 klo 08.00
-Tilasto: Osakeasuntojen hinnat
-Aihe: Asuminen ja rakentaminen, Hinnat ja kulutus
-Julkaisutyyppi: tiedote</description>
-    </item>
-    <item>
-      <title>Osakeasuntojen hinnat 2026, 4. vuosineljännes</title>
-      <link>https://stat.fi/fi/tilasto/ashi</link>
-      <guid isPermaLink="false">cmtibof2vbg0u06w5y5s1lov8</guid>
-      <description>Julkaisuajankohta: 28.1.2027 klo 08.00
-Tilasto: Osakeasuntojen hinnat
-Aihe: Asuminen ja rakentaminen, Hinnat ja kulutus
-Julkaisutyyppi: tiedote</description>
-    </item>
-    <item>
-      <title>Osakeasuntojen hinnat 2026, ennakko</title>
-      <link>https://stat.fi/fi/tilasto/ashi</link>
-      <guid isPermaLink="false">cmtibpv97bh1506w5anmqqqy2</guid>
-      <description>Julkaisuajankohta: 28.1.2027 klo 08.00
-Tilasto: Osakeasuntojen hinnat
-Aihe: Asuminen ja rakentaminen, Hinnat ja kulutus
-Julkaisutyyppi: tiedote</description>
-    </item>
-    <item>
-      <title>Työvoimatutkimus 2026, joulukuu</title>
-      <link>https://stat.fi/fi/tilasto/tyti</link>
-      <guid isPermaLink="false">cmupfnl1o4drr06w5rybwdwbe</guid>
-      <description>Julkaisuajankohta: 28.1.2027 klo 08.00
-Tilasto: Työvoimatutkimus
-Aihe: Työ, palkat ja toimeentulo, Väestö ja yhteiskunta
+Tilasto: Tieliikenneonnettomuustilasto
+Aihe: Liikenne ja matkailu
 Julkaisutyyppi: tiedote</description>
     </item>
     <item>
       <title>Työvoimatutkimus 2026, 4. vuosineljännes</title>
       <link>https://stat.fi/fi/tilasto/tyti</link>
       <guid isPermaLink="false">cmupfx3k94lol06w5bkhnt72s</guid>
+      <description>Julkaisuajankohta: 28.1.2027 klo 08.00
+Tilasto: Työvoimatutkimus
+Aihe: Työ, palkat ja toimeentulo, Väestö ja yhteiskunta
+Julkaisutyyppi: tiedote</description>
+    </item>
+    <item>
+      <title>Työvoimatutkimus 2026, joulukuu</title>
+      <link>https://stat.fi/fi/tilasto/tyti</link>
+      <guid isPermaLink="false">cmupfnl1o4drr06w5rybwdwbe</guid>
       <description>Julkaisuajankohta: 28.1.2027 klo 08.00
 Tilasto: Työvoimatutkimus
 Aihe: Työ, palkat ja toimeentulo, Väestö ja yhteiskunta
@@ -574,21 +484,48 @@ Aihe: Työ, palkat ja toimeentulo, Väestö ja yhteiskunta
 Julkaisutyyppi: tiedote</description>
     </item>
     <item>
-      <title>Kaupan liikevaihtokuvaaja 2026, joulukuu</title>
-      <link>https://stat.fi/fi/tilasto/klv</link>
-      <guid isPermaLink="false">cmvyy795unh4y08w2se0zhwjv</guid>
-      <description>Julkaisuajankohta: 29.1.2027 klo 08.00
-Tilasto: Kaupan liikevaihtokuvaaja
-Aihe: Yritykset, Hinnat ja kulutus
+      <title>Osakeasuntojen hinnat 2026, ennakko</title>
+      <link>https://stat.fi/fi/tilasto/ashi</link>
+      <guid isPermaLink="false">cmtibpv97bh1506w5anmqqqy2</guid>
+      <description>Julkaisuajankohta: 28.1.2027 klo 08.00
+Tilasto: Osakeasuntojen hinnat
+Aihe: Asuminen ja rakentaminen, Hinnat ja kulutus
 Julkaisutyyppi: tiedote</description>
     </item>
     <item>
-      <title>Palvelualojen liikevaihtokuvaaja 2026, joulukuu</title>
-      <link>https://stat.fi/fi/tilasto/plv</link>
-      <guid isPermaLink="false">cmvyxn4skn4bt08w24vf5x93h</guid>
-      <description>Julkaisuajankohta: 29.1.2027 klo 08.00
-Tilasto: Palvelualojen liikevaihtokuvaaja
-Aihe: Yritykset
+      <title>Työnvälitystilasto 2026, koko vuosi</title>
+      <link>https://stat.fi/fi/tilasto/tyonv</link>
+      <guid isPermaLink="false">cmrswkr13l1eh07urob6xfc3y</guid>
+      <description>Julkaisuajankohta: 28.1.2027 klo 08.00
+Tilasto: Työnvälitystilasto
+Aihe: Työ, palkat ja toimeentulo
+Julkaisutyyppi: tietokantajulkistus</description>
+    </item>
+    <item>
+      <title>Osakeasuntojen hinnat 2026, joulukuu</title>
+      <link>https://stat.fi/fi/tilasto/ashi</link>
+      <guid isPermaLink="false">cmtibmjszbeuv06w5vmzded9x</guid>
+      <description>Julkaisuajankohta: 28.1.2027 klo 08.00
+Tilasto: Osakeasuntojen hinnat
+Aihe: Asuminen ja rakentaminen, Hinnat ja kulutus
+Julkaisutyyppi: tiedote</description>
+    </item>
+    <item>
+      <title>Työnvälitystilasto 2026, joulukuu</title>
+      <link>https://stat.fi/fi/tilasto/tyonv</link>
+      <guid isPermaLink="false">cmrswo55fl2k307urdt9pkkj6</guid>
+      <description>Julkaisuajankohta: 28.1.2027 klo 08.00
+Tilasto: Työnvälitystilasto
+Aihe: Työ, palkat ja toimeentulo
+Julkaisutyyppi: tietokantajulkistus</description>
+    </item>
+    <item>
+      <title>Osakeasuntojen hinnat 2026, 4. vuosineljännes</title>
+      <link>https://stat.fi/fi/tilasto/ashi</link>
+      <guid isPermaLink="false">cmtibof2vbg0u06w5y5s1lov8</guid>
+      <description>Julkaisuajankohta: 28.1.2027 klo 08.00
+Tilasto: Osakeasuntojen hinnat
+Aihe: Asuminen ja rakentaminen, Hinnat ja kulutus
 Julkaisutyyppi: tiedote</description>
     </item>
     <item>
@@ -619,6 +556,24 @@ Aihe: Kansantalous
 Julkaisutyyppi: tiedote</description>
     </item>
     <item>
+      <title>Palvelualojen liikevaihtokuvaaja 2026, joulukuu</title>
+      <link>https://stat.fi/fi/tilasto/plv</link>
+      <guid isPermaLink="false">cmvyxn4skn4bt08w24vf5x93h</guid>
+      <description>Julkaisuajankohta: 29.1.2027 klo 08.00
+Tilasto: Palvelualojen liikevaihtokuvaaja
+Aihe: Yritykset
+Julkaisutyyppi: tiedote</description>
+    </item>
+    <item>
+      <title>Kaupan liikevaihtokuvaaja 2026, joulukuu</title>
+      <link>https://stat.fi/fi/tilasto/klv</link>
+      <guid isPermaLink="false">cmvyy795unh4y08w2se0zhwjv</guid>
+      <description>Julkaisuajankohta: 29.1.2027 klo 08.00
+Tilasto: Kaupan liikevaihtokuvaaja
+Aihe: Yritykset, Hinnat ja kulutus
+Julkaisutyyppi: tiedote</description>
+    </item>
+    <item>
       <title>Yhdenmukaistettu kuluttajahintaindeksi 2027, tammikuu, ennakko</title>
       <link>https://stat.fi/fi/tilasto/khi</link>
       <guid isPermaLink="false">cmu5cfd9a2bm707vye059qk6j</guid>
@@ -646,15 +601,6 @@ Aihe: Työ, palkat ja toimeentulo, Yritykset
 Julkaisutyyppi: tiedote</description>
     </item>
     <item>
-      <title>Ulkomaiset tytäryhtiöt Suomessa 2025</title>
-      <link>https://stat.fi/fi/tilasto/ulkoy</link>
-      <guid isPermaLink="false">cmtv6dq5sk8oi06w894cw34g5</guid>
-      <description>Julkaisuajankohta: 4.2.2027 klo 08.00
-Tilasto: Ulkomaiset tytäryhtiöt Suomessa
-Aihe: Yritykset
-Julkaisutyyppi: tiedote</description>
-    </item>
-    <item>
       <title>Palvelualojen hyödyketilasto 2025</title>
       <link>https://stat.fi/fi/tilasto/palhy</link>
       <guid isPermaLink="false">cmfzc5zwj3fvu07uli30cm8s8</guid>
@@ -675,6 +621,15 @@ Aihe: Yritykset
 Julkaisutyyppi: tiedote</description>
     </item>
     <item>
+      <title>Ulkomaiset tytäryhtiöt Suomessa 2025</title>
+      <link>https://stat.fi/fi/tilasto/ulkoy</link>
+      <guid isPermaLink="false">cmtv6dq5sk8oi06w894cw34g5</guid>
+      <description>Julkaisuajankohta: 4.2.2027 klo 08.00
+Tilasto: Ulkomaiset tytäryhtiöt Suomessa
+Aihe: Yritykset
+Julkaisutyyppi: tiedote</description>
+    </item>
+    <item>
       <title>Yritysten rakenne- ja tilinpäätöstilasto 2025</title>
       <link>https://stat.fi/fi/tilasto/yrti</link>
       <guid isPermaLink="false">cmunyqbuog0xh06w2615wrlp0</guid>
@@ -684,20 +639,20 @@ Aihe: Yritykset
 Julkaisutyyppi: tiedote</description>
     </item>
     <item>
-      <title>Kotimaan vesiliikenne 2026, 4. vuosineljännes</title>
-      <link>https://stat.fi/fi/tilasto/kvliik</link>
-      <guid isPermaLink="false">cmugyfgq2j8bc06vwu5d7gsza</guid>
-      <description>Julkaisuajankohta: 8.2.2027 klo 08.00
-Tilasto: Kotimaan vesiliikenne
-Aihe: Liikenne ja matkailu
-Julkaisutyyppi: tiedote</description>
-    </item>
-    <item>
       <title>Ulkomaan meriliikenne 2026, joulukuu</title>
       <link>https://stat.fi/fi/tilasto/uvliik</link>
       <guid isPermaLink="false">cmugw2dzjhmpr06vwyjjbz7ci</guid>
       <description>Julkaisuajankohta: 8.2.2027 klo 08.00
 Tilasto: Ulkomaan meriliikenne
+Aihe: Liikenne ja matkailu
+Julkaisutyyppi: tiedote</description>
+    </item>
+    <item>
+      <title>Kotimaan vesiliikenne 2026, 4. vuosineljännes</title>
+      <link>https://stat.fi/fi/tilasto/kvliik</link>
+      <guid isPermaLink="false">cmugyfgq2j8bc06vwu5d7gsza</guid>
+      <description>Julkaisuajankohta: 8.2.2027 klo 08.00
+Tilasto: Kotimaan vesiliikenne
 Aihe: Liikenne ja matkailu
 Julkaisutyyppi: tiedote</description>
     </item>
@@ -758,15 +713,6 @@ Aihe: Liikenne ja matkailu
 Julkaisutyyppi: tiedote</description>
     </item>
     <item>
-      <title>Tavaroiden ja palveluiden ulkomaankauppa 2026, 4. vuosineljännes</title>
-      <link>https://stat.fi/fi/tilasto/tpulk</link>
-      <guid isPermaLink="false">cmuusd4xvawab06w1gieqmjrf</guid>
-      <description>Julkaisuajankohta: 12.2.2027 klo 08.00
-Tilasto: Tavaroiden ja palveluiden ulkomaankauppa
-Aihe: Kansantalous
-Julkaisutyyppi: tiedote</description>
-    </item>
-    <item>
       <title>Yritysdemografia 2026, 4. vuosineljännes, yritysten rekisteröinnit</title>
       <link>https://stat.fi/fi/tilasto/bdem</link>
       <guid isPermaLink="false">cmukup99g2r4g06vwhvqzjjq7</guid>
@@ -781,6 +727,15 @@ Julkaisutyyppi: tiedote</description>
       <guid isPermaLink="false">cmuo3ya6ujkaa06w5jjl58av7</guid>
       <description>Julkaisuajankohta: 12.2.2027 klo 08.00
 Tilasto: Maksutase ja ulkomainen varallisuusasema
+Aihe: Kansantalous
+Julkaisutyyppi: tiedote</description>
+    </item>
+    <item>
+      <title>Tavaroiden ja palveluiden ulkomaankauppa 2026, 4. vuosineljännes</title>
+      <link>https://stat.fi/fi/tilasto/tpulk</link>
+      <guid isPermaLink="false">cmuusd4xvawab06w1gieqmjrf</guid>
+      <description>Julkaisuajankohta: 12.2.2027 klo 08.00
+Tilasto: Tavaroiden ja palveluiden ulkomaankauppa
 Aihe: Kansantalous
 Julkaisutyyppi: tiedote</description>
     </item>
@@ -812,13 +767,13 @@ Aihe: Maa-, metsä- ja kalatalous, Hinnat ja kulutus
 Julkaisutyyppi: tiedote</description>
     </item>
     <item>
-      <title>Maatalouden tuottajahintaindeksi 2026, joulukuu, ennakko</title>
-      <link>https://stat.fi/fi/tilasto/mthi</link>
-      <guid isPermaLink="false">cmt9ow3u01bkm07w5kj98fdcb</guid>
+      <title>Julkisten menojen hintaindeksi 2026,  4. vuosineljännes</title>
+      <link>https://stat.fi/fi/tilasto/jmhi</link>
+      <guid isPermaLink="false">cmul3vvs419e907w29rpq9oop</guid>
       <description>Julkaisuajankohta: 15.2.2027 klo 08.00
-Tilasto: Maatalouden tuottajahintaindeksi
-Aihe: Maa-, metsä- ja kalatalous, Hinnat ja kulutus
-Julkaisutyyppi: tiedote</description>
+Tilasto: Julkisten menojen hintaindeksi
+Aihe: Hinnat ja kulutus
+Julkaisutyyppi: tietokantajulkistus</description>
     </item>
     <item>
       <title>Maatalouden tuotantovälineiden ostohintaindeksi 2026, 4. vuosineljännes</title>
@@ -839,13 +794,13 @@ Aihe: Maa-, metsä- ja kalatalous, Hinnat ja kulutus
 Julkaisutyyppi: tiedote</description>
     </item>
     <item>
-      <title>Julkisten menojen hintaindeksi 2026,  4. vuosineljännes</title>
-      <link>https://stat.fi/fi/tilasto/jmhi</link>
-      <guid isPermaLink="false">cmul3vvs419e907w29rpq9oop</guid>
+      <title>Maatalouden tuottajahintaindeksi 2026, joulukuu, ennakko</title>
+      <link>https://stat.fi/fi/tilasto/mthi</link>
+      <guid isPermaLink="false">cmt9ow3u01bkm07w5kj98fdcb</guid>
       <description>Julkaisuajankohta: 15.2.2027 klo 08.00
-Tilasto: Julkisten menojen hintaindeksi
-Aihe: Hinnat ja kulutus
-Julkaisutyyppi: tietokantajulkistus</description>
+Tilasto: Maatalouden tuottajahintaindeksi
+Aihe: Maa-, metsä- ja kalatalous, Hinnat ja kulutus
+Julkaisutyyppi: tiedote</description>
     </item>
     <item>
       <title>Maatalouden tuotantovälineiden ostohintaindeksi 2026</title>
@@ -875,24 +830,6 @@ Aihe: Liikenne ja matkailu, Kulttuuri, media ja ajankäyttö
 Julkaisutyyppi: tiedote</description>
     </item>
     <item>
-      <title>Avoimet työpaikat 2026, 4. vuosineljännes</title>
-      <link>https://stat.fi/fi/tilasto/atp</link>
-      <guid isPermaLink="false">cmuntasn4b6a506w51oxt71nu</guid>
-      <description>Julkaisuajankohta: 19.2.2027 klo 08.00
-Tilasto: Avoimet työpaikat
-Aihe: Työ, palkat ja toimeentulo, Yritykset
-Julkaisutyyppi: tiedote</description>
-    </item>
-    <item>
-      <title>Avoimet työpaikat 2026</title>
-      <link>https://stat.fi/fi/tilasto/atp</link>
-      <guid isPermaLink="false">cmuny1g43es9w06w52icouc6q</guid>
-      <description>Julkaisuajankohta: 19.2.2027 klo 08.00
-Tilasto: Avoimet työpaikat
-Aihe: Työ, palkat ja toimeentulo, Yritykset
-Julkaisutyyppi: tiedote</description>
-    </item>
-    <item>
       <title>Ilmaliikenne 2027, tammikuu</title>
       <link>https://stat.fi/fi/tilasto/ilma</link>
       <guid isPermaLink="false">cmtcs4xsb1bz107uneuyf5ms0</guid>
@@ -911,12 +848,66 @@ Aihe: Hinnat ja kulutus, Energia
 Julkaisutyyppi: tiedote</description>
     </item>
     <item>
+      <title>Avoimet työpaikat 2026, 4. vuosineljännes</title>
+      <link>https://stat.fi/fi/tilasto/atp</link>
+      <guid isPermaLink="false">cmuntasn4b6a506w51oxt71nu</guid>
+      <description>Julkaisuajankohta: 19.2.2027 klo 08.00
+Tilasto: Avoimet työpaikat
+Aihe: Työ, palkat ja toimeentulo, Yritykset
+Julkaisutyyppi: tiedote</description>
+    </item>
+    <item>
+      <title>Avoimet työpaikat 2026</title>
+      <link>https://stat.fi/fi/tilasto/atp</link>
+      <guid isPermaLink="false">cmuny1g43es9w06w52icouc6q</guid>
+      <description>Julkaisuajankohta: 19.2.2027 klo 08.00
+Tilasto: Avoimet työpaikat
+Aihe: Työ, palkat ja toimeentulo, Yritykset
+Julkaisutyyppi: tiedote</description>
+    </item>
+    <item>
       <title>Väestön ennakkotilasto 2027, tammikuu</title>
       <link>https://stat.fi/fi/tilasto/vamuu</link>
       <guid isPermaLink="false">cmtimi3tkkuti06w5lwsp1jvu</guid>
       <description>Julkaisuajankohta: 23.2.2027 klo 08.00
 Tilasto: Väestön ennakkotilasto
 Aihe: Väestö ja yhteiskunta
+Julkaisutyyppi: tiedote</description>
+    </item>
+    <item>
+      <title>Tieliikenneonnettomuustilasto 2027, tammikuu, ennakko</title>
+      <link>https://stat.fi/fi/tilasto/ton</link>
+      <guid isPermaLink="false">cmudyz3g95ur307w6k2dpcy8t</guid>
+      <description>Julkaisuajankohta: 23.2.2027 klo 08.00
+Tilasto: Tieliikenneonnettomuustilasto
+Aihe: Liikenne ja matkailu
+Julkaisutyyppi: tiedote</description>
+    </item>
+    <item>
+      <title>Maarakennuskustannusindeksi 2027, tammikuu</title>
+      <link>https://stat.fi/fi/tilasto/maku</link>
+      <guid isPermaLink="false">cmumkdbc8dtdk07uqwm20ymu9</guid>
+      <description>Julkaisuajankohta: 23.2.2027 klo 08.00
+Tilasto: Maarakennuskustannusindeksi
+Aihe: Asuminen ja rakentaminen, Hinnat ja kulutus
+Julkaisutyyppi: tiedote</description>
+    </item>
+    <item>
+      <title>Osakeasuntojen hinnat 2027, tammikuu</title>
+      <link>https://stat.fi/fi/tilasto/ashi</link>
+      <guid isPermaLink="false">cmtibyf7bbgok06w70iub48k0</guid>
+      <description>Julkaisuajankohta: 24.2.2027 klo 08.00
+Tilasto: Osakeasuntojen hinnat
+Aihe: Asuminen ja rakentaminen, Hinnat ja kulutus
+Julkaisutyyppi: tiedote</description>
+    </item>
+    <item>
+      <title>Tulonjakotilasto, tulot ja asumismenot 2025</title>
+      <link>https://stat.fi/fi/tilasto/tjt</link>
+      <guid isPermaLink="false">cmuo4g0bjjw2x06w26dzo45ga</guid>
+      <description>Julkaisuajankohta: 24.2.2027 klo 08.00
+Tilasto: Tulonjakotilasto
+Aihe: Työ, palkat ja toimeentulo, Väestö ja yhteiskunta
 Julkaisutyyppi: tiedote</description>
     </item>
   </channel>
