@@ -17,17 +17,6 @@ Julkaisuajankohtaa on muutettu.
 Alkuperäinen ajankohta: 27.11.2026 klo 08.00</description>
     </item>
     <item>
-      <title>Ilmaliikenne 2026, marraskuu</title>
-      <link>https://stat.fi/fi/tilasto/ilma</link>
-      <guid isPermaLink="false">cmfduuz6n3svn07w663h1dix9</guid>
-      <description>Julkaisuajankohta: 23.12.2026 klo 08.00
-Tilasto: Ilmaliikenne
-Aihe: Liikenne ja matkailu
-Julkaisutyyppi: tiedote
-Julkaisuajankohtaa on muutettu.
-Alkuperäinen ajankohta: 17.12.2926 klo 08.00</description>
-    </item>
-    <item>
       <title>Maarakennuskustannusindeksi 2026, marraskuu</title>
       <link>https://stat.fi/fi/tilasto/maku</link>
       <guid isPermaLink="false">cmfqt6roz1u0908ulekeuasp4</guid>
@@ -127,6 +116,15 @@ Aihe: Yritykset
 Julkaisutyyppi: tiedote</description>
     </item>
     <item>
+      <title>Teollisuustuotannon volyymi-indeksi 2026, marraskuu</title>
+      <link>https://stat.fi/fi/tilasto/ttvi</link>
+      <guid isPermaLink="false">cmvyvn9uvlxs408w27k99wx2u</guid>
+      <description>Julkaisuajankohta: 8.1.2027 klo 08.00
+Tilasto: Teollisuustuotannon volyymi-indeksi
+Aihe: Yritykset
+Julkaisutyyppi: tiedote</description>
+    </item>
+    <item>
       <title>Palkkasummakuvaajat 2026, marraskuu</title>
       <link>https://stat.fi/fi/tilasto/ktps</link>
       <guid isPermaLink="false">cmupfvpw04ju406w5md2gy8qf</guid>
@@ -141,15 +139,6 @@ Julkaisutyyppi: tiedote</description>
       <guid isPermaLink="false">cmucetbjv0l6906w3zrtohk4b</guid>
       <description>Julkaisuajankohta: 8.1.2027 klo 08.00
 Tilasto: Teollisuuden uudet tilaukset
-Aihe: Yritykset
-Julkaisutyyppi: tiedote</description>
-    </item>
-    <item>
-      <title>Teollisuustuotannon volyymi-indeksi 2026, marraskuu</title>
-      <link>https://stat.fi/fi/tilasto/ttvi</link>
-      <guid isPermaLink="false">cmvyvn9uvlxs408w27k99wx2u</guid>
-      <description>Julkaisuajankohta: 8.1.2027 klo 08.00
-Tilasto: Teollisuustuotannon volyymi-indeksi
 Aihe: Yritykset
 Julkaisutyyppi: tiedote</description>
     </item>
@@ -178,15 +167,6 @@ Julkaisutyyppi: tiedote</description>
       <description>Julkaisuajankohta: 13.1.2027 klo 08.00
 Tilasto: Velkajärjestelyt
 Aihe: Oikeus ja vaalit
-Julkaisutyyppi: tiedote</description>
-    </item>
-    <item>
-      <title>Asuntojen vuokrat 2026</title>
-      <link>https://stat.fi/fi/tilasto/asvu</link>
-      <guid isPermaLink="false">cmul6km7n2frw06uou3mryb6l</guid>
-      <description>Julkaisuajankohta: 14.1.2027 klo 08.00
-Tilasto: Asuntojen vuokrat
-Aihe: Asuminen ja rakentaminen, Hinnat ja kulutus
 Julkaisutyyppi: tiedote</description>
     </item>
     <item>
@@ -226,12 +206,30 @@ Aihe: Liikenne ja matkailu
 Julkaisutyyppi: tiedote</description>
     </item>
     <item>
+      <title>Asuntojen vuokrat 2026</title>
+      <link>https://stat.fi/fi/tilasto/asvu</link>
+      <guid isPermaLink="false">cmul6km7n2frw06uou3mryb6l</guid>
+      <description>Julkaisuajankohta: 14.1.2027 klo 08.00
+Tilasto: Asuntojen vuokrat
+Aihe: Asuminen ja rakentaminen, Hinnat ja kulutus
+Julkaisutyyppi: tiedote</description>
+    </item>
+    <item>
       <title>Rakennuskustannusindeksi 2026</title>
       <link>https://stat.fi/fi/tilasto/rki</link>
       <guid isPermaLink="false">cmth66ce10kss06w5tlhnz9ws</guid>
       <description>Julkaisuajankohta: 15.1.2027 klo 08.00
 Tilasto: Rakennuskustannusindeksi
 Aihe: Asuminen ja rakentaminen, Hinnat ja kulutus
+Julkaisutyyppi: tiedote</description>
+    </item>
+    <item>
+      <title>Maatalouden tuotantovälineiden ostohintaindeksi 2026, marraskuu</title>
+      <link>https://stat.fi/fi/tilasto/ttohi</link>
+      <guid isPermaLink="false">cmt9pzz832ddn06w2a8rlm12s</guid>
+      <description>Julkaisuajankohta: 15.1.2027 klo 08.00
+Tilasto: Maatalouden tuotantovälineiden ostohintaindeksi
+Aihe: Maa-, metsä- ja kalatalous, Hinnat ja kulutus
 Julkaisutyyppi: tiedote</description>
     </item>
     <item>
@@ -244,20 +242,22 @@ Aihe: Asuminen ja rakentaminen, Hinnat ja kulutus
 Julkaisutyyppi: tiedote</description>
     </item>
     <item>
+      <title>Ilmaliikenne 2026, marraskuu</title>
+      <link>https://stat.fi/fi/tilasto/ilma</link>
+      <guid isPermaLink="false">cmfduuz6n3svn07w663h1dix9</guid>
+      <description>Julkaisuajankohta: 15.1.2027 klo 08.00
+Tilasto: Ilmaliikenne
+Aihe: Liikenne ja matkailu
+Julkaisutyyppi: tiedote
+Julkaisuajankohtaa on muutettu.
+Alkuperäinen ajankohta: 17.12.2926 klo 08.00</description>
+    </item>
+    <item>
       <title>Maatalouden tuottajahintaindeksi 2026, marraskuu, ennakko</title>
       <link>https://stat.fi/fi/tilasto/mthi</link>
       <guid isPermaLink="false">cmt9p3c5m1hf306w2qix4sps4</guid>
       <description>Julkaisuajankohta: 15.1.2027 klo 08.00
 Tilasto: Maatalouden tuottajahintaindeksi
-Aihe: Maa-, metsä- ja kalatalous, Hinnat ja kulutus
-Julkaisutyyppi: tiedote</description>
-    </item>
-    <item>
-      <title>Maatalouden tuotantovälineiden ostohintaindeksi 2026, marraskuu</title>
-      <link>https://stat.fi/fi/tilasto/ttohi</link>
-      <guid isPermaLink="false">cmt9pzz832ddn06w2a8rlm12s</guid>
-      <description>Julkaisuajankohta: 15.1.2027 klo 08.00
-Tilasto: Maatalouden tuotantovälineiden ostohintaindeksi
 Aihe: Maa-, metsä- ja kalatalous, Hinnat ja kulutus
 Julkaisutyyppi: tiedote</description>
     </item>
