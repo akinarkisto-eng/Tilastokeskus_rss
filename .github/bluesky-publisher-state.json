@@ -122,16 +122,9 @@
     "https://stat.fi/fi/julkaisu/cmf6msv4t0tg508vwsq6lrerq",
     "https://stat.fi/fi/julkaisu/cmfgjovcy8aun07vxq3d46kpa",
     "https://stat.fi/fi/julkaisu/cmfp9h1qaadpx08urnvyp1yg8",
-    "https://stat.fi/fi/julkaisu/cmetmncplkwqw07uednfd0y6d"
+    "https://stat.fi/fi/julkaisu/cmetmncplkwqw07uednfd0y6d",
+    "https://stat.fi/fi/julkaisu/cmfqt6roz1u0908ulekeuasp4"
   ],
-  "queue": [
-    {
-      "id": "https://stat.fi/fi/julkaisu/cmfqt6roz1u0908ulekeuasp4",
-      "title": "Maarakennusalan kustannukset nousivat 10,5 % marraskuussa 2026 vuoden takaisesta",
-      "link": "https://stat.fi/fi/julkaisu/cmfqt6roz1u0908ulekeuasp4"
-    }
-  ],
-  "pending": {
-    "id": "https://stat.fi/fi/julkaisu/cmfqt6roz1u0908ulekeuasp4"
-  }
+  "queue": [],
+  "pending": null
 }
