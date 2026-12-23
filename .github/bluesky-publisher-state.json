@@ -123,6 +123,17 @@
     "https://stat.fi/fi/julkaisu/cmfgjovcy8aun07vxq3d46kpa",
     "https://stat.fi/fi/julkaisu/cmfp9h1qaadpx08urnvyp1yg8"
   ],
-  "queue": [],
+  "queue": [
+    {
+      "id": "https://stat.fi/fi/julkaisu/cmetmncplkwqw07uednfd0y6d",
+      "title": "Vanhojen osakeasuntojen hinnat laskivat 2,8 % vuoden takaisesta marraskuussa 2026",
+      "link": "https://stat.fi/fi/julkaisu/cmetmncplkwqw07uednfd0y6d"
+    },
+    {
+      "id": "https://stat.fi/fi/julkaisu/cmfqt6roz1u0908ulekeuasp4",
+      "title": "Maarakennusalan kustannukset nousivat 10,5 % marraskuussa 2026 vuoden takaisesta",
+      "link": "https://stat.fi/fi/julkaisu/cmfqt6roz1u0908ulekeuasp4"
+    }
+  ],
   "pending": null
 }
