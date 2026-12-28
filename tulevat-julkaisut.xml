@@ -6,15 +6,6 @@
     <description>Tilastokeskuksen tulevat tilastojulkaisut</description>
     <language>fi</language>
     <item>
-      <title>Kuluttajien luottamus 2026, joulukuu</title>
-      <link>https://stat.fi/fi/tilasto/kbar</link>
-      <guid isPermaLink="false">cmf5hmjn53tqo07upczrt6w5z</guid>
-      <description>Julkaisuajankohta: 28.12.2026 klo 08.00
-Tilasto: Kuluttajien luottamus
-Aihe: Hinnat ja kulutus, Työ, palkat ja toimeentulo, Kansantalous
-Julkaisutyyppi: tiedote</description>
-    </item>
-    <item>
       <title>Tuotannon suhdannekuvaaja 2026, marraskuu</title>
       <link>https://stat.fi/fi/tilasto/ktkk</link>
       <guid isPermaLink="false">cmfoysj4r5baf07vy3ifn4rtn</guid>
@@ -473,18 +464,18 @@ Aihe: Asuminen ja rakentaminen, Hinnat ja kulutus
 Julkaisutyyppi: tiedote</description>
     </item>
     <item>
-      <title>Osakeasuntojen hinnat 2026, joulukuu</title>
+      <title>Osakeasuntojen hinnat 2026, 4. vuosineljännes</title>
       <link>https://stat.fi/fi/tilasto/ashi</link>
-      <guid isPermaLink="false">cmtibmjszbeuv06w5vmzded9x</guid>
+      <guid isPermaLink="false">cmtibof2vbg0u06w5y5s1lov8</guid>
       <description>Julkaisuajankohta: 28.1.2027 klo 08.00
 Tilasto: Osakeasuntojen hinnat
 Aihe: Asuminen ja rakentaminen, Hinnat ja kulutus
 Julkaisutyyppi: tiedote</description>
     </item>
     <item>
-      <title>Osakeasuntojen hinnat 2026, 4. vuosineljännes</title>
+      <title>Osakeasuntojen hinnat 2026, joulukuu</title>
       <link>https://stat.fi/fi/tilasto/ashi</link>
-      <guid isPermaLink="false">cmtibof2vbg0u06w5y5s1lov8</guid>
+      <guid isPermaLink="false">cmtibmjszbeuv06w5vmzded9x</guid>
       <description>Julkaisuajankohta: 28.1.2027 klo 08.00
 Tilasto: Osakeasuntojen hinnat
 Aihe: Asuminen ja rakentaminen, Hinnat ja kulutus
@@ -702,15 +693,6 @@ Aihe: Kansantalous
 Julkaisutyyppi: tiedote</description>
     </item>
     <item>
-      <title>Yritysdemografia 2026, 4. vuosineljännes, yritysten rekisteröinnit</title>
-      <link>https://stat.fi/fi/tilasto/bdem</link>
-      <guid isPermaLink="false">cmukup99g2r4g06vwhvqzjjq7</guid>
-      <description>Julkaisuajankohta: 12.2.2027 klo 08.00
-Tilasto: Yritysdemografia
-Aihe: Yritykset
-Julkaisutyyppi: tiedote</description>
-    </item>
-    <item>
       <title>Maksutase ja ulkomainen varallisuusasema 2026, joulukuu</title>
       <link>https://stat.fi/fi/tilasto/mata</link>
       <guid isPermaLink="false">cmuo3ya6ujkaa06w5jjl58av7</guid>
@@ -720,13 +702,13 @@ Aihe: Kansantalous
 Julkaisutyyppi: tiedote</description>
     </item>
     <item>
-      <title>Julkisten menojen hintaindeksi 2026,  4. vuosineljännes</title>
-      <link>https://stat.fi/fi/tilasto/jmhi</link>
-      <guid isPermaLink="false">cmul3vvs419e907w29rpq9oop</guid>
-      <description>Julkaisuajankohta: 15.2.2027 klo 08.00
-Tilasto: Julkisten menojen hintaindeksi
-Aihe: Hinnat ja kulutus
-Julkaisutyyppi: tietokantajulkistus</description>
+      <title>Yritysdemografia 2026, 4. vuosineljännes, yritysten rekisteröinnit</title>
+      <link>https://stat.fi/fi/tilasto/bdem</link>
+      <guid isPermaLink="false">cmukup99g2r4g06vwhvqzjjq7</guid>
+      <description>Julkaisuajankohta: 12.2.2027 klo 08.00
+Tilasto: Yritysdemografia
+Aihe: Yritykset
+Julkaisutyyppi: tiedote</description>
     </item>
     <item>
       <title>Maatalouden tuottajahintaindeksi 2026, joulukuu, ennakko</title>
@@ -792,6 +774,15 @@ Aihe: Asuminen ja rakentaminen, Hinnat ja kulutus
 Julkaisutyyppi: tiedote</description>
     </item>
     <item>
+      <title>Julkisten menojen hintaindeksi 2026,  4. vuosineljännes</title>
+      <link>https://stat.fi/fi/tilasto/jmhi</link>
+      <guid isPermaLink="false">cmul3vvs419e907w29rpq9oop</guid>
+      <description>Julkaisuajankohta: 15.2.2027 klo 08.00
+Tilasto: Julkisten menojen hintaindeksi
+Aihe: Hinnat ja kulutus
+Julkaisutyyppi: tietokantajulkistus</description>
+    </item>
+    <item>
       <title>Rakennuskanta ja uudistuotanto 2026, joulukuu</title>
       <link>https://stat.fi/fi/tilasto/raku</link>
       <guid isPermaLink="false">cmucix1rw55rp07w3jfytkxq1</guid>
@@ -810,6 +801,24 @@ Aihe: Liikenne ja matkailu, Kulttuuri, media ja ajankäyttö
 Julkaisutyyppi: tiedote</description>
     </item>
     <item>
+      <title>Avoimet työpaikat 2026</title>
+      <link>https://stat.fi/fi/tilasto/atp</link>
+      <guid isPermaLink="false">cmuny1g43es9w06w52icouc6q</guid>
+      <description>Julkaisuajankohta: 19.2.2027 klo 08.00
+Tilasto: Avoimet työpaikat
+Aihe: Työ, palkat ja toimeentulo, Yritykset
+Julkaisutyyppi: tiedote</description>
+    </item>
+    <item>
+      <title>Avoimet työpaikat 2026, 4. vuosineljännes</title>
+      <link>https://stat.fi/fi/tilasto/atp</link>
+      <guid isPermaLink="false">cmuntasn4b6a506w51oxt71nu</guid>
+      <description>Julkaisuajankohta: 19.2.2027 klo 08.00
+Tilasto: Avoimet työpaikat
+Aihe: Työ, palkat ja toimeentulo, Yritykset
+Julkaisutyyppi: tiedote</description>
+    </item>
+    <item>
       <title>Ilmaliikenne 2027, tammikuu</title>
       <link>https://stat.fi/fi/tilasto/ilma</link>
       <guid isPermaLink="false">cmtcs4xsb1bz107uneuyf5ms0</guid>
@@ -825,24 +834,6 @@ Julkaisutyyppi: tiedote</description>
       <description>Julkaisuajankohta: 19.2.2027 klo 08.00
 Tilasto: Kuluttajahintaindeksi
 Aihe: Hinnat ja kulutus, Energia
-Julkaisutyyppi: tiedote</description>
-    </item>
-    <item>
-      <title>Avoimet työpaikat 2026, 4. vuosineljännes</title>
-      <link>https://stat.fi/fi/tilasto/atp</link>
-      <guid isPermaLink="false">cmuntasn4b6a506w51oxt71nu</guid>
-      <description>Julkaisuajankohta: 19.2.2027 klo 08.00
-Tilasto: Avoimet työpaikat
-Aihe: Työ, palkat ja toimeentulo, Yritykset
-Julkaisutyyppi: tiedote</description>
-    </item>
-    <item>
-      <title>Avoimet työpaikat 2026</title>
-      <link>https://stat.fi/fi/tilasto/atp</link>
-      <guid isPermaLink="false">cmuny1g43es9w06w52icouc6q</guid>
-      <description>Julkaisuajankohta: 19.2.2027 klo 08.00
-Tilasto: Avoimet työpaikat
-Aihe: Työ, palkat ja toimeentulo, Yritykset
 Julkaisutyyppi: tiedote</description>
     </item>
     <item>
@@ -891,13 +882,13 @@ Aihe: Työ, palkat ja toimeentulo, Väestö ja yhteiskunta
 Julkaisutyyppi: tiedote</description>
     </item>
     <item>
-      <title>Työnvälitystilasto 2027, tammikuu</title>
-      <link>https://stat.fi/fi/tilasto/tyonv</link>
-      <guid isPermaLink="false">cmrswu7qml4i307urgfeyee6j</guid>
+      <title>Kuluttajien luottamus 2027, helmikuu</title>
+      <link>https://stat.fi/fi/tilasto/kbar</link>
+      <guid isPermaLink="false">cmth87el223pd06w5on00029m</guid>
       <description>Julkaisuajankohta: 25.2.2027 klo 08.00
-Tilasto: Työnvälitystilasto
-Aihe: Työ, palkat ja toimeentulo
-Julkaisutyyppi: tietokantajulkistus</description>
+Tilasto: Kuluttajien luottamus
+Aihe: Hinnat ja kulutus, Työ, palkat ja toimeentulo, Kansantalous
+Julkaisutyyppi: tiedote</description>
     </item>
     <item>
       <title>Työnvälitystilasto 2026, tammi-joulukuu</title>
@@ -909,12 +900,21 @@ Aihe: Työ, palkat ja toimeentulo
 Julkaisutyyppi: tietokantajulkistus</description>
     </item>
     <item>
-      <title>Kuluttajien luottamus 2027, helmikuu</title>
-      <link>https://stat.fi/fi/tilasto/kbar</link>
-      <guid isPermaLink="false">cmth87el223pd06w5on00029m</guid>
+      <title>Työnvälitystilasto 2027, tammikuu</title>
+      <link>https://stat.fi/fi/tilasto/tyonv</link>
+      <guid isPermaLink="false">cmrswu7qml4i307urgfeyee6j</guid>
       <description>Julkaisuajankohta: 25.2.2027 klo 08.00
-Tilasto: Kuluttajien luottamus
-Aihe: Hinnat ja kulutus, Työ, palkat ja toimeentulo, Kansantalous
+Tilasto: Työnvälitystilasto
+Aihe: Työ, palkat ja toimeentulo
+Julkaisutyyppi: tietokantajulkistus</description>
+    </item>
+    <item>
+      <title>Kiinteistöjen hinnat 2026, 4. vuosineljännes</title>
+      <link>https://stat.fi/fi/tilasto/kihi</link>
+      <guid isPermaLink="false">cmtia2h02aktc06w5w5808ycw</guid>
+      <description>Julkaisuajankohta: 25.2.2027 klo 08.00
+Tilasto: Kiinteistöjen hinnat
+Aihe: Asuminen ja rakentaminen, Hinnat ja kulutus
 Julkaisutyyppi: tiedote</description>
     </item>
   </channel>
