@@ -132,5 +132,7 @@
       "link": "https://stat.fi/fi/julkaisu/cmf5hmjn53tqo07upczrt6w5z"
     }
   ],
-  "pending": null
+  "pending": {
+    "id": "https://stat.fi/fi/julkaisu/cmf5hmjn53tqo07upczrt6w5z"
+  }
 }
