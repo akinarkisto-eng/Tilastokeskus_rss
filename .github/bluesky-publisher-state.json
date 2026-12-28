@@ -125,6 +125,12 @@
     "https://stat.fi/fi/julkaisu/cmetmncplkwqw07uednfd0y6d",
     "https://stat.fi/fi/julkaisu/cmfqt6roz1u0908ulekeuasp4"
   ],
-  "queue": [],
+  "queue": [
+    {
+      "id": "https://stat.fi/fi/julkaisu/cmf5hmjn53tqo07upczrt6w5z",
+      "title": "Kuluttajien luottamus nousi mutta oli edelleen heikkoa joulukuussa 2026",
+      "link": "https://stat.fi/fi/julkaisu/cmf5hmjn53tqo07upczrt6w5z"
+    }
+  ],
   "pending": null
 }
