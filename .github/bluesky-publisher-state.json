@@ -124,16 +124,9 @@
     "https://stat.fi/fi/julkaisu/cmfp9h1qaadpx08urnvyp1yg8",
     "https://stat.fi/fi/julkaisu/cmetmncplkwqw07uednfd0y6d",
     "https://stat.fi/fi/julkaisu/cmfqt6roz1u0908ulekeuasp4",
-    "https://stat.fi/fi/julkaisu/cmf5hmjn53tqo07upczrt6w5z"
+    "https://stat.fi/fi/julkaisu/cmf5hmjn53tqo07upczrt6w5z",
+    "https://stat.fi/fi/julkaisu/cmfoysj4r5baf07vy3ifn4rtn"
   ],
-  "queue": [
-    {
-      "id": "https://stat.fi/fi/julkaisu/cmfoysj4r5baf07vy3ifn4rtn",
-      "title": "Kansantalouden tuotanto kasvoi marraskuussa 2026 vuodentakaisesta",
-      "link": "https://stat.fi/fi/julkaisu/cmfoysj4r5baf07vy3ifn4rtn"
-    }
-  ],
-  "pending": {
-    "id": "https://stat.fi/fi/julkaisu/cmfoysj4r5baf07vy3ifn4rtn"
-  }
+  "queue": [],
+  "pending": null
 }
