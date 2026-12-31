@@ -128,16 +128,9 @@
     "https://stat.fi/fi/julkaisu/cmfoysj4r5baf07vy3ifn4rtn",
     "https://stat.fi/fi/julkaisu/cmfb0vty533o007w538n0zrsw",
     "https://stat.fi/fi/julkaisu/cmfb1unx63em807usxgft6g3l",
-    "https://stat.fi/fi/julkaisu/cmg0na05b9lzv07up6cqhn7sh"
+    "https://stat.fi/fi/julkaisu/cmg0na05b9lzv07up6cqhn7sh",
+    "https://stat.fi/fi/julkaisu/cmvyymo16nrq308w2btmqgguk"
   ],
-  "queue": [
-    {
-      "id": "https://stat.fi/fi/julkaisu/cmvyymo16nrq308w2btmqgguk",
-      "title": "Kaupan liikevaihto kasvoi 7,0 % vuoden 2026 marraskuussa",
-      "link": "https://stat.fi/fi/julkaisu/cmvyymo16nrq308w2btmqgguk"
-    }
-  ],
-  "pending": {
-    "id": "https://stat.fi/fi/julkaisu/cmvyymo16nrq308w2btmqgguk"
-  }
+  "queue": [],
+  "pending": null
 }
