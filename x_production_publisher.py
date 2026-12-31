@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
-"""Statistics Finland X publisher; production cutover on 2026-12-14 08:00 Helsinki."""
+"""Statistics Finland X publisher with safe state commits and fail-closed posting."""
 import datetime as dt
 import json
 import os
 import subprocess
 import sys
+import time
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -15,7 +16,7 @@ from cryptography.fernet import Fernet
 STATE = Path('.github/x-publisher-production-state.enc')
 FEED = 'https://akinarkisto-eng.github.io/Tilastokeskus_rss/tiedotteet.xml'
 PUBLICATIONS_API = 'https://api.stat.fi/content/publications'
-CUTOFF = dt.datetime(2026, 12, 14, 6, 0, tzinfo=dt.timezone.utc)
+CUTOFF = dt.datetime(2026, 12, 14, 6, tzinfo=dt.timezone.utc)
 MODE = os.environ.get('MODE', 'dry_run')
 MAX_POSTS = 15
 EXPECTED_USER = 'tilastokeskus'
@@ -23,24 +24,52 @@ EXPECTED_ID = '253837902'
 CLIENT_ID = os.environ.get('X_CLIENT_ID', '')
 
 
+def git(*args, check=True):
+    result = subprocess.run(['git', *args], text=True, capture_output=True)
+    if check and result.returncode:
+        raise RuntimeError(f'git {args[0]} failed: {result.stderr.strip()[:300]}')
+    return result
+
+
+def read_state(cipher):
+    if not STATE.is_file():
+        raise RuntimeError('Production baseline missing; refusing reinitialization')
+    state = json.loads(cipher.decrypt(STATE.read_bytes()))
+    if not state.get('initialized') or not state.get('refresh_token'):
+        raise RuntimeError('Invalid production state')
+    return state
+
+
+def save_state(cipher, state, message, expected_previous):
+    """Save only our encrypted state, retrying branch races without overwriting new state."""
+    for attempt in range(1, 7):
+        git('fetch', 'origin', 'main')
+        git('reset', '--hard', 'origin/main')
+        remote_state = read_state(cipher)
+        if remote_state != expected_previous:
+            raise RuntimeError('Production X state changed concurrently; refusing overwrite')
+        STATE.write_bytes(cipher.encrypt(json.dumps(state, ensure_ascii=False).encode('utf-8')))
+        git('add', '--', str(STATE))
+        git('commit', '-m', message)
+        result = git('push', 'origin', 'HEAD:main', check=False)
+        if result.returncode == 0:
+            return json.loads(json.dumps(state))
+        if attempt == 6:
+            raise RuntimeError('GitHub push failed after 6 attempts; review pending before retry')
+        print(f'GitHub main advanced; retrying state push ({attempt}/6)', flush=True)
+        time.sleep(attempt)
+    raise RuntimeError('State save failed')
+
+
 def request(url, method='GET', data=None, headers=None):
     req = urllib.request.Request(url, data=data, method=method, headers={
-        'User-Agent': 'Statistics-RSS-X-production/1.1', **(headers or {})})
+        'User-Agent': 'Statistics-RSS-X-production/1.2', **(headers or {})})
     try:
         with urllib.request.urlopen(req, timeout=30) as response:
             payload = response.read()
-        return json.loads(payload) if url.startswith('https://api.x.com/') or url.startswith(PUBLICATIONS_API) else payload
+        return json.loads(payload) if url.startswith(('https://api.x.com/', PUBLICATIONS_API)) else payload
     except urllib.error.HTTPError as exc:
         raise RuntimeError(f'HTTP {exc.code} from {url.split("?")[0]}') from None
-
-
-def save_state(cipher, state, message):
-    STATE.parent.mkdir(parents=True, exist_ok=True)
-    STATE.write_bytes(cipher.encrypt(json.dumps(state, ensure_ascii=False).encode('utf-8')))
-    subprocess.run(['git', 'add', str(STATE)], check=True)
-    if subprocess.run(['git', 'diff', '--cached', '--quiet'], check=False).returncode:
-        subprocess.run(['git', 'commit', '-m', message], check=True)
-        subprocess.run(['git', 'push', 'origin', 'HEAD:main'], check=True)
 
 
 def read_feed():
@@ -60,7 +89,6 @@ def read_feed():
 
 
 def published_dates():
-    """Fetch release timestamps for RSS items; fail closed if metadata missing."""
     dates = {}
     offset = 0
     for _ in range(20):
@@ -108,7 +136,8 @@ def renew_token(state):
     if not CLIENT_ID:
         raise RuntimeError('Missing X_CLIENT_ID')
     body = urllib.parse.urlencode({
-        'grant_type': 'refresh_token', 'refresh_token': state['refresh_token'],
+        'grant_type': 'refresh_token',
+        'refresh_token': state['refresh_token'],
         'client_id': CLIENT_ID}).encode('ascii')
     result = request('https://api.x.com/2/oauth2/token', method='POST', data=body,
                      headers={'Content-Type': 'application/x-www-form-urlencoded'})
@@ -125,23 +154,20 @@ def main():
     if not key:
         raise RuntimeError('Missing X_STATE_KEY')
     cipher = Fernet(key.encode('ascii'))
-    if not STATE.exists():
-        raise RuntimeError('Production baseline missing; refusing automatic reinitialization')
-    state = json.loads(cipher.decrypt(STATE.read_bytes()))
-    if not state.get('initialized') or not state.get('refresh_token'):
-        raise RuntimeError('Invalid production state')
+    git('fetch', 'origin', 'main')
+    git('reset', '--hard', 'origin/main')
+    state = read_state(cipher)
+    previous = json.loads(json.dumps(state))
     if state.get('pending'):
         raise RuntimeError('UNRESOLVED PUBLISHING: ' + str(state['pending'].get('id')))
 
     items = read_feed()
     dates = published_dates()
-    # Validate all feed items before modifying the encrypted state.
     eligible = {item['id']: is_eligible(item, dates) for item in items}
     for item in state.get('queue', []):
         eligible[item['id']] = is_eligible(item, dates)
-
-    seen = set(state.get('seen', []))
     old_queue = state.get('queue', [])
+    seen = set(state.get('seen', []))
     excluded = [item['id'] for item in items if not eligible[item['id']]]
     seen.update(excluded)
     queue = [item for item in old_queue if eligible[item['id']] and item['id'] not in seen]
@@ -150,30 +176,30 @@ def main():
         if eligible[item['id']] and item['id'] not in seen and item['id'] not in queued_ids:
             queue.append(item)
             queued_ids.add(item['id'])
-    changed = queue != old_queue or set(state.get('seen', [])) != seen
     state['queue'] = queue
     state['seen'] = list(dict.fromkeys(state.get('seen', []) + excluded))
-    if changed:
-        save_state(cipher, state, 'Apply X production cutover and update queue')
+    if state != previous:
+        previous = save_state(cipher, state, 'Apply X production cutover and update queue', previous)
     print('Cutover: 2026-12-14 08:00 Europe/Helsinki')
-    print(f'Queued items: {len(queue)}; this run: {min(len(queue), MAX_POSTS)}; mode={MODE}; account=@{EXPECTED_USER}')
-    if MODE == 'live' and dt.datetime.now(dt.timezone.utc) < CUTOFF:
-        raise RuntimeError('Production live publishing blocked before 2026-12-14 08:00 Helsinki')
+    print(f'Queued items: {len(queue)}; this run: {min(len(queue), MAX_POSTS)}; mode={MODE}; account=@{EXPECTED_USER}', flush=True)
     if MODE == 'dry_run':
         for item in queue[:MAX_POSTS]:
             print('PREVIEW:', format_post(item))
         return
+    if dt.datetime.now(dt.timezone.utc) < CUTOFF:
+        raise RuntimeError('Production live publishing blocked before cutover')
     if not queue:
         return
+    # Refresh token can rotate: persist before any X post.
     access = renew_token(state)
-    save_state(cipher, state, 'Rotate production X refresh token')
+    previous = save_state(cipher, state, 'Rotate production X refresh token', previous)
     user = request('https://api.x.com/2/users/me', headers={'Authorization': 'Bearer ' + access})
-    account = user.get('data', {})
-    if str(account.get('username', '')).lower() != EXPECTED_USER or str(account.get('id', '')) != EXPECTED_ID:
+    data = user.get('data', {})
+    if str(data.get('username', '')).lower() != EXPECTED_USER or str(data.get('id', '')) != EXPECTED_ID:
         raise RuntimeError('Wrong X account; production publication blocked')
     for item in list(queue[:MAX_POSTS]):
         state['pending'] = {'id': item['id'], 'status': 'publishing'}
-        save_state(cipher, state, 'Mark production X item as publishing')
+        previous = save_state(cipher, state, 'Mark production X item as publishing', previous)
         result = request('https://api.x.com/2/tweets', method='POST',
                          data=json.dumps({'text': format_post(item)}, ensure_ascii=False).encode('utf-8'),
                          headers={'Authorization': 'Bearer ' + access, 'Content-Type': 'application/json'})
@@ -183,8 +209,8 @@ def main():
         state.setdefault('seen', []).append(item['id'])
         state['queue'] = [entry for entry in state['queue'] if entry['id'] != item['id']]
         state.pop('pending', None)
-        save_state(cipher, state, 'Record production X published item')
-        print('Published item:', item['id'], 'X post ID:', post_id)
+        previous = save_state(cipher, state, 'Record production X published item', previous)
+        print('Published item:', item['id'], 'X post ID:', post_id, flush=True)
     print('Remaining queued items:', len(state['queue']))
 
 
