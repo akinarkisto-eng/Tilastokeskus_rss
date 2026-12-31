@@ -41,4 +41,5 @@ jobs:
           X_CLIENT_ID: ${{ secrets.X_CLIENT_ID }}
           X_STATE_KEY: ${{ secrets.X_PRODUCTION_STATE_KEY }}
           X_INITIAL_REFRESH_TOKEN: ${{ secrets.X_PRODUCTION_REFRESH_TOKEN }}
+          X_READ_BEARER_TOKEN: ${{ secrets.X_READ_BEARER_TOKEN }}
         run: python x_production_publisher.py
