@@ -12,6 +12,7 @@ import urllib.request
 import xml.etree.ElementTree as ET
 from pathlib import Path
 from cryptography.fernet import Fernet
+from x_verify_publication import target_url, verify
 
 STATE = Path('.github/x-publisher-production-state.enc')
 FEED = 'https://akinarkisto-eng.github.io/Tilastokeskus_rss/tiedotteet.xml'
@@ -159,7 +160,29 @@ def main():
     state = read_state(cipher)
     previous = json.loads(json.dumps(state))
     if state.get('pending'):
-        raise RuntimeError('UNRESOLVED PUBLISHING: ' + str(state['pending'].get('id')))
+        pending_id = str(state['pending'].get('id', ''))
+        if MODE != 'live':
+            raise RuntimeError('UNRESOLVED PUBLISHING (dry_run never reconciles): ' + pending_id)
+        bearer = os.environ.get('X_READ_BEARER_TOKEN', '').strip()
+        if not bearer:
+            raise RuntimeError('UNRESOLVED PUBLISHING; X_READ_BEARER_TOKEN missing: ' + pending_id)
+        # A positive exact URL match is evidence of publication. An absent match
+        # is inconclusive and MUST NOT clear the pending marker or repost.
+        try:
+            matches, pages, exhausted = verify(bearer, target_url(pending_id))
+        except Exception as exc:
+            raise RuntimeError('UNRESOLVED PUBLISHING; X verification failed: ' + str(exc)) from exc
+        if not matches:
+            raise RuntimeError('UNRESOLVED PUBLISHING; X post not verified: ' + pending_id)
+        # Only reconcile the exact pending ID; do not touch other queued items.
+        state.setdefault('seen', [])
+        if pending_id not in state['seen']:
+            state['seen'].append(pending_id)
+        state['queue'] = [item for item in state.get('queue', []) if item.get('id') != pending_id]
+        state.pop('pending', None)
+        previous = save_state(cipher, state, 'Reconcile verified production X post', previous)
+        print('RECOVERED verified X publication:', pending_id,
+              'X post IDs:', ','.join(m['id'] for m in matches), flush=True)
 
     items = read_feed()
     dates = published_dates()
