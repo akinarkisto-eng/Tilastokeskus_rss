@@ -126,14 +126,10 @@
     "https://stat.fi/fi/julkaisu/cmfqt6roz1u0908ulekeuasp4",
     "https://stat.fi/fi/julkaisu/cmf5hmjn53tqo07upczrt6w5z",
     "https://stat.fi/fi/julkaisu/cmfoysj4r5baf07vy3ifn4rtn",
-    "https://stat.fi/fi/julkaisu/cmfb0vty533o007w538n0zrsw"
+    "https://stat.fi/fi/julkaisu/cmfb0vty533o007w538n0zrsw",
+    "https://stat.fi/fi/julkaisu/cmfb1unx63em807usxgft6g3l"
   ],
   "queue": [
-    {
-      "id": "https://stat.fi/fi/julkaisu/cmfb1unx63em807usxgft6g3l",
-      "title": "Polttonesteiden vuosittaiset keskihinnat nousivat vuonna 2026",
-      "link": "https://stat.fi/fi/julkaisu/cmfb1unx63em807usxgft6g3l"
-    },
     {
       "id": "https://stat.fi/fi/julkaisu/cmg0na05b9lzv07up6cqhn7sh",
       "title": "Palveluiden liikevaihto kasvoi 6,8 % vuoden 2026 marraskuussa",
@@ -145,7 +141,5 @@
       "link": "https://stat.fi/fi/julkaisu/cmvyymo16nrq308w2btmqgguk"
     }
   ],
-  "pending": {
-    "id": "https://stat.fi/fi/julkaisu/cmfb1unx63em807usxgft6g3l"
-  }
+  "pending": null
 }
