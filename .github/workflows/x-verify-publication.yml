@@ -1,0 +1,27 @@
+name: X verify publication (read only)
+
+on:
+  workflow_dispatch:
+    inputs:
+      publication_id:
+        description: 'stat.fi publication ID (e.g. cmf5hmjn53tqo07upczrt6w5z)'
+        required: true
+        default: 'cmf5hmjn53tqo07upczrt6w5z'
+        type: string
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Verify publication against X user timeline (read only)
+        env:
+          X_READ_BEARER_TOKEN: ${{ secrets.X_READ_BEARER_TOKEN }}
+          PUBLICATION_ID: ${{ inputs.publication_id }}
+        run: python x_verify_publication.py
